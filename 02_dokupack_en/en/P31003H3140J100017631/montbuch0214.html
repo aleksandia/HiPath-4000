@@ -1,0 +1,458 @@
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+ <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+  <meta http-equiv="Content-Style-Type" content="text/css" />
+  <meta name="GENERATOR" content="Quadralay WebWorks Publisher Professional Edition 7.0.6.1058" />
+  <meta name="TEMPLATEBASE" content="WWP7_WWHelp_V3_1_1" />
+  <meta name="LASTUPDATED" content="07/17/07 11:49:24" />
+  <meta name="HW_PLAIN" content="yes" />
+  <meta name="_DocTitle" content="HiPath 4000 V4.0, Installation, Installation Guide, Issue 1" />
+  <title>2.4.1	 Administrative Data Processor (ADP) </title>
+  <link rel="StyleSheet" href="document.css" type="text/css" />
+  <link rel="StyleSheet" href="catalog.css" type="text/css" />
+<script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/context.js"></script>
+  <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/towwhdir.js"></script>
+  <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/wwhpagef.js"></script>
+  <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/script.js"></script>
+  <script type="text/javascript" language="JavaScript1.2">
+   <!--
+    // Set reference to top level help frame
+    //
+    var  WWHFrame = WWHGetWWHFrame("");
+   // -->
+  </script>
+ </head>
+
+ <body onLoad="WWHUpdate();">
+<!--FDSNormalASP: manipulate content, e.g. cross references-->
+
+ 
+<a name="wp15109"></a>
+  
+<table><tr class="FDSHeading3">
+ <td class="FDSHeading3" width="60"><br />2.4.1	&#160;</td>
+ <td class="FDSHeading3"><br />Administrative Data Processor (ADP)&#160;</td>
+  </tr><tr><td height="2">&#160;</td>
+</tr></table>
+
+<a name="wp15196"></a>
+  
+<table><tr>
+ <td> The ADP is the primary internal server and is a mandatory component of all systems. Its main function is administration and maintenance of the system.
+</td>
+</tr></table>
+
+<a name="wp15197"></a>
+  
+<table><tr>
+ <td> The standard functions of the ADP are: 
+</td>
+</tr></table>
+
+<a name="wp15198"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#8226;&#160;</td>
+  
+  <td>System startup 
+</td>
+</tr></table>
+
+<a name="wp15199"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#8226;&#160;</td>
+  
+  <td>Direct AMO dialog (DAD) access for configuration administration
+</td>
+</tr></table>
+
+<a name="wp15200"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#8226;&#160;</td>
+  
+  <td>Remote maintenance administration (RMA)
+</td>
+</tr></table>
+
+<a name="wp15201"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#8226;&#160;</td>
+  
+  <td>Local maintenance terminal interface
+</td>
+</tr></table>
+
+<a name="wp15202"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#8226;&#160;</td>
+  
+  <td>Call Detail Recording
+</td>
+</tr></table>
+
+<a name="wp15203"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#8226;&#160;</td>
+  
+  <td>Traffic metering and statistics
+</td>
+</tr></table>
+
+<a name="wp12413"></a>
+  
+<table><tr class="FDSHeading4">
+ <td class="FDSHeading4" width="60"><br />2.4.1.1	&#160;</td>
+  <td class="FDSHeading4"><br />System Startup&#160;</td>
+</tr></table>
+
+<a name="wp12415"></a>
+  
+<table><tr>
+ <td> The ADP is responsible for commissioning (placing into service) the system.
+</td>
+</tr></table>
+
+<a name="wp12416"></a>
+  
+<table><tr>
+ <td> The commissioning sequence occurs after powering on a system and after a software- or hardware-initiated system restart (reload or hard restart only).
+</td>
+</tr></table>
+
+<a name="wp12417"></a>
+  
+<table><tr>
+ <td> The ADP also reloads flashware and loadware on a subsystem level (ADP, SWU, and ACD secondary server) and an individual module level (after deactivation and activation of boards).
+</td>
+</tr></table>
+
+<a name="wp12418"></a>
+  
+<table><tr>
+ <td> The commissioning sequence is as follows: 
+</td>
+</tr></table>
+
+<a name="wp12419"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#8226;&#160;</td>
+  
+  <td>Startup of ADP: 
+</td>
+</tr></table>
+
+<a name="wp12420"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>Loading ADP common control unit flashware
+</td>
+</tr></table>
+
+<a name="wp12421"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>Loading ADP common control unit software
+</td>
+</tr></table>
+
+<a name="wp12422"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>Starting basic operation of ADP common control unit
+</td>
+</tr></table>
+
+<a name="wp12423"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>Initializing the ADP interface ports
+</td>
+</tr></table>
+
+<a name="wp12424"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>Loading the ADP interface ports
+</td>
+</tr></table>
+
+<a name="wp12425"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>Starting the ADP interface ports
+</td>
+</tr></table>
+
+<a name="wp12426"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#8226;&#160;</td>
+  
+  <td>Startup of switching unit: 
+</td>
+</tr></table>
+
+<a name="wp12427"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>Loading SWU flashware
+</td>
+</tr></table>
+
+<a name="wp12428"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>Loading SWU software
+</td>
+</tr></table>
+
+<a name="wp12429"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>Starting basic operation of the SWU
+</td>
+</tr></table>
+
+<a name="wp12430"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>Copying Unixware command file for database
+</td>
+</tr></table>
+
+<a name="wp12431"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>Generating the database
+</td>
+</tr></table>
+
+<a name="wp12432"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>Loading the loadware on telephony boards
+</td>
+</tr></table>
+
+<a name="wp12433"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>Starting telephony boards
+</td>
+</tr></table>
+
+<a name="wp12434"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>Starting the call processing operation 
+</td>
+</tr></table>
+
+<a name="wp12436"></a>
+  
+<table><tr class="FDSHeading4">
+ <td class="FDSHeading4" width="60"><br />2.4.1.2	&#160;</td>
+  <td class="FDSHeading4"><br />Direct AMO Dialog (DAD) Access&#160;</td>
+</tr></table>
+
+<a name="wp15219"></a>
+  
+<table><tr>
+ <td> The HiPath 4000 Manager provides direct command line access for administration and troubleshooting configuration and system problems.
+</td>
+</tr></table>
+
+<a name="wp12440"></a>
+  
+<table><tr class="FDSHeading4">
+ <td class="FDSHeading4" width="60"><br />2.4.1.3	&#160;</td>
+  <td class="FDSHeading4"><br />Remote Maintenance and Administration&#160;</td>
+</tr></table>
+
+<a name="wp12442"></a>
+  
+<table><tr>
+ <td> The Unixware-based RMA application provides major and minor alarm reporting.
+</td>
+</tr></table>
+
+<a name="wp12443"></a>
+  
+<table><tr>
+ <td> RMA requires a CCA II (asynchronous) modem to support the following:
+</td>
+</tr></table>
+
+<a name="wp12444"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#8226;&#160;</td>
+  
+  <td>To report major system outages to the RMA catcher and for remote terminal access to the system
+</td>
+</tr></table>
+
+<a name="wp12445"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#8226;&#160;</td>
+  
+  <td>To report major and minor alarms to the RMA catcher
+</td>
+</tr></table>
+
+<a name="wp12447"></a>
+  
+<table><tr class="FDSHeading4">
+ <td class="FDSHeading4" width="60"><br />2.4.1.4	&#160;</td>
+  <td class="FDSHeading4"><br />Local Maintenance Terminal Interface&#160;</td>
+</tr></table>
+
+<a name="wp12449"></a>
+  
+<table><tr>
+ <td> This interface provides for the physical connection of a maintenance terminal to the ADP and access to Unixware applications.
+</td>
+</tr></table>
+
+<a name="wp12451"></a>
+  
+<table><tr class="FDSHeading4">
+ <td class="FDSHeading4" width="60"><br />2.4.1.5	&#160;</td>
+  <td class="FDSHeading4"><br />Call Detail Recording&#160;</td>
+</tr></table>
+
+<a name="wp12453"></a>
+  
+<table><tr>
+ <td> CDR provides traffic statistics for monitoring system activity and evaluating system performance. CDR statistics can also be used by the traffic metering and statistics application.
+</td>
+</tr></table>
+
+<a name="wp12455"></a>
+  
+<table><tr class="FDSHeading4">
+ <td class="FDSHeading4" width="60"><br />2.4.1.6	&#160;</td>
+  <td class="FDSHeading4"><br />Traffic Metering and Statistics Application&#160;</td>
+</tr></table>
+
+<a name="wp12457"></a>
+  
+<table><tr>
+ <td> This program is a Unixware-based application that analyzes system performance and generates tabular data for evaluating and optimizing system resources.
+</td>
+</tr></table>
+
+<a name="wp12459"></a>
+  
+<table><tr class="FDSHeading4">
+ <td class="FDSHeading4" width="60"><br />2.4.1.7	&#160;</td>
+  <td class="FDSHeading4"><br />System Security&#160;</td>
+</tr></table>
+
+<a name="wp12461"></a>
+  
+<table><tr>
+ <td> Application software in the ADP provides for system security. The system administrator uses the software to assign user passwords and control the access level of those passwords. This prevents unauthorized access to the system and to critical system files, databases, and administration or maintenance facilities.
+</td>
+</tr></table>
+
+<a name="wp12463"></a>
+  
+<table><tr class="FDSHeading4">
+ <td class="FDSHeading4" width="60"><br />2.4.1.8	&#160;</td>
+  <td class="FDSHeading4"><br />RDS&#160;</td>
+</tr></table>
+
+<a name="wp12464"></a>
+  
+<table><tr>
+ <td> Realtime Diagnostics System (RDS), formerly trunk diagnostics system (TDS), is a diagnostic tool that provides telephony fault localization for station and data lines and limited trunk fault reporting capabilities for trunk facility problems. It provides tools and features that allow you to solve line and trunk problems more efficiently
+</td>
+</tr></table>
+
+<a name="wp12466"></a>
+  
+<table><tr class="FDSHeading4">
+ <td class="FDSHeading4" width="60"><br />2.4.1.9	&#160;</td>
+  <td class="FDSHeading4"><br />HSD&#160;</td>
+</tr></table>
+
+<a name="wp12467"></a>
+  
+<table><tr>
+ <td> The hardware and symptom diagnosis (HSD) tool is a browser-based application that resides on the Primergy server. HSD functionality consists of menu choices within the HiPath 4000 Manager client application. HSD can be used either remotely or locally. It is designed to improve usability, reduce service time, reduce cost, and enhance serviceability.
+</td>
+</tr></table>
+
+<script type="text/javascript" language="JavaScript1.2">
+   <!--
+    document.write(WWHRelatedTopicsDivTag() + WWHPopupDivTag());
+   // -->
+  </script>
+
+<!--StartFooter-->
+
+
+
+
+
+
+
+<br />
+  <table width="100%" cellspacing="1" cellpadding="0">
+    <tr>
+      <td class="Footer" width="66%" nowrap="nowrap" colspan="2">HiPath 4000 V4.0, Installation, Installation Guide, Issue 1&#160;</td>
+      <td class="Footer" align="right" width="33%" nowrap="nowrap">&#160;<a href="#top">up&#160;<img border="0" src="graphics/ocd_pageup.gif" alt="Top" /></a></td>
+    </tr><tr>
+      <td bgcolor="#AAAAAA" colspan="3" width="100%" height="1"><img src="graphics/ocd_blank.gif" /></td>	
+    </tr><tr>
+      <td class="Footer" width="33%" nowrap="nowrap">&#169;&#160;Siemens&#160;Enterprise&#160;Communications&#160;GmbH&#160;&amp;&#160;Co.&#160;KG&#160;2007&#160;&#45;&#160;<a href="copyright_en.htm" target="feedback">Disclaimer&#160;&amp;&#160;Copyright&#160;</a></td>
+      <td class="Footer" align="center" width="33%">&#160;ID&#58;&#160;P31003H3140J100017631&#160;</td>
+      <td class="Footer" align="right" width="33%" nowrap="nowrap">&#160;2007-07-17</td>
+    </tr>
+  </table>
+
+<!--EndFooter-->
+
+ </body>
+</html>

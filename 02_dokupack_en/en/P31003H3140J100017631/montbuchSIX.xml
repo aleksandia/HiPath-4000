@@ -1,0 +1,595 @@
+<?xml version='1.0' encoding='ISO-8859-1' ?>
+
+<WebWorksHelpIX version="3.0">
+ <i t="16DA splitting strips">
+  <i t="installing">
+   <j l="montbuch046.html#wp7901" />
+  </i>
+ </i>
+ <i t="24DA splitting strips">
+  <i t="installing">
+   <j l="montbuch047.html#wp7929" />
+  </i>
+ </i>
+ <i t="24-port boards">
+  <i t="removing">
+   <j l="montbuch042.html#wp7725" />
+  </i>
+ </i>
+ <i t="60-volt power supply APPS">
+  <j l="montbuch0710.html#wp39779" />
+ </i>
+ <i t="AC cables">
+  <j l="montbuch105.html#wp48706" />
+ </i>
+ <i t="AC connection to power supplies">
+  <j l="montbuch0711.html#wp35790" />
+ </i>
+ <i t="AC4, installing">
+  <j l="montbuch102.html#wp58436" />
+ </i>
+ <i t="AC-to-DC connection (redundant)">
+  <j l="montbuch0721.html#wp40592" />
+ </i>
+ <i t="AC-to-DC connection of the LTUW box">
+  <j l="montbuch0720.html#wp66043" />
+ </i>
+ <i t="AC-to-DC power box installation">
+  <j l="montbuch055.html#wp20355" />
+ </i>
+ <i t="Adapter 2">
+  <j l="montbuch044.html#wp7840" />
+ </i>
+ <i t="Administrative data processor">
+  <j l="montbuch0214.html#wp15109" />
+ </i>
+ <i t="ADP">
+  <i t="system startup">
+   <j l="montbuch0214.html#wp12415" />
+  </i>
+ </i>
+ <i t="ADS">
+  <i t="applications">
+   <i t="BELAU">
+    <j l="montbuch0214.html#wp12457" />
+   </i>
+  </i>
+  <i t="system security">
+   <j l="montbuch0214.html#wp12461" />
+  </i>
+ </i>
+ <i t="AP3300 multiple cabinet">
+  <i t="installation">
+   <j l="montbuch054.html#wp25030" />
+  </i>
+ </i>
+ <i t="AP3300 single-cabinet installation">
+  <j l="montbuch053.html#wp25020" />
+ </i>
+ <i t="AP3700 cabinets">
+  <i t="installation variants">
+   <j l="montbuch0519.html#wp25140" />
+  </i>
+ </i>
+ <i t="Balance network">
+  <i t="overview">
+   <j l="montbuch1414.html#wp1145" />
+  </i>
+  <i t="selecting">
+   <j l="montbuch1415.html#wp1159" />
+  </i>
+ </i>
+ <i t="Balancing CO trunks">
+  <j l="montbuch1416.html#wp1359" />
+ </i>
+ <i t="Balancing DID trunks">
+  <j l="montbuch1416.html#wp1399" />
+ </i>
+ <i t="Balancing OPS lines and trunks">
+  <j l="montbuch1416.html#wp1435" />
+ </i>
+ <i t="Battery cable cross-sections">
+  <j l="montbuch0751.html#wp21530" />
+ </i>
+ <i t="Battery Manager cabinet">
+  <j l="montbuch0742.html#wp66803" />
+ </i>
+ <i t="Battery, connecting to the power box">
+  <j l="montbuch0723.html#wp17834" />
+ </i>
+ <i t="Burning Behavior of HiPath System Cables">
+  <j l="montbuch0117.html#wp31974" />
+ </i>
+ <i t="Cable routing">
+  <i t="AP 3700-13 to MDF (MDFHX6)">
+   <j l="montbuch094.html#wp136832" />
+  </i>
+  <i t="AP 3700-13 to MDF (MDFHX8)">
+   <j l="montbuch097.html#wp136846" />
+  </i>
+  <i t="LTU-MDF (MDFHX6)">
+   <j l="montbuch093.html#wp127289" />
+  </i>
+  <i t="LTU-MDF (MDFHX8)">
+   <j l="montbuch096.html#wp136457" />
+  </i>
+ </i>
+ <i t="Cabling assemblies, external">
+  <j l="montbuch09.html#wp126071" />
+ </i>
+ <i t="CDR">
+  <i t="applications">
+   <j l="montbuch0214.html#wp12453" />
+  </i>
+ </i>
+ <i t="CMI fuse module">
+  <j l="montbuch0914.html#wp61498" />
+ </i>
+ <i t="CO trunks, balancing">
+  <j l="montbuch1416.html#wp1359" />
+ </i>
+ <i t="codes and regulations">
+  <i t="CSA">
+   <j l="montbuch0119.html#wp31584" />
+  </i>
+ </i>
+ <i t="Common control units">
+  <i t="overview">
+   <j l="montbuch029.html#wp12148" />
+  </i>
+ </i>
+ <i t="Connecting the power box to the system">
+  <j l="montbuch0748.html#wp20867" />
+ </i>
+ <i t="connecting to the mains and power supply">
+  <j l="montbuch07.html#wp3522" />
+ </i>
+ <i t="conventions">
+  <j l="montbuch017.html#wp24951" />
+ </i>
+ <i t="Covers">
+  <i t="removing">
+   <j l="montbuch0312.html#wp8705" />
+  </i>
+ </i>
+ <i t="CSPCI box configuration">
+  <i t="Duplex configuration">
+   <j l="montbuch023.html#wp11981" />
+  </i>
+  <i t="Simplex (Mono)">
+   <j l="montbuch023.html#wp12003" />
+  </i>
+ </i>
+ <i t="data protection">
+  <j l="montbuch0123.html#wp25216" />
+ </i>
+ <i t="data security">
+  <j l="montbuch0123.html#wp25216" />
+ </i>
+ <i t="DC connection (redundant)">
+  <j l="montbuch0722.html#wp39013" />
+ </i>
+ <i t="DC connection with external power supplies">
+  <j l="montbuch0716.html#wp57451" />
+ </i>
+ <i t="DC power supplies">
+  <i t="AP 3700 cabinets">
+   <j l="montbuch0726.html#wp65041" />
+  </i>
+ </i>
+ <i t="DC-to-DC power box installation">
+  <j l="montbuch056.html#wp10604" />
+ </i>
+ <i t="DID trunks, balancing">
+  <j l="montbuch1416.html#wp1399" />
+ </i>
+ <i t="Distance adapter">
+  <i t="installing">
+   <j l="montbuch1021.html#wp52539" />
+  </i>
+ </i>
+ <i t="Drill template MDF MDFHX 6">
+  <j l="montbuch0523.html#wp18944" />
+ </i>
+ <i t="Drill template MDF MDFHX 8">
+  <j l="montbuch0524.html#wp18942" />
+ </i>
+ <i t="DSCXL displays">
+  <j l="montbuch1320.html#wp11546" />
+ </i>
+ <i t="feedback, documentation">
+  <j l="montbuch0124.html#wp26042" />
+ </i>
+ <i t="ground contact">
+  <j l="montbuch019.html#wp31450" />
+ </i>
+ <i t="Ground straps between individual cabinets">
+  <j l="montbuch063.html#wp8616" />
+  <j l="montbuch065.html#wp5002" />
+ </i>
+ <i t="Ground straps for cabinet base">
+  <j l="montbuch064.html#wp8175" />
+ </i>
+ <i t="ground wire">
+  <j l="montbuch019.html#wp31452" />
+ </i>
+ <i t="Grounding">
+  <i t="AP 3700 cabinets">
+   <j l="montbuch068.html#wp10691" />
+  </i>
+  <i t="base cabinet, U.S.">
+   <j l="montbuch067.html#wp8384" />
+  </i>
+  <i t="cabinet frame">
+   <j l="montbuch066.html#wp6327" />
+  </i>
+  <i t="HiPath 4000 system">
+   <j l="montbuch06.html#wp6766" />
+  </i>
+  <i t="LTU cabinets (internal)">
+   <j l="montbuch067.html#wp8457" />
+  </i>
+  <i t="main distribution frame">
+   <j l="montbuch062.html#wp6789" />
+  </i>
+ </i>
+ <i t="Grounding overview 1">
+  <j l="montbuch069.html#wp9526" />
+ </i>
+ <i t="Grounding overview 2">
+  <j l="montbuch069.html#wp10734" />
+ </i>
+ <i t="Hard disk, checking">
+  <j l="montbuch1421.html#wp1810" />
+ </i>
+ <i t="Hardware and symptom diagnosis">
+  <j l="montbuch0214.html#wp12467" />
+ </i>
+ <i t="HiPath 4000, AC-powered, nonredundant">
+  <j l="montbuch023.html#wp11951" />
+ </i>
+ <i t="Important labels on the system">
+  <j l="montbuch0315.html#wp13205" />
+ </i>
+ <i t="Installation materials">
+  <j l="montbuch033.html#wp7954" />
+ </i>
+ <i t="Installation notes">
+  <j l="montbuch04.html#wp7693" />
+ </i>
+ <i t="Installation procedures">
+  <j l="montbuch032.html#wp8767" />
+ </i>
+ <i t="Installation variants">
+  <j l="montbuch05.html#wp23688" />
+ </i>
+ <i t="Installation with AP 3300 cabinets">
+  <j l="montbuch052.html#wp25005" />
+ </i>
+ <i t="Installing">
+  <i t="music-on-hold interface box">
+   <j l="montbuch1023.html#wp52583" />
+  </i>
+  <i t="PSIO breakout box">
+   <j l="montbuch1020.html#wp51883" />
+  </i>
+ </i>
+ <i t="Installing seismic anchors">
+  <j l="montbuch0320.html#wp8471" />
+ </i>
+ <i t="Integrated servers">
+  <i t="secondary, description">
+   <j l="montbuch0215.html#wp12471" />
+  </i>
+ </i>
+ <i t="Interface">
+  <i t="maintenance terminal">
+   <j l="montbuch0214.html#wp12449" />
+  </i>
+ </i>
+ <i t="Inventory">
+  <i t="hardware">
+   <j l="montbuch0316.html#wp8436" />
+  </i>
+  <i t="installation kit">
+   <j l="montbuch0318.html#wp8451" />
+  </i>
+  <i t="software">
+   <j l="montbuch0317.html#wp8441" />
+  </i>
+ </i>
+ <i t="ISDN spans">
+  <i t="verifying">
+   <j l="montbuch1417.html#wp1472" />
+  </i>
+ </i>
+ <i t="LAN connections (shielded)">
+  <j l="montbuch0118.html#wp32410" />
+ </i>
+ <i t="Line cables, internal">
+  <j l="montbuch08.html#wp19158" />
+ </i>
+ <i t="LPC80 operation mode">
+  <j l="montbuch0715.html#wp57438" />
+ </i>
+ <i t="LPC80 setting options">
+  <j l="montbuch0714.html#wp57334" />
+ </i>
+ <i t="Magneto optical disk drive">
+  <i t="verifying the">
+   <j l="montbuch1420.html#wp16798" />
+  </i>
+ </i>
+ <i t="Mains connection">
+  <i t="AP 3700 cabinets">
+   <j l="montbuch0725.html#wp65055" />
+  </i>
+  <i t="LUNA/LPC80">
+   <j l="montbuch073.html#wp56365" />
+  </i>
+  <i t="single-phase network">
+   <j l="montbuch076.html#wp11857" />
+  </i>
+  <i t="three-phase network">
+   <j l="montbuch075.html#wp6767" />
+  </i>
+  <i t="variants">
+   <j l="montbuch072.html#wp9695" />
+  </i>
+  <i t="with mid-point grounding">
+   <j l="montbuch078.html#wp11336" />
+  </i>
+ </i>
+ <i t="mains connection">
+  <i t="power box">
+   <j l="montbuch074.html#wp9747" />
+  </i>
+ </i>
+ <i t="MDF cable assignment">
+  <j l="montbuch099.html#wp49394" />
+ </i>
+ <i t="MDF power supply">
+  <j l="montbuch0724.html#wp58170" />
+ </i>
+ <i t="MDF splitting strips (I.M. version)">
+  <j l="montbuch045.html#wp7889" />
+ </i>
+ <i t="MDFHX6, assembly">
+  <j l="montbuch092.html#wp125754" />
+ </i>
+ <i t="MDFHX8, assembly">
+  <j l="montbuch095.html#wp135332" />
+ </i>
+ <i t="Music-on-hold interface box, installing">
+  <j l="montbuch1023.html#wp52583" />
+ </i>
+ <i t="notations used in the manual">
+  <j l="montbuch017.html#wp24951" />
+ </i>
+ <i t="OPS lines and trunks, balancing">
+  <j l="montbuch1416.html#wp1435" />
+ </i>
+ <i t="Optiset E adapter modules">
+  <i t="installing">
+   <j l="montbuch1024.html#wp52587" />
+  </i>
+ </i>
+ <i t="overview of network connection 1">
+  <j l="montbuch077.html#wp12559" />
+ </i>
+ <i t="overview of network connection 2">
+  <j l="montbuch079.html#wp4906" />
+ </i>
+ <i t="Overview of subscriber line modules/trunk board connections">
+  <j l="montbuch0911.html#wp112190" />
+ </i>
+ <i t="Overvoltage protection for boards">
+  <j l="montbuch098.html#wp127292" />
+ </i>
+ <i t="Pin assignment for signals or alarms">
+  <j l="montbuch0910.html#wp127772" />
+ </i>
+ <i t="Positioning the HiPath 4000 cabinet">
+  <j l="montbuch039.html#wp14485" />
+ </i>
+ <i t="power supplies">
+  <j l="montbuch0710.html#wp39751" />
+ </i>
+ <i t="Preparing for installation">
+  <j l="montbuch032.html#wp8777" />
+ </i>
+ <i t="product ID -safety-">
+  <j l="montbuch0119.html#wp31921" />
+ </i>
+ <i t="PSDXE connection">
+  <j l="montbuch0750.html#wp21293" />
+ </i>
+ <i t="PSIO breakout box, installing">
+  <j l="montbuch1020.html#wp51883" />
+ </i>
+ <i t="Realtime Diagnostics System">
+  <j l="montbuch0214.html#wp12464" />
+ </i>
+ <i t="Receiving the system">
+  <j l="montbuch035.html#wp8108" />
+ </i>
+ <i t="reference manuals">
+  <j l="montbuch016.html#wp25400" />
+ </i>
+ <i t="Remove the system from its packaging.">
+  <j l="montbuch037.html#wp8123" />
+ </i>
+ <i t="safety information">
+  <j l="montbuch018.html#wp24994" />
+  <i t="caution">
+   <j l="montbuch0111.html#wp25089" />
+  </i>
+  <i t="danger">
+   <j l="montbuch019.html#wp25059" />
+  </i>
+  <i t="emergencies">
+   <j l="montbuch0113.html#wp31510" />
+  </i>
+  <i t="reporting accidents">
+   <j l="montbuch0114.html#wp31531" />
+  </i>
+  <i t="warning">
+   <j l="montbuch0110.html#wp25082" />
+  </i>
+ </i>
+ <i t="Secondary integrated server">
+  <i t="description">
+   <j l="montbuch0215.html#wp12471" />
+  </i>
+ </i>
+ <i t="Seismic anchors, installing">
+  <j l="montbuch0320.html#wp8471" />
+ </i>
+ <i t="Server types and applications overview">
+  <j l="montbuch0213.html#wp15178" />
+ </i>
+ <i t="Service alarm cable, connecting">
+  <j l="montbuch086.html#wp21154" />
+ </i>
+ <i t="Service units">
+  <j l="montbuch0211.html#wp12179" />
+ </i>
+ <i t="Shelf configuration">
+  <j l="montbuch0512.html#wp20608" />
+  <i t="AP3700-13">
+   <j l="montbuch0517.html#wp25125" />
+  </i>
+  <i t="AP3700-9">
+   <j l="montbuch0516.html#wp25040" />
+  </i>
+  <i t="CSPCI box">
+   <j l="montbuch0513.html#wp20604" />
+  </i>
+  <i t="LTUW box">
+   <j l="montbuch023.html#wp12031" />
+  </i>
+  <i t="power box stack">
+   <j l="montbuch0518.html#wp4918" />
+  </i>
+  <i t="UP cabinet">
+   <j l="montbuch0515.html#wp17481" />
+  </i>
+  <i t="UPR cabinet">
+   <j l="montbuch0514.html#wp17439" />
+  </i>
+ </i>
+ <i t="Shielding connection on the LTU frame">
+  <j l="montbuch049.html#wp9570" />
+ </i>
+ <i t="Shipping damage">
+  <j l="montbuch036.html#wp8111" />
+ </i>
+ <i t="Signal cables, installing">
+  <j l="montbuch082.html#wp19172" />
+ </i>
+ <i t="SIPAC-SIVAPAC adapter">
+  <j l="montbuch044.html#wp7841" />
+ </i>
+ <i t="SIVAPAC-to-SIPAC adapter">
+  <j l="montbuch043.html#wp7777" />
+ </i>
+ <i t="Strapping lists">
+  <j l="montbuch0915.html#wp125819" />
+ </i>
+ <i t="Subscriber line modules, connecting">
+  <j l="montbuch0912.html#wp115099" />
+ </i>
+ <i t="Switching networks">
+  <j l="montbuch0210.html#wp12166" />
+ </i>
+ <i t="Switching unit">
+  <i t="overview">
+   <j l="montbuch028.html#wp12098" />
+  </i>
+ </i>
+ <i t="symbols used in the manual">
+  <j l="montbuch017.html#wp24951" />
+ </i>
+ <i t="System">
+  <i t="leveling">
+   <j l="montbuch0310.html#wp8266" />
+  </i>
+ </i>
+ <i t="System bypass">
+  <i t="verifying">
+   <j l="montbuch1425.html#wp2130" />
+  </i>
+ </i>
+ <i t="System configuration">
+  <j l="montbuch022.html#wp15271" />
+ </i>
+ <i t="Telephony shelves">
+  <j l="montbuch0212.html#wp12194" />
+ </i>
+ <i t="Testing">
+  <i t="CDR">
+   <j l="montbuch1423.html#wp1952" />
+  </i>
+  <i t="LCR">
+   <j l="montbuch1424.html#wp3362" />
+  </i>
+ </i>
+ <i t="Tools and equipment">
+  <j l="montbuch033.html#wp8092" />
+ </i>
+ <i t="Trunk boards, connecting">
+  <j l="montbuch0913.html#wp110776" />
+ </i>
+ <i t="Trunk bypass, installing">
+  <j l="montbuch086.html#wp21154" />
+ </i>
+ <i t="Trunk lines">
+  <i t="pre-installation procedures">
+   <j l="montbuch0319.html#wp8455" />
+  </i>
+ </i>
+ <i t="UACD power box">
+  <j l="montbuch0738.html#wp40809" />
+ </i>
+ <i t="UDCD power box">
+  <j l="montbuch0745.html#wp40900" />
+ </i>
+ <i t="UL and CSA standards">
+  <j l="montbuch0119.html#wp31584" />
+ </i>
+ <i t="UL and CSA standards (Table 1-1)">
+  <j l="montbuch0119.html#wp31889" />
+ </i>
+ <i t="Unloading">
+  <i t="system with roller base">
+   <j l="montbuch038.html#wp8192" />
+  </i>
+ </i>
+ <i t="UP/L80XF DC connection">
+  <j l="montbuch0720.html#wp66043" />
+ </i>
+ <i t="using this manual">
+  <j l="montbuch014.html#wp24943" />
+ </i>
+ <i t="Verifying">
+  <i t="ISDN spans">
+   <j l="montbuch1417.html#wp1472" />
+  </i>
+  <i t="system bypass">
+   <j l="montbuch1425.html#wp2130" />
+  </i>
+ </i>
+ <i t="Verifying the">
+  <i t="MO disk drive">
+   <j l="montbuch1420.html#wp16798" />
+  </i>
+ </i>
+ <i t="Verifying the hard disk">
+  <j l="montbuch1421.html#wp1810" />
+ </i>
+ <i t="Verifying the system">
+  <i t="tools required">
+   <j l="montbuch142.html#wp1095" />
+  </i>
+ </i>
+</WebWorksHelpIX>

@@ -1,0 +1,196 @@
+<html>
+<head>
+<title>Feedback</title>
+
+<script>
+<!--
+var myinterval;
+
+function chkForm()
+	{
+		if(document.feedback.DocTitle.value == "")
+			{
+				alert("Don't forget to enter the Title and Siemens Part No.!");
+				document.feedback.DocTitle.focus();
+				return false;
+			}
+		if(document.feedback.ReaderEmail.value == "")
+			{
+				alert("Please enter your e-mail address for possible callback.");
+				document.feedback.ReaderEmail.focus();
+				return false;
+			}
+		myinterval = window.setInterval("thanks()",1000);
+		return true;
+	}
+
+function thanks()
+	{
+		document.writeln('<p style="font-family: Arial; font-size: 10pt; font-weight: bold">Thank you for your Feedback.</p>');
+		window.clearInterval(myinterval);
+	}
+//-->
+</script>
+
+<style type="text/css">
+<!--
+	.heading1		{ font-family: Arial; font-size: 12pt; font-weight: bold }
+	.heading2		{ font-family: Arial; font-size: 10pt; font-weight: bold }
+	.small			{ font-family: Arial; font-size: 9pt }
+	body			{ font-family: Arial; font-size: 10pt }
+	table			{ font-family: Arial; font-size: 10pt }
+	form			{ font-family: Arial; font-size: 9pt }
+	select			{ font-family: Arial; font-size: 9pt }
+	input			{ font-family: Arial; font-size: 9pt }
+	button			{ font-family: Arial; font-size: 9pt }
+//-->
+</style>
+</head>
+
+<body>
+<form name="feedback" action="mailto:e-doku@icn.siemens.de" method="post" onsubmit="return chkForm()" enctype="text/plain">
+	<input type="hidden" name="Form" value="Feedback (en), E-Doku V3.0" />
+	<table cellspacing="0" cellpadding="1">
+		<tr>
+			<td colspan="2">&#160;</td>
+		</tr>
+		<tr>
+			<td class="heading1" bgcolor="#6699CC">&#160;Feedback</td>
+			<td class="heading1" bgcolor="#6699CC" align="right"><a href="feedback_de.htm" class="heading2">Deutsches Formular</a>&#160;</td>
+		</tr>
+		<tr>
+			<td colspan="2" class="heading2">&#160;</td>
+		</tr>
+		<tr>
+			<td colspan="2" class="heading2">Your opinion is important to us!</td>
+		</tr>
+		<tr>
+			<td colspan="2">Our constant aim is to improve our Electronic Documentation, and we would therefore like to ask for your support.</td>
+		</tr>
+		<tr>
+			<td colspan="2">We are particularly interested in your opinion on the topics below.</td>
+		</tr>
+		<tr>
+			<td colspan="2">(Please don't forget to specify the Documentation Title and Part No.!)</td>
+		</tr>
+		<tr>
+			<td colspan="2">&#160;</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap">Title and Part No.:</td>
+			<td><input type="text" size="60" name="DocTitle" /></td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap">My name (address):</td>
+			<td><input type="text" size="60" name="ReaderName" /></td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap">My e-mail address:</td>
+			<td><input type="text" size="60" name="ReaderEmail" /></td>
+		</tr>
+		<tr>
+			<td colspan="2" class="heading2">&#160;</td>
+		</tr>
+		<tr>
+			<td colspan="2" class="heading2" bgcolor="#6699CC">&#160;Documentation usage (Multiple selections supported)</td>
+		</tr>
+		<tr>
+			<td valign="top" align="left" colspan="2">&#160;</td>
+		</tr>
+		<tr>
+			<td valign="top" align="left" nowrap="nowrap">I use this documentation as:</td>
+			<td valign="top" align="left">
+				<select name="UsedAs" multiple="multiple" size="4">
+					<option>General introduction</option>
+					<option>User documentation</option>
+					<option>Service documentation</option>
+					<option>Installation/commissioning documentation</option>
+					<option>Reference/training documentation (tutorial)</option>
+					<option>Other usage</option>
+				</select>
+			</td>
+		</tr>
+		<tr>
+			<td valign="top" align="left" nowrap="nowrap">My work involves:</td>
+			<td valign="top" align="left">
+				<select name="WorksAs" multiple="multiple" size="4">
+					<option>User support</option>
+					<option>Maintenance/commissioning</option>
+					<option>Training</option>
+					<option>Sales</option>
+					<option>Other activity</option>
+				</select>
+			</td>
+		</tr>
+		<tr>
+			<td colspan="2" class="heading2">&#160;</td>
+		</tr>
+		<tr>
+			<td colspan="2" class="heading2" bgcolor="#6699CC">&#160;Assessment of documentation package</td>
+		</tr>
+		<tr>
+			<td colspan="2">&#160;</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap">Contents:</td>
+			<td valign="top" align="left">
+				<span class="small">(very good)</span>
+				<input type="radio" name="Content" value="1" />
+				<input type="radio" name="Content" value="2" />
+				<input type="radio" name="Content" value="3" />
+				<input type="radio" name="Content" value="4" />
+				<input type="radio" name="Content" value="5" />
+				<span class="small">(unsatisfactory)</span>
+			</td>
+		</tr>
+		<tr>
+			<td valign="top" align="left" nowrap="nowrap">Handling:</td>
+			<td valign="top" align="left">
+				<span class="small">(very good)</span>
+				<input type="radio" name="Handling" value="1" />
+				<input type="radio" name="Handling" value="2" />
+				<input type="radio" name="Handling" value="3" />
+				<input type="radio" name="Handling" value="4" />
+				<input type="radio" name="Handling" value="5" />
+				<span class="small">(unsatisfactory)</span>
+			</td>
+		</tr>
+		<tr>
+				<td colspan="2">&#160;</td>
+		</tr>
+		<tr>
+			<td colspan="2">Reasons for assessment:<br />
+				<textarea cols="66" rows="6" wrap="virtual" name="Reasons" ></textarea>
+			</td>
+		</tr>
+		<tr>
+			<td colspan="2" class="heading2">&#160;</td>
+		</tr>
+		<tr>
+			<td colspan="2" class="heading2" bgcolor="#6699CC">&#160;Requests, suggestions, corrections</td>
+		</tr>
+		<tr>
+			<td colspan="2">&#160;</td>
+		</tr>
+		<tr>
+			<td colspan="2" nowrap="nowrap">
+				<ul>
+					<li>Which sections contain too much or too little detail?</li>
+					<li>Where would more explanatory diagrams be useful?</li>
+					<li>Which sections are difficult to understand?</li>
+					<li>How could the basic layout of the documentation be improved?</li>
+				</ul>
+			</td>
+		</tr>
+		<tr>
+			<td colspan="2">Improvement proposals (please specify the chapter and filename as well):<br />
+				<textarea cols="66" rows="6" wrap="virtual" name="Changes" ></textarea>
+			</td>
+		</tr>
+	</table>
+	<p>
+		<input type="submit" value="Send" />
+		<input type="reset" value="Reset" />
+	</p>
+</form>
+</body>

@@ -1,0 +1,567 @@
+<?xml version='1.0' encoding='ISO-8859-1' ?>
+
+<WebWorksHelpIX version="3.0">
+ <i t="Adaptador 2">
+  <j l="montbuch044.html#wp7840" />
+ </i>
+ <i t="Adaptador de distância">
+  <i t="instalar">
+   <j l="montbuch1020.html#wp52539" />
+  </i>
+ </i>
+ <i t="Adaptador SIPAC-SIVAPAC">
+  <j l="montbuch044.html#wp7841" />
+ </i>
+ <i t="Adaptador SIVAPAC-SIPAC">
+  <j l="montbuch043.html#wp7777" />
+ </i>
+ <i t="Adaptadores do Optiset E">
+  <i t="instalar">
+   <j l="montbuch1023.html#wp52587" />
+  </i>
+ </i>
+ <i t="ADP">
+  <i t="Colocação em serviço do sistema">
+   <j l="montbuch0214.html#wp12415" />
+  </i>
+ </i>
+ <i t="ADS">
+  <i t="aplicações">
+   <i t="BELAU">
+    <j l="montbuch0214.html#wp12457" />
+   </i>
+  </i>
+  <i t="segurança do sistema">
+   <j l="montbuch0214.html#wp12461" />
+  </i>
+ </i>
+ <i t="Alimentação de 60 Volt - APPS">
+  <j l="montbuch0710.html#wp39779" />
+ </i>
+ <i t="Alimentação para o repartidor">
+  <j l="montbuch0724.html#wp58170" />
+ </i>
+ <i t="Alimentações">
+  <j l="montbuch0710.html#wp39751" />
+ </i>
+ <i t="Alinhar o sistema">
+  <j l="montbuch0310.html#wp8266" />
+ </i>
+ <i t="Âncora de protecção contra terremotos">
+  <j l="montbuch0320.html#wp8471" />
+ </i>
+ <i t="Avarias de transporte">
+  <j l="montbuch036.html#wp8111" />
+ </i>
+ <i t="Bastidor do módulo de telefonia">
+  <j l="montbuch0212.html#wp12194" />
+ </i>
+ <i t="Blindagem no bastidor do LTU">
+  <j l="montbuch049.html#wp10204" />
+ </i>
+ <i t="Cabo AC">
+  <j l="montbuch105.html#wp48706" />
+ </i>
+ <i t="Caixa do gestor de bateria">
+  <j l="montbuch0742.html#wp66803" />
+ </i>
+ <i t="Como utilizar este manual">
+  <j l="montbuch014.html#wp24943" />
+ </i>
+ <i t="Comportamento de combustão dos cabos do sistema HiPath">
+  <j l="montbuch0117.html#wp31974" />
+ </i>
+ <i t="Condução dos cabos">
+  <i t="P 3700-13 para repartidor HVT (MDFHX6)">
+   <j l="montbuch094.html#wp158115" />
+  </i>
+  <i t="P 3700-13 para repartidor HVT (MDFHX8)">
+   <j l="montbuch097.html#wp158125" />
+  </i>
+  <i t="repartidor LTU (MDFHX6)">
+   <j l="montbuch093.html#wp127289" />
+  </i>
+  <i t="repartidor LTU (MDFHX8)">
+   <j l="montbuch096.html#wp136457" />
+  </i>
+ </i>
+ <i t="Condutor de protecção">
+  <j l="montbuch019.html#wp31452" />
+ </i>
+ <i t="Configuração com caixas AP 3300">
+  <j l="montbuch052.html#wp27566" />
+ </i>
+ <i t="Configuração do repartidor MDFHX6">
+  <j l="montbuch092.html#wp157914" />
+ </i>
+ <i t="Configuração do repartidor MDFHX8">
+  <j l="montbuch095.html#wp135332" />
+ </i>
+ <i t="Configuração do sistema">
+  <j l="montbuch022.html#wp15271" />
+ </i>
+ <i t="Contacto de segurança">
+  <j l="montbuch019.html#wp31450" />
+ </i>
+ <i t="Controlo central">
+  <i t="apresentação">
+   <j l="montbuch029.html#wp12148" />
+  </i>
+ </i>
+ <i t="Convenções">
+  <j l="montbuch017.html#wp24951" />
+ </i>
+ <i t="Derivação do sistema">
+  <i t="testar">
+   <j l="montbuch1425.html#wp2130" />
+  </i>
+ </i>
+ <i t="Descarregar o sistema com base de rodas">
+  <j l="montbuch038.html#wp8192" />
+ </i>
+ <i t="Desembalar o sistema">
+  <j l="montbuch037.html#wp8123" />
+ </i>
+ <i t="Diagnóstico de hardware e sintomas">
+  <j l="montbuch0214.html#wp12467" />
+ </i>
+ <i t="Diâmetros de cabos da bateria">
+  <j l="montbuch0751.html#wp21530" />
+ </i>
+ <i t="Drive magneto-óptico">
+  <i t="verificar">
+   <j l="montbuch1420.html#wp16798" />
+  </i>
+ </i>
+ <i t="Esquema da ligação da rede completa 1">
+  <j l="montbuch077.html#wp12559" />
+ </i>
+ <i t="Esquema da ligação da rede completa 2">
+  <j l="montbuch079.html#wp4906" />
+ </i>
+ <i t="Esquema de ligações de módulos de extensões/de linhas">
+  <j l="montbuch0911.html#wp112190" />
+ </i>
+ <i t="Esquema geral da ligação à terra 1">
+  <j l="montbuch069.html#wp9526" />
+ </i>
+ <i t="Esquema geral da ligação à terra 2">
+  <j l="montbuch069.html#wp9551" />
+ </i>
+ <i t="Etiquetas importantes">
+  <j l="montbuch0315.html#wp13205" />
+ </i>
+ <i t="Extrair os módulos de 24 portas">
+  <j l="montbuch042.html#wp7725" />
+ </i>
+ <i t="Feedback, documentação">
+  <j l="montbuch0124.html#wp26042" />
+ </i>
+ <i t="Ferramentas e outros equipamentos necessários">
+  <j l="montbuch033.html#wp8092" />
+ </i>
+ <i t="Fornecimento do sistema">
+  <j l="montbuch035.html#wp8108" />
+ </i>
+ <i t="Indicações de segurança">
+  <j l="montbuch018.html#wp24994" />
+  <i t="atenção">
+   <j l="montbuch0110.html#wp25082" />
+  </i>
+  <i t="comportamento em casos de emergência">
+   <j l="montbuch0113.html#wp31510" />
+  </i>
+  <i t="cuidado">
+   <j l="montbuch0111.html#wp25089" />
+  </i>
+  <i t="notificação de acidentes">
+   <j l="montbuch0114.html#wp31531" />
+  </i>
+  <i t="perigo">
+   <j l="montbuch019.html#wp25059" />
+  </i>
+ </i>
+ <i t="Indicador no DSCXL">
+  <j l="montbuch1320.html#wp11546" />
+ </i>
+ <i t="Instalar">
+  <i t="caixa da interface para música em espera">
+   <j l="montbuch1022.html#wp52583" />
+  </i>
+  <i t="caixa quebra-fogo PSIO">
+   <j l="montbuch1019.html#wp51883" />
+  </i>
+ </i>
+ <i t="Instalar a caixa da interface para música em espera">
+  <j l="montbuch1022.html#wp52583" />
+ </i>
+ <i t="Instalar a caixa de alimentação AC/DC">
+  <j l="montbuch055.html#wp20355" />
+ </i>
+ <i t="Instalar a caixa de alimentação DC/DC">
+  <j l="montbuch056.html#wp10604" />
+ </i>
+ <i t="Instalar a caixa quebra-fogo PSIO">
+  <j l="montbuch1019.html#wp51883" />
+ </i>
+ <i t="Instalar as caixas do HiPath 4000">
+  <j l="montbuch039.html#wp14485" />
+ </i>
+ <i t="Instalar o AC4">
+  <j l="montbuch102.html#wp58436" />
+ </i>
+ <i t="Instruções de montagem">
+  <j l="montbuch04.html#wp7693" />
+ </i>
+ <i t="Interface">
+  <i t="Terminal de manutenção">
+   <j l="montbuch0214.html#wp12449" />
+  </i>
+ </i>
+ <i t="Juntas de terra entre as caixas individuais">
+  <j l="montbuch063.html#wp8616" />
+  <j l="montbuch065.html#wp5002" />
+ </i>
+ <i t="Juntas de terra para bases das caixas">
+  <j l="montbuch064.html#wp8175" />
+ </i>
+ <i t="Leis e Directivas">
+  <i t="CSA">
+   <j l="montbuch0119.html#wp31584" />
+  </i>
+ </i>
+ <i t="Ligação à terra">
+  <i t="bastidor de base">
+   <j l="montbuch066.html#wp6327" />
+  </i>
+  <i t="caixa base (versão EUA)">
+   <j l="montbuch067.html#wp8384" />
+  </i>
+  <i t="caixas AP 3700">
+   <j l="montbuch068.html#wp10334" />
+  </i>
+  <i t="caixas LTU (interna)">
+   <j l="montbuch067.html#wp8457" />
+  </i>
+  <i t="repartidor">
+   <j l="montbuch062.html#wp6789" />
+  </i>
+  <i t="sistema HiPath 4000">
+   <j l="montbuch06.html#wp6766" />
+  </i>
+ </i>
+ <i t="Ligação AC/DC (redundante)">
+  <j l="montbuch0721.html#wp40592" />
+ </i>
+ <i t="Ligação AC/DC com caixa LTUW">
+  <j l="montbuch0720.html#wp66043" />
+ </i>
+ <i t="Ligação da bateria na Powerbox">
+  <j l="montbuch0723.html#wp17834" />
+ </i>
+ <i t="Ligação da PSDXE">
+  <j l="montbuch0750.html#wp21293" />
+ </i>
+ <i t="Ligação DC através de alimentações externas">
+  <j l="montbuch0716.html#wp57451" />
+ </i>
+ <i t="Ligação DC com caixa UP/L80XF">
+  <j l="montbuch0720.html#wp66043" />
+ </i>
+ <i t="Ligação DC redundante">
+  <j l="montbuch0722.html#wp39013" />
+ </i>
+ <i t="Ligação dos módulos de linhas">
+  <j l="montbuch0913.html#wp110776" />
+ </i>
+ <i t="Ligação eléctrica">
+  <i t="caixas AP 3700">
+   <j l="montbuch0725.html#wp65055" />
+  </i>
+  <i t="com terra de ponto médio">
+   <j l="montbuch078.html#wp11336" />
+  </i>
+  <i t="LUNA/LPC80">
+   <j l="montbuch073.html#wp56365" />
+  </i>
+  <i t="powerbox">
+   <j l="montbuch074.html#wp9747" />
+  </i>
+  <i t="rede monofásica">
+   <j l="montbuch076.html#wp11857" />
+  </i>
+  <i t="rede trifásica">
+   <j l="montbuch075.html#wp6767" />
+  </i>
+  <i t="variantes">
+   <j l="montbuch072.html#wp9695" />
+  </i>
+ </i>
+ <i t="Ligação eléctrica e fonte de alimentação">
+  <j l="montbuch07.html#wp3522" />
+ </i>
+ <i t="Ligação interna de cabos">
+  <j l="montbuch08.html#wp19158" />
+ </i>
+ <i t="Ligações AC em alimentadores">
+  <j l="montbuch0711.html#wp35790" />
+ </i>
+ <i t="Ligações DC das caixas AP 3700">
+  <j l="montbuch0726.html#wp65041" />
+ </i>
+ <i t="Ligações dos cabos de sinalização/alarme">
+  <j l="montbuch0910.html#wp127772" />
+ </i>
+ <i t="Ligar a caixa de alimentação (Powerbox) no sistema">
+  <j l="montbuch0748.html#wp20867" />
+ </i>
+ <i t="Ligar a derivação da linha de rede">
+  <j l="montbuch086.html#wp21154" />
+ </i>
+ <i t="Ligar o cabo de sinalização">
+  <j l="montbuch082.html#wp19172" />
+ </i>
+ <i t="Ligar o cabo do alarme de serviço">
+  <j l="montbuch086.html#wp21154" />
+ </i>
+ <i t="Ligar os módulos de extensões">
+  <j l="montbuch0912.html#wp115099" />
+ </i>
+ <i t="Lista de pontes (jumpers)">
+  <j l="montbuch0915.html#wp125819" />
+ </i>
+ <i t="Manuais de referência">
+  <j l="montbuch016.html#wp25400" />
+ </i>
+ <i t="Marca de produto -Safety-">
+  <j l="montbuch0119.html#wp31921" />
+ </i>
+ <i t="Material para a montagem">
+  <j l="montbuch033.html#wp7954" />
+ </i>
+ <i t="Medidas preliminares para as linhas de rede">
+  <j l="montbuch0319.html#wp8455" />
+ </i>
+ <i t="Modos de funcionamento LPC80">
+  <j l="montbuch0715.html#wp57438" />
+ </i>
+ <i t="Módulo de fusíveis CMI">
+  <j l="montbuch0914.html#wp61498" />
+ </i>
+ <i t="Módulos de cabos externos">
+  <j l="montbuch09.html#wp126071" />
+ </i>
+ <i t="Molde para furar HVT MDFHX 6">
+  <j l="montbuch0523.html#wp18944" />
+ </i>
+ <i t="Molde para furar HVT MDFHX 8">
+  <j l="montbuch0524.html#wp18942" />
+ </i>
+ <i t="Montagem da âncora de protecção contra terremotos">
+  <j l="montbuch0320.html#wp8471" />
+ </i>
+ <i t="Montagem de bastidor">
+  <i t="AP 3700-13">
+   <j l="montbuch0517.html#wp27665" />
+  </i>
+  <i t="AP 3700-9">
+   <j l="montbuch0516.html#wp27588" />
+  </i>
+ </i>
+ <i t="Montagem do bastidor">
+  <j l="montbuch0512.html#wp20608" />
+  <i t="caixa CSPCI">
+   <j l="montbuch0513.html#wp20604" />
+  </i>
+  <i t="caixa LTUW">
+   <j l="montbuch023.html#wp12031" />
+  </i>
+  <i t="caixa UP">
+   <j l="montbuch0515.html#wp17481" />
+  </i>
+  <i t="caixa UPR">
+   <j l="montbuch0514.html#wp17439" />
+  </i>
+  <i t="pilha de Powerbox">
+   <j l="montbuch0518.html#wp4918" />
+  </i>
+ </i>
+ <i t="Montagem do bastidor CSPCI">
+  <i t="configuração duplex">
+   <j l="montbuch023.html#wp11981" />
+  </i>
+  <i t="configuração Simplex (Mono)">
+   <j l="montbuch023.html#wp12003" />
+  </i>
+ </i>
+ <i t="Montar as réguas de corte de 16 pares">
+  <j l="montbuch046.html#wp9954" />
+ </i>
+ <i t="Montar as réguas de corte de 24 pares">
+  <j l="montbuch047.html#wp7929" />
+ </i>
+ <i t="Pin-out dos cabos do repartidor">
+  <j l="montbuch099.html#wp49394" />
+ </i>
+ <i t="Portas da LAN (blindadas)">
+  <j l="montbuch0118.html#wp34933" />
+ </i>
+ <i t="Possibilidades de configuração para LPC80">
+  <j l="montbuch0714.html#wp57334" />
+ </i>
+ <i t="Powerbox UACD">
+  <j l="montbuch0738.html#wp40809" />
+ </i>
+ <i t="Powerbox UDCD">
+  <j l="montbuch0745.html#wp40900" />
+ </i>
+ <i t="Preparação da montagem">
+  <j l="montbuch032.html#wp8777" />
+ </i>
+ <i t="Procedimentos de montagem">
+  <j l="montbuch032.html#wp8767" />
+ </i>
+ <i t="Processador de administração e de dados">
+  <j l="montbuch0214.html#wp15109" />
+ </i>
+ <i t="Protecção contra sobretensão dos módulos">
+  <j l="montbuch098.html#wp127292" />
+ </i>
+ <i t="Protecção e segurança de dados">
+  <j l="montbuch0123.html#wp25216" />
+ </i>
+ <i t="Realtime Diagnostics System">
+  <j l="montbuch0214.html#wp12464" />
+ </i>
+ <i t="Rede simétrica">
+  <i t="apresentação">
+   <j l="montbuch1414.html#wp1145" />
+  </i>
+  <i t="seleccionar">
+   <j l="montbuch1415.html#wp1159" />
+  </i>
+ </i>
+ <i t="Redes comutadas">
+  <j l="montbuch0210.html#wp12166" />
+ </i>
+ <i t="Réguas de corte do repartidor HVT (versão IM - internacional)">
+  <j l="montbuch045.html#wp7889" />
+ </i>
+ <i t="Retirar as tampas">
+  <j l="montbuch0312.html#wp8705" />
+ </i>
+ <i t="Secções de linha RDIS">
+  <i t="verificar">
+   <j l="montbuch1417.html#wp1472" />
+  </i>
+ </i>
+ <i t="Servidores integrados">
+  <i t="secundários, descrição">
+   <j l="montbuch0215.html#wp12471" />
+  </i>
+ </i>
+ <i t="Servidores secundários integrados">
+  <i t="descrição">
+   <j l="montbuch0215.html#wp12471" />
+  </i>
+ </i>
+ <i t="Símbolos no manual">
+  <j l="montbuch017.html#wp24951" />
+ </i>
+ <i t="Sincronização das linhas de marcação directa">
+  <j l="montbuch1416.html#wp1399" />
+ </i>
+ <i t="Sincronização das linhas de rede da operadora">
+  <j l="montbuch1416.html#wp1359" />
+ </i>
+ <i t="Sincronização das linhas OPS e das linhas de rede">
+  <j l="montbuch1416.html#wp1435" />
+ </i>
+ <i t="Sincronizar linhas de marcação directa">
+  <j l="montbuch1416.html#wp1399" />
+ </i>
+ <i t="Sincronizar linhas de rede da operadora">
+  <j l="montbuch1416.html#wp1359" />
+ </i>
+ <i t="Sincronizar linhas OPS e linhas de rede">
+  <j l="montbuch1416.html#wp1435" />
+ </i>
+ <i t="Sistema de uma caixa AP 3300">
+  <j l="montbuch053.html#wp27576" />
+ </i>
+ <i t="Sistema de várias caixas AP 3300">
+  <j l="montbuch054.html#wp27582" />
+ </i>
+ <i t="Sistema HiPath 4000 de corrente alternada (não-redundante)">
+  <j l="montbuch023.html#wp11951" />
+ </i>
+ <i t="Standards UL e CSA">
+  <j l="montbuch0119.html#wp31584" />
+ </i>
+ <i t="Standards UL e CSA, (Tabela 1-1)">
+  <j l="montbuch0119.html#wp31889" />
+ </i>
+ <i t="Taxação">
+  <i t="Aplicações">
+   <j l="montbuch0214.html#wp12453" />
+  </i>
+ </i>
+ <i t="Testar">
+  <i t="CDR">
+   <j l="montbuch1423.html#wp1952" />
+  </i>
+  <i t="LCR">
+   <j l="montbuch1424.html#wp3362" />
+  </i>
+ </i>
+ <i t="Tipografias no manual">
+  <j l="montbuch017.html#wp24951" />
+ </i>
+ <i t="Tipos de servidor e respectivas aplicações">
+  <j l="montbuch0213.html#wp15178" />
+ </i>
+ <i t="Unidade de comutação">
+  <i t="Apresentação">
+   <j l="montbuch028.html#wp12098" />
+  </i>
+ </i>
+ <i t="Unidades de serviço">
+  <j l="montbuch0211.html#wp12179" />
+ </i>
+ <i t="Variantes de configuração com caixas AP 3700">
+  <j l="montbuch0519.html#wp27676" />
+ </i>
+ <i t="Variantes de montagem do HiPath 4000">
+  <j l="montbuch05.html#wp23688" />
+ </i>
+ <i t="Verificação">
+  <i t="drive MO">
+   <j l="montbuch1420.html#wp16798" />
+  </i>
+ </i>
+ <i t="Verificação do sistema">
+  <i t="ferramenta necessária">
+   <j l="montbuch142.html#wp1095" />
+  </i>
+ </i>
+ <i t="Verificar">
+  <i t="derivação do sistema">
+   <j l="montbuch1425.html#wp2130" />
+  </i>
+  <i t="hardware fornecido">
+   <j l="montbuch0316.html#wp8436" />
+  </i>
+  <i t="material para a montagem">
+   <j l="montbuch0318.html#wp8451" />
+  </i>
+  <i t="software fornecido">
+   <j l="montbuch0317.html#wp8441" />
+  </i>
+  <i t="verificar as secções de linha RDIS">
+   <j l="montbuch1417.html#wp1472" />
+  </i>
+ </i>
+ <i t="Verificar o disco rígido">
+  <j l="montbuch1421.html#wp1810" />
+ </i>
+</WebWorksHelpIX>

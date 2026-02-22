@@ -1,0 +1,5 @@
+[autorun]
+icon=favicon.ico
+open=shelexec index.htm
+shell\verb\command=shelexec index.htm
+shell\verb=HiPath Documentation - E-Doku V3.1

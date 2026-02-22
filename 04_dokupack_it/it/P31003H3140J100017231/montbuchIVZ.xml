@@ -1,0 +1,700 @@
+<?xml version='1.0' encoding='ISO-8859-1' ?>
+
+<WebWorksHelpTOC version="3.0">
+<i l="wwh3master.html" t="HiPath 4000 V4.0, Installation, Istruzioni di installazione, Edizione 1" />
+ <i l="montbuch01.html#wp24932" t="1 Introduzione ed istruzioni importanti
+">
+  <i l="montbuch012.html#wp32102" t="1.1 Breve descrizione del prodotto
+" />
+  <i l="montbuch013.html#wp24940" t="1.2 Gruppo di destinazione e requisiti
+" />
+  <i l="montbuch014.html#wp24943" t="1.3 Lavorare con il presente manuale
+">
+   <i l="montbuch015.html#wp25603" t="1.3.1 Struttura
+" />
+   <i l="montbuch016.html#wp25400" t="1.3.2 Manuali di riferimento
+" />
+   <i l="montbuch017.html#wp24951" t="1.3.3 Convenzioni tipografiche e simboli utilizzati
+" />
+  </i>
+  <i l="montbuch018.html#wp24994" t="1.4 Istruzioni di sicurezza
+">
+   <i l="montbuch019.html#wp25059" t="1.4.1 Istruzione di sicurezza, Pericolo
+" />
+   <i l="montbuch0110.html#wp25082" t="1.4.2 Istruzione di sicurezza, Attenzione
+" />
+   <i l="montbuch0111.html#wp25089" t="1.4.3 Istruzioni di sicurezza, Prudenza
+" />
+   <i l="montbuch0112.html#wp25100" t="1.4.4 Istruzioni generali
+" />
+   <i l="montbuch0113.html#wp31510" t="1.4.5 Comportamento in casi di emergenza
+" />
+   <i l="montbuch0114.html#wp31531" t="1.4.6 Segnalazione di incidenti
+" />
+  </i>
+  <i l="montbuch0115.html#wp25169" t="1.5 Istruzioni di sicurezza e richieste specifiche
+">
+   <i l="montbuch0116.html#wp31539" t="1.5.1 Alimentazione
+" />
+   <i l="montbuch0117.html#wp31974" t="1.5.2 Comportamento dei cavi del sistema HiPath in caso di incendio
+" />
+   <i l="montbuch0118.html#wp35012" t="1.5.3 Cablaggio schermato delle connessioni LAN
+" />
+   <i l="montbuch0119.html#wp31584" t="1.5.4 Standard UL e CSA, Stati Uniti e Canada
+">
+    <i l="montbuch0119.html#wp31921" t="1.5.4.1 Marchio -Safety-
+" />
+   </i>
+   <i l="montbuch0120.html#wp31894" t="1.5.5 FCC e conformità IC, Stati Uniti e Canada
+">
+    <i l="montbuch0120.html#wp31612" t="1.5.5.1 Registrazione FCC e richieste
+" />
+   </i>
+   <i l="montbuch0121.html#wp31849" t="1.5.6 Conformità alla Industry Canada
+">
+    <i l="montbuch0121.html#wp31852" t="1.5.6.1 Restrizioni per la connessione delle apparecchiature
+" />
+    <i l="montbuch0121.html#wp31855" t="1.5.6.2 Ringer Equivalence Number (REN)
+" />
+   </i>
+   <i l="montbuch0122.html#wp31858" t="1.5.7 Informazioni integrative, Stati Uniti
+" />
+  </i>
+  <i l="montbuch0123.html#wp25216" t="1.6 Protezione e sicurezza dei dati
+" />
+  <i l="montbuch0124.html#wp26042" t="1.7 Feedback sulla documentazione
+" />
+ </i>
+ <i l="montbuch02.html#wp15349" t="2 Cenni generali
+">
+  <i l="montbuch022.html#wp7439" t="2.1 Configurazione del sistema
+">
+   <i l="montbuch023.html#wp11949" t="2.1.1 Sistema HiPath 4000 non ridondante a corrente alternata
+">
+    <i l="montbuch023.html#wp17583" t="2.1.1.1 Cabinet CSPCI
+" />
+    <i l="montbuch023.html#wp11981" t="2.1.1.2 Duplex
+" />
+    <i l="montbuch023.html#wp12003" t="2.1.1.3 Mono
+" />
+    <i l="montbuch023.html#wp12031" t="2.1.1.4 Portaschede LTUW
+" />
+   </i>
+   <i l="montbuch024.html#wp11862" t="2.1.2 Sistema HiPath 4000 ridondante a corrente alternata
+" />
+   <i l="montbuch025.html#wp11885" t="2.1.3 Sistema HiPath 4000 ridondante a corrente continua
+" />
+   <i l="montbuch026.html#wp21960" t="2.1.4 Cabinet AP 3700
+" />
+   <i l="montbuch027.html#wp22132" t="2.1.5 Survivability Server
+" />
+  </i>
+  <i l="montbuch028.html#wp15081" t="2.2 Unità di commutazione
+">
+   <i l="montbuch029.html#wp12146" t="2.2.1 Unità di controllo centrale
+" />
+   <i l="montbuch0210.html#wp12166" t="2.2.2 Reti commutate
+" />
+   <i l="montbuch0211.html#wp12179" t="2.2.3 Unità di servizio
+" />
+  </i>
+  <i l="montbuch0212.html#wp12194" t="2.3 Portaschede di telefonia
+" />
+  <i l="montbuch0213.html#wp12216" t="2.4 Server esterni
+">
+   <i l="montbuch0214.html#wp15109" t="2.4.1 Processore di gestione e dati (ADP)
+">
+    <i l="montbuch0214.html#wp12413" t="2.4.1.1 Messa in funzione del sistema
+" />
+    <i l="montbuch0214.html#wp12436" t="2.4.1.2 Accesso DAD (Dialogo Direct AMO)
+" />
+    <i l="montbuch0214.html#wp12440" t="2.4.1.3 Manutenzione remota e amministrazione
+" />
+    <i l="montbuch0214.html#wp12447" t="2.4.1.4 Interfaccia locale del terminale di manutenzione
+" />
+    <i l="montbuch0214.html#wp12451" t="2.4.1.5 Documentazione degli addebiti (CDR)
+" />
+    <i l="montbuch0214.html#wp12455" t="2.4.1.6 Misurazione del traffico ed applicazione delle statistiche
+" />
+    <i l="montbuch0214.html#wp12459" t="2.4.1.7 Sicurezza del sistema
+" />
+    <i l="montbuch0214.html#wp12463" t="2.4.1.8 RDS
+" />
+    <i l="montbuch0214.html#wp12466" t="2.4.1.9 HSD
+" />
+   </i>
+  </i>
+  <i l="montbuch0215.html#wp12469" t="2.5 Server interno
+">
+   <i l="montbuch0216.html#wp12473" t="2.5.1 Unità di controllo centrale del server interno
+" />
+  </i>
+ </i>
+ <i l="montbuch03.html#wp14696" t="3 Preparazioni per il montaggio
+">
+  <i l="montbuch032.html#wp8767" t="3.1 Processi di montaggio in sintesi
+" />
+  <i l="montbuch033.html#wp7953" t="3.2 Materiale di montaggio
+" />
+  <i l="montbuch034.html#wp8101" t="3.3 Ispezione del luogo di installazione
+" />
+  <i l="montbuch035.html#wp8106" t="3.4 Presa in consegna del sistema
+" />
+  <i l="montbuch036.html#wp8110" t="3.5 Verificare se sono presenti danneggiamenti di trasporto
+" />
+  <i l="montbuch037.html#wp8115" t="3.6 Sballare il sistema
+" />
+  <i l="montbuch038.html#wp8182" t="3.7 Scaricare un sistema dotato di base a rulli
+" />
+  <i l="montbuch039.html#wp8239" t="3.8 Disposizione dei cabinet
+" />
+  <i l="montbuch0310.html#wp8266" t="3.9 Livellare il sistema
+">
+   <i l="montbuch0310.html#wp14878" t="3.9.1 Livellare una base a rulli
+" />
+   <i l="montbuch0311.html#wp17947" t="3.9.2 Livellare un cabinet fisso AP 3700-9
+" />
+  </i>
+  <i l="montbuch0312.html#wp8705" t="3.10 Rimuovere le coperture
+">
+   <i l="montbuch0312.html#wp15021" t="3.10.1 Coperture frontali AP 3300
+" />
+   <i l="montbuch0313.html#wp15274" t="3.10.2 Coperture frontali AP 3700
+" />
+   <i l="montbuch0314.html#wp8326" t="3.10.3 Coperture posteriori AP 3300
+" />
+  </i>
+  <i l="montbuch0315.html#wp8395" t="3.11 Targhette adesive importanti
+" />
+  <i l="montbuch0316.html#wp8434" t="3.12 Eseguire un controllo della fornitura: hardware
+" />
+  <i l="montbuch0317.html#wp8440" t="3.13 Eseguire un controllo della fornitura: software
+" />
+  <i l="montbuch0318.html#wp8450" t="3.14 Eseguire un controllo della fornitura: materiale di montaggio
+" />
+  <i l="montbuch0319.html#wp8453" t="3.15 Preparare le linee urbane
+" />
+  <i l="montbuch0320.html#wp8471" t="3.16 Montare le ancore antisismiche
+" />
+  <i l="montbuch0321.html#wp8475" t="3.17 Pile di cabinet di HiPath 4000
+" />
+  <i l="montbuch0322.html#wp8722" t="3.18 Montaggio delle canaline cavi
+" />
+ </i>
+ <i l="montbuch04.html#wp3905" t="4 Istruzioni speciali di montaggio
+">
+  <i l="montbuch042.html#wp10291" t="4.1 Estrarre le schede a 24 porte
+">
+   <i l="montbuch043.html#wp7776" t="4.1.1 Adattatore SIVAPAC-SIPAC
+" />
+   <i l="montbuch044.html#wp7840" t="4.1.2 Installare l'adattatore 2
+" />
+  </i>
+  <i l="montbuch045.html#wp7888" t="4.2 Strisce di separazione (versione IM)
+">
+   <i l="montbuch046.html#wp7897" t="4.2.1 Montare le strisce di separazione a 16DA su un permutatore di nuovo tipo (versione IM)
+" />
+   <i l="montbuch047.html#wp7928" t="4.2.2 Montare le strisce di separazione a 24DA su un permutatore del tipo precedente
+" />
+  </i>
+  <i l="montbuch048.html#wp10145" t="4.3 Montare i cabinet AP 3700 in armadio da 19&quot;
+" />
+  <i l="montbuch049.html#wp10348" t="4.4 Connessione dello schermo sul punto di uscita del telaio dell'LTU
+" />
+ </i>
+ <i l="montbuch05.html#wp5305" t="5 Varianti di installazione
+">
+  <i l="montbuch052.html#wp22280" t="5.1 Installazione con cabinet standard
+">
+   <i l="montbuch053.html#wp27679" t="5.1.1 Sistema ad un cabinet
+" />
+  </i>
+  <i l="montbuch054.html#wp27685" t="5.2 Sistema a più cabinet
+" />
+  <i l="montbuch055.html#wp20355" t="5.3 Installazione del cabinet di alimentazione AC/DC
+" />
+  <i l="montbuch056.html#wp10604" t="5.4 Installazione del cabinet di alimentazione DC/DC
+" />
+  <i l="montbuch057.html#wp18030" t="5.5 Installazione a pavimento
+">
+   <i l="montbuch058.html#wp23265" t="5.5.1 Cabinet CSPCI nel rack UCS, pila 1
+" />
+   <i l="montbuch059.html#wp23270" t="5.5.2 Cabinet CSPCI in armadio a 19&quot; esterno
+" />
+   <i l="montbuch0510.html#wp23607" t="5.5.3 Installazione a pavimento HiPath 4000 (configurazione massima)
+" />
+  </i>
+  <i l="montbuch0511.html#wp13589" t="5.6 Rappresentazione schematica della disposizione dei cavi (versione IM)
+" />
+  <i l="montbuch0512.html#wp20607" t="5.7 Equipaggiamento dei portaschede
+">
+   <i l="montbuch0513.html#wp20604" t="5.7.1 Cabinet CSPCI
+">
+    <i l="montbuch0513.html#wp20945" t="5.7.1.1 Cabinet duplex
+" />
+    <i l="montbuch0513.html#wp22515" t="5.7.1.2 Cabinet simplex (mono)
+" />
+   </i>
+   <i l="montbuch0514.html#wp17439" t="5.7.2 Cabinet UPR
+" />
+   <i l="montbuch0515.html#wp17481" t="5.7.3 Cabinet UP non ridondante
+" />
+   <i l="montbuch0516.html#wp27691" t="5.7.4 AP 3700-9
+" />
+   <i l="montbuch0517.html#wp24327" t="5.7.5 AP 3700-13 (cabinet di espansione)
+" />
+   <i l="montbuch0518.html#wp4918" t="5.7.6 Pila cabinet di alimentazione ridondante
+" />
+  </i>
+  <i l="montbuch0519.html#wp27779" t="5.8 Installazione con cabinet AP 3700
+">
+   <i l="montbuch0520.html#wp27783" t="5.8.1 Connessione di AP 3700-9 ad L80XF/LTUW
+" />
+   <i l="montbuch0521.html#wp27790" t="5.8.2 Connessione di AP 3700-13 a CSPCI
+" />
+   <i l="montbuch0522.html#wp27797" t="5.8.3 Regole di installazione di AP 3700 ed esempi con armadi a 19&quot;
+">
+    <i l="montbuch0522.html#wp27799" t="5.8.3.1 Modelli di armadi appropriati
+" />
+    <i l="montbuch0522.html#wp27828" t="5.8.3.2 Esempio di installazione di AP 3700 o AP3700 IP in armadio a 25 unità di
+" />
+    <i l="#wp" t="
+" />
+    <i l="montbuch0522.html#wp27845" t="5.8.3.3 Esempio di installazione di CSPCI con AP 3700 in armadio a 37 unità di
+" />
+    <i l="#wp" t="
+" />
+    <i l="montbuch0522.html#wp27863" t="5.8.3.4 Esempio di installazione di CSPCI con AP 3700 in armadio a 42 unità di
+" />
+    <i l="#wp" t="
+" />
+    <i l="montbuch0522.html#wp27881" t="5.8.3.5 Esempio di installazione di CSPCI con AP 3700 in armadio a 47 unità di
+" />
+    <i l="#wp" t="
+" />
+   </i>
+  </i>
+  <i l="montbuch0523.html#wp18944" t="5.9 Schema di montaggio dell'MDFHX 6 (versione IM)
+" />
+  <i l="montbuch0524.html#wp18942" t="5.10 Schema di montaggio dell'MDFHX 8 (versione IM)
+" />
+ </i>
+ <i l="montbuch06.html#wp3453" t="6 Connessione a terra del sistema HiPath 4000
+">
+  <i l="montbuch062.html#wp6789" t="6.1 Collegare a terra il permutatore (versione IM)
+" />
+  <i l="montbuch063.html#wp6773" t="6.2 Connessione e collegamento a terra dei cabinet
+">
+   <i l="montbuch064.html#wp8618" t="6.2.1 Collegare a terra i cabinet di base
+" />
+   <i l="montbuch065.html#wp8177" t="6.2.2 Montare i coprigiunti di messa a terra tra i singoli cabinet
+" />
+  </i>
+  <i l="montbuch066.html#wp6320" t="6.3 Connessione a terra del sistema (versione IM)
+" />
+  <i l="montbuch067.html#wp8383" t="6.4 Connessione a terra del sistema (versione US)
+" />
+  <i l="montbuch068.html#wp10319" t="6.5 Connessione a terra dei cabinet del sistema AP 3700
+" />
+  <i l="montbuch069.html#wp6335" t="6.6 Connessione a terra generale
+" />
+ </i>
+ <i l="montbuch07.html#wp3522" t="7 Attacco di rete e alimentazione
+">
+  <i l="montbuch072.html#wp24399" t="7.1 Attacco di rete
+">
+   <i l="montbuch073.html#wp56364" t="7.1.1 Attacco di rete tramite alimentatori LUNA/LPC80
+" />
+   <i l="montbuch074.html#wp9747" t="7.1.2 Attacco di rete tramite cabinet di alimentazione
+" />
+  </i>
+  <i l="montbuch075.html#wp35506" t="7.2 Attacco alla rete trifase
+" />
+  <i l="montbuch076.html#wp35329" t="7.3 Attacco alla rete monofase
+" />
+  <i l="montbuch077.html#wp12559" t="7.4 Schema complessivo di connessione alla rete 1
+" />
+  <i l="montbuch078.html#wp13024" t="7.5 Attacco alla rete trifase o monofase con connessione di terra (versione IM)
+" />
+  <i l="montbuch079.html#wp4906" t="7.6 Schema della connessione alla rete 2 (versione IM)
+" />
+  <i l="montbuch0710.html#wp41951" t="7.7 Alimentazione
+" />
+  <i l="montbuch0711.html#wp35790" t="7.8 Connessioni della AC agli alimentatori
+">
+   <i l="montbuch0712.html#wp65923" t="7.8.1 Posare i cavi di alimentazione di rete nei sistemi HiPath 4000 non ridondanti a corrente alternata
+" />
+   <i l="montbuch0713.html#wp64826" t="7.8.2 Collegare il cavo di alimentazione al cabinet CSPCI
+" />
+  </i>
+  <i l="montbuch0714.html#wp57333" t="7.9 Opzioni di impostazione dell'LPC80 (versione IM)
+">
+   <i l="montbuch0715.html#wp57375" t="7.9.1 Cambio delle modalità di funzionamento
+" />
+  </i>
+  <i l="montbuch0716.html#wp57451" t="7.10 Connessione della DC tramite modulo di alimentazione esterno (versione IM)
+">
+   <i l="montbuch0717.html#wp65701" t="7.10.1 Posare i cavi di alimentazione nei sistemi HiPath 4000 ridondanti a corrente
+" />
+   <i l="#wp" t="
+" />
+   <i l="montbuch0718.html#wp65978" t="7.10.2 Posare i cavi di alimentazione da UACD/UDCD ad HiPath 4000
+" />
+   <i l="montbuch0719.html#wp65361" t="7.10.3 Collegare il cavo della DC al cabinet CSPCI
+" />
+  </i>
+  <i l="montbuch0720.html#wp66043" t="7.11 Connessione della DC al cabinet UP/L80XF (versione IM)
+" />
+  <i l="montbuch0721.html#wp40592" t="7.12 Connessione dell'AC/DC con cabinet LTUW ridondante
+" />
+  <i l="montbuch0722.html#wp39013" t="7.13 Connessione della DC al cabinet UPR/LTUW ridondante (versione IM)
+">
+   <i l="montbuch0723.html#wp35758" t="7.13.1 Collegare la batteria al cabinet di alimentazione (versione IM)
+" />
+   <i l="montbuch0724.html#wp17957" t="7.13.2 Collegare l'MDF per sistemi non ridondanti (versione IM)
+" />
+  </i>
+  <i l="montbuch0725.html#wp65019" t="7.14 Connessione della AC/DC ad AP 3700
+">
+   <i l="montbuch0725.html#wp65023" t="7.14.1 Connessione della AC ad AP 3700-9/AP 3700-13
+" />
+   <i l="montbuch0726.html#wp65034" t="7.14.2 Connessione della DC ad AP 3700-9/AP 3700-13
+" />
+   <i l="montbuch0727.html#wp70364" t="7.14.3 Connessione della AC di AP 3700 nell'armadio a 19&quot;
+" />
+   <i l="montbuch0728.html#wp71264" t="7.14.4 Connessione della DC di AP 3700 con DCDR (unità di protezione)
+" />
+   <i l="montbuch0729.html#wp76107" t="7.14.5 Connessione della DC di AP 3700 con DCDR (kit DC per armadio a 19&quot;)
+" />
+   <i l="montbuch0730.html#wp77219" t="7.14.6 Vista posteriore della connessione DCDR
+" />
+   <i l="montbuch0731.html#wp75492" t="7.14.7 Connessione della DC di AP 3700 al ripartitore MDF
+" />
+  </i>
+  <i l="montbuch0732.html#wp79061" t="7.15 UACD (PSR930/PSR930E) - Montaggio 19&quot;
+">
+   <i l="montbuch0733.html#wp88684" t="7.15.1 Codici del cabinet di alimentazione UACD (PSR930/PSR930E)
+" />
+   <i l="montbuch0734.html#wp79493" t="7.15.2 Connessione della AC/DC con UACD (PSR930/PSR930E) in armadio a 19&quot; con AP3700
+" />
+   <i l="montbuch0735.html#wp84589" t="7.15.3 Connessione della AC/DC con UACD (PSR930/PSR930E) in armadio a 19&quot; con UPR/LTUW
+" />
+   <i l="montbuch0736.html#wp87712" t="7.15.4 Varianti di attacchi di rete di UACD (PSR930/PSR930E)
+">
+    <i l="montbuch0736.html#wp100244" t="7.15.4.1 Connessione alla rete trifase
+" />
+    <i l="montbuch0736.html#wp81747" t="7.15.4.2 Connessione alla rete monofase
+" />
+    <i l="montbuch0736.html#wp88116" t="7.15.4.3 Connessione alla rete bifase
+" />
+    <i l="montbuch0736.html#wp87951" t="7.15.4.4 Connessione ad un collegamento a triangolo
+" />
+   </i>
+   <i l="montbuch0737.html#wp81091" t="7.15.5 Connessione della batteria all'UACD (PSR930/PSR930E)
+" />
+  </i>
+  <i l="montbuch0738.html#wp74824" t="7.16 UACD
+">
+   <i l="montbuch0739.html#wp41071" t="7.16.1 Codici dei dispositivi UACD
+" />
+   <i l="montbuch0740.html#wp18247" t="7.16.2 Attacchi UACD 1
+" />
+   <i l="montbuch0741.html#wp19063" t="7.16.3 Attacchi UACD 2
+" />
+  </i>
+  <i l="montbuch0742.html#wp66786" t="7.17 Cabinet gestione batteria del portaschede L80XF
+">
+   <i l="montbuch0743.html#wp67467" t="7.17.1 Codici del cabinet di gestione della batteria
+" />
+   <i l="montbuch0744.html#wp68408" t="7.17.2 Modulo di gestione della batteria - schema di connessione
+" />
+  </i>
+  <i l="montbuch0745.html#wp19834" t="7.18 UDCD, soltanto Nord America
+">
+   <i l="montbuch0746.html#wp40929" t="7.18.1 Codici dei dispositivi UDCD, soltanto Nord-America
+" />
+   <i l="montbuch0747.html#wp19984" t="7.18.2 Schema di connessione del cabinet 1 UDCD
+" />
+  </i>
+  <i l="montbuch0748.html#wp20866" t="7.19 Collegare il cabinet di alimentazione
+">
+   <i l="montbuch0749.html#wp21082" t="7.19.1 Collegare l'MDF per sistemi ridondanti (versione IM)
+" />
+  </i>
+  <i l="montbuch0750.html#wp41400" t="7.20 Connessione del PSDXE
+" />
+  <i l="montbuch0751.html#wp21294" t="7.21 Formula di calcolo per il cavo della batteria (versione IM)
+" />
+ </i>
+ <i l="montbuch08.html#wp5958" t="8 Cablaggio interno
+">
+  <i l="montbuch082.html#wp19171" t="8.1 Collegare i cavi di segnalazione
+">
+   <i l="montbuch083.html#wp28369" t="8.1.1 Rappresentazione del cablaggio CSPCI (portaschede RTM) su L80XF/LTUW/AP 3700 (scheda LTUCA)
+" />
+   <i l="montbuch084.html#wp15989" t="8.1.2 Schema di cablaggio della periferia CSPCI
+" />
+  </i>
+  <i l="montbuch085.html#wp21369" t="8.2 Connessione LAN
+" />
+  <i l="montbuch086.html#wp21154" t="8.3 Collegare i cavi di allarme di servizio ed il bypass della linea esterna
+" />
+ </i>
+ <i l="montbuch09.html#wp720" t="9 Schede cavi esterne
+">
+  <i l="montbuch092.html#wp125754" t="9.1 Struttura del permutatore MDFHX6 (versione IM)
+">
+   <i l="montbuch093.html#wp125842" t="9.1.1 Disposizione dei cavi tra LTU ed MDF (versione IM)
+" />
+   <i l="montbuch094.html#wp158792" t="9.1.2 Disposizione dei cavi tra il cabinet AP3700-13 e l'MDF (vers. IM)
+" />
+  </i>
+  <i l="montbuch095.html#wp135332" t="9.2 Struttura del permutatore MDFHX8 (versione IM)
+">
+   <i l="montbuch096.html#wp135393" t="9.2.1 Disposizione dei cavi tra LTU ed MDF (versione IM)
+" />
+   <i l="montbuch097.html#wp158811" t="9.2.2 Disposizione dei cavi tra il cabinet AP3700-13 e l'MDF (vers. IM)
+" />
+  </i>
+  <i l="montbuch098.html#wp127296" t="9.3 Protezione da sovratensione delle schede (versione IM)
+" />
+  <i l="montbuch099.html#wp4327" t="9.4 Connessioni dei cavi al permutatore (versione IM)
+" />
+  <i l="montbuch0910.html#wp126032" t="9.5 Connessione del cavo di segnalazione/allarme sull'MDF (versione IM)
+" />
+  <i l="montbuch0911.html#wp111072" t="9.6 Connessione di schede d'attacco utente/linea
+">
+   <i l="montbuch0912.html#wp95313" t="9.6.1 Codici delle schede d'attacco d'utente
+">
+    <i l="montbuch0912.html#wp112581" t="9.6.1.1 Connessione delle schede d'attacco d'utente
+" />
+   </i>
+   <i l="montbuch0913.html#wp125779" t="9.6.2 Codici delle schede di linea urbana
+">
+    <i l="montbuch0913.html#wp131153" t="9.6.2.1 Connessione delle schede di linea urbana all'MDF
+" />
+    <i l="montbuch0913.html#wp101598" t="9.6.2.2 Connessione all'MDF con selezione passante
+" />
+    <i l="montbuch0913.html#wp102584" t="9.6.2.3 Connessione all'MDF con documentazione degli addebiti e selezione
+" />
+    <i l="#wp" t="
+" />
+    <i l="montbuch0913.html#wp134201" t="9.6.2.4 Connessione all'MDF con documentazione degli addebiti senza selezione passante
+" />
+   </i>
+  </i>
+  <i l="montbuch0914.html#wp133459" t="9.7 Connessione delle schede di protezione CMI (versione IM)
+" />
+  <i l="montbuch0915.html#wp125818" t="9.8 Creare una lista di smistamento (versione IM)
+">
+   <i l="montbuch0916.html#wp35326" t="9.8.1 Disposizione di sistema della striscia di separazione 16/24 DA
+" />
+   <i l="montbuch0917.html#wp48709" t="9.8.2 Disposizione di rete della striscia di smistamento 25/35 DA
+" />
+  </i>
+ </i>
+ <i l="montbuch10.html#wp22737" t="10 Installazione delle periferiche
+">
+  <i l="montbuch102.html#wp48577" t="10.1 Installare il posto operatore AC4
+">
+   <i l="montbuch103.html#wp48625" t="10.1.1 Eseguire una controllo del luogo di installazione
+" />
+   <i l="montbuch104.html#wp48657" t="10.1.2 Collegare il cavetto del microtelefono dell'AC4
+" />
+   <i l="montbuch105.html#wp48706" t="10.1.3 Collegare i cavi AC all'unità di controllo
+" />
+   <i l="montbuch106.html#wp48740" t="10.1.4 Apporre la mascherina della tastiera di AC4
+" />
+   <i l="montbuch107.html#wp32394" t="10.1.5 Cablare il posto operatore AC4
+" />
+   <i l="montbuch108.html#wp32803" t="10.1.6 Collegare AC4 ad una presa UAE6
+" />
+   <i l="montbuch109.html#wp48850" t="10.1.7 Pacchetti d'ordine di AC4
+" />
+   <i l="montbuch1010.html#wp48895" t="10.1.8 Codici d'ordine di AC4
+" />
+   <i l="montbuch1011.html#wp28957" t="10.1.9 Connessione di AC4 ad UCON (mondo)
+" />
+   <i l="montbuch1012.html#wp54791" t="10.1.10 Accendere il posto operatore AC4
+" />
+  </i>
+  <i l="montbuch1013.html#wp55632" t="10.2 Connessione al cabinet di clock interno AICB
+" />
+  <i l="montbuch1014.html#wp46050" t="10.3 Connessione del terminale di servizio
+" />
+  <i l="montbuch1015.html#wp68881" t="10.4 Hicom Teleservice HTS
+" />
+  <i l="montbuch1016.html#wp10797" t="10.5 Collegamento della linea
+">
+   <i l="montbuch1017.html#wp56477" t="10.5.1 Collegare le periferiche esterne per il telelavoro
+" />
+   <i l="montbuch1018.html#wp70231" t="10.5.2 Collegare le linee ISDN
+">
+    <i l="montbuch1018.html#wp70233" t="10.5.2.1 PNE / PBXXX Back to Back con modem e DIUN2
+" />
+    <i l="montbuch1018.html#wp50343" t="10.5.2.2 PNE / PBXXX Back to Back con modem e DIUN2
+" />
+    <i l="montbuch1018.html#wp50668" t="10.5.2.3 PNE / PBXXX Back to Back in Single Card BOX con DIUN2
+" />
+    <i l="montbuch1018.html#wp51168" t="10.5.2.4 PNE / PBXXX Back to Back con modem in emulazione DIUS2 con
+" />
+    <i l="#wp" t="
+" />
+    <i l="montbuch1018.html#wp51447" t="10.5.2.5 CDG / PBXXX come gateway, completamente integrato
+" />
+    <i l="montbuch1018.html#wp51613" t="10.5.2.6 CDG / PBXXX con DIUN2 come gateway, parzialmente integrato
+" />
+   </i>
+   <i l="montbuch1019.html#wp51850" t="10.5.3 Cordless Multicell Integration (CMI)
+">
+    <i l="montbuch1019.html#wp38189" t="10.5.3.1 Collegamento di rete della CMI (V2.1/UP0/E) per alimentazione locale
+" />
+   </i>
+  </i>
+  <i l="montbuch1020.html#wp51875" t="10.6 Installare il cabinet di break out
+" />
+  <i l="montbuch1021.html#wp52539" t="10.7 Installare l'adattatore di distanza
+" />
+  <i l="montbuch1022.html#wp52578" t="10.8 Installare e configurare il Server Message Stream di HiPath ProCenter
+" />
+  <i l="montbuch1023.html#wp52581" t="10.9 Installare il cabinet interfaccia della musica su attesa
+" />
+  <i l="montbuch1024.html#wp52587" t="10.10 Installare i moduli adattatori Optiset E
+" />
+ </i>
+ <i l="montbuch12.html#wp720" t="11 Installazione della IPDA
+">
+  <i l="montbuch122.html#wp15214" t="11.1 Cenni generali
+" />
+  <i l="montbuch123.html#wp15372" t="11.2 Varianti di connessione IPDA
+">
+   <i l="montbuch123.html#wp15374" t="11.2.1 Connessione ad AP 3700-9 IP
+" />
+   <i l="montbuch124.html#wp15538" t="11.2.2 Connessione a LTUW/L80XF
+" />
+  </i>
+ </i>
+ <i l="montbuch13.html#wp720" t="12 Avvio del sistema
+">
+  <i l="montbuch132.html#wp15833" t="12.1 Concludere l'installazione
+" />
+  <i l="montbuch133.html#wp16250" t="12.2 Test preliminare (prima dell'accensione)
+">
+   <i l="montbuch134.html#wp16259" t="12.2.1 Controllare la posizione delle schede
+" />
+   <i l="montbuch135.html#wp19401" t="12.2.2 Controllare le connessioni dei cavi di segnalazione
+" />
+   <i l="montbuch136.html#wp15543" t="12.2.3 Controllare le connessioni del distributore di corrente
+" />
+  </i>
+  <i l="montbuch137.html#wp17732" t="12.3 Accendere un sistema HiPath 4000 non ridondante a corrente alternata.
+" />
+  <i l="montbuch138.html#wp17729" t="12.4 Accendere i cabinet 1 e 2 di un sistema HiPath 4000 ridondante a corrente
+" />
+  <i l="#wp" t="
+" />
+  <i l="montbuch139.html#wp17583" t="12.5 Accendere i cabinet 3 e 4 di un sistema HiPath 4000 ridondante a corrente
+" />
+  <i l="#wp" t="
+" />
+  <i l="montbuch1310.html#wp17631" t="12.6 Accendere il cabinet 1 del sistema HiPath 4000 a corrente continua
+" />
+  <i l="montbuch1311.html#wp17651" t="12.7 Accendere il cabinet 2 del sistema HiPath 4000 a corrente continua
+" />
+  <i l="montbuch1312.html#wp17674" t="12.8 Accendere il cabinet 3 del sistema HiPath 4000 a corrente continua
+" />
+  <i l="montbuch1313.html#wp17684" t="12.9 Accendere il cabinet 4 del sistema HiPath 4000 a corrente continua
+" />
+  <i l="montbuch1314.html#wp15562" t="12.10 Installare PROCOMM PLUS
+" />
+  <i l="montbuch1315.html#wp15515" t="12.11 Attivare la batteria dell'orologio di sistema sulla scheda DSCXL
+" />
+  <i l="montbuch1316.html#wp15496" t="12.12 Impostare la data e l'ora
+" />
+  <i l="montbuch1317.html#wp15705" t="12.13 Installare il database del cliente
+">
+   <i l="montbuch1318.html#wp12068" t="12.13.1 Database generato dal fornitore
+" />
+   <i l="montbuch1319.html#wp12155" t="12.13.2 Database generato in loco
+" />
+  </i>
+  <i l="montbuch1320.html#wp11486" t="12.14 Avvio del sistema
+" />
+  <i l="montbuch1321.html#wp11561" t="12.15 Connessione della TAP (versione IM)
+">
+   <i l="montbuch1322.html#wp16226" t="12.15.1 Controllare il generatore di chiamata
+" />
+  </i>
+  <i l="montbuch1323.html#wp15650" t="12.16 Applicare le coperture
+" />
+ </i>
+ <i l="montbuch14.html#wp4547" t="13 Controllo del sistema
+">
+  <i l="montbuch142.html#wp4550" t="13.1 Strumenti necessari
+" />
+  <i l="montbuch143.html#wp16438" t="13.2 Controllare le schede
+" />
+  <i l="montbuch144.html#wp16441" t="13.3 Controllare le linee
+" />
+  <i l="montbuch145.html#wp16914" t="13.4 Controllare il terminale AC4
+" />
+  <i l="montbuch146.html#wp17042" t="13.5 Eseguire un test del terminale per non vedenti
+" />
+  <i l="montbuch147.html#wp16510" t="13.6 Interrogare e controllare le funzionalità
+" />
+  <i l="montbuch148.html#wp16514" t="13.7 Test della funzione di restart ed ALUM
+" />
+  <i l="montbuch149.html#wp16526" t="13.8 Copia di sicurezza dei dati del cliente
+" />
+  <i l="montbuch1410.html#wp16534" t="13.9 Impostazione ed attivazione della funzione HTS
+" />
+  <i l="montbuch1411.html#wp16568" t="13.10 Controllare il generatore di chiamata
+" />
+  <i l="montbuch1412.html#wp15288" t="13.11 Controllare la connessione tra l'attacco d'utente e l'MDF
+" />
+  <i l="montbuch1413.html#wp1139" t="13.12 Controllare i dispositivi di trasmissione
+">
+   <i l="montbuch1414.html#wp1143" t="13.12.1 Creare la simmetria di rete
+" />
+   <i l="montbuch1415.html#wp1157" t="13.12.2 Rilevare la simmetria di rete
+" />
+   <i l="montbuch1416.html#wp1218" t="13.12.3 Selezionare la simmetria di rete
+">
+    <i l="montbuch1416.html#wp1357" t="13.12.3.1 Sincronizzare le linee esterne di commutazione
+" />
+    <i l="montbuch1416.html#wp1397" t="13.12.3.2 Sincronizzare le linee di selezione passante
+" />
+    <i l="montbuch1416.html#wp1433" t="13.12.3.3 Sincronizzare le linee OPS e le linee esterne
+" />
+   </i>
+   <i l="montbuch1417.html#wp1470" t="13.12.4 Controllare le sezioni di linea ISDN
+" />
+   <i l="montbuch1418.html#wp2713" t="13.12.5 Controllare le sezioni di linea T1
+" />
+   <i l="montbuch1419.html#wp1646" t="13.12.6 Registrare le ID dei record di dati
+" />
+  </i>
+  <i l="montbuch1420.html#wp16798" t="13.13 Controllare l'unità MO
+" />
+  <i l="montbuch1421.html#wp1808" t="13.14 Controllare il disco rigido
+" />
+  <i l="montbuch1422.html#wp1825" t="13.15 Controllare le prestazioni del sistema e i server
+">
+   <i l="montbuch1423.html#wp1950" t="13.15.1 Test CDR
+" />
+   <i l="montbuch1424.html#wp1997" t="13.15.2 Test LCR
+" />
+  </i>
+  <i l="montbuch1425.html#wp2128" t="13.16 Controllo del bypass di sistema
+" />
+  <i l="montbuch1426.html#wp17173" t="13.17 Corsi di addestramento per il cliente (versione IM)
+" />
+ </i>
+ <i l="montbuch15.html#wp9193" t="14 Espansione del sistema
+">
+  <i l="montbuch152.html#wp9433" t="14.1 Configurazione del sistema espansa
+" />
+  <i l="montbuch153.html#wp8749" t="14.2 Collegare la pila di cabinet
+" />
+ </i>
+</WebWorksHelpTOC>

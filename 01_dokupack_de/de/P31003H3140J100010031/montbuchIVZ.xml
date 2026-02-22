@@ -1,0 +1,682 @@
+<?xml version='1.0' encoding='ISO-8859-1' ?>
+
+<WebWorksHelpTOC version="3.0">
+<i l="wwh3master.html" t="HiPath 4000 V4.0, Installation, Installationsanleitung, Ausgabe 1" />
+ <i l="montbuch01.html#wp24932" t="1 Einleitung und wichtige Hinweise
+">
+  <i l="montbuch012.html#wp32102" t="1.1 Kurzbeschreibung des Produktes
+" />
+  <i l="montbuch013.html#wp24940" t="1.2 Zielgruppe und Voraussetzungen
+" />
+  <i l="montbuch014.html#wp24943" t="1.3 Arbeiten mit diesem Handbuch
+">
+   <i l="montbuch015.html#wp25603" t="1.3.1 Gliederung
+" />
+   <i l="montbuch016.html#wp36757" t="1.3.2 Referenzhandbücher
+" />
+   <i l="montbuch017.html#wp24951" t="1.3.3 Schreibweisen und verwendete Symbole
+" />
+  </i>
+  <i l="montbuch018.html#wp24994" t="1.4 Sicherheitshinweise
+">
+   <i l="montbuch019.html#wp25059" t="1.4.1 Sicherheitshinweis Gefahr
+" />
+   <i l="montbuch0110.html#wp25082" t="1.4.2 Sicherheitshinweis Achtung
+" />
+   <i l="montbuch0111.html#wp25089" t="1.4.3 Sicherheitshinweis Vorsicht
+" />
+   <i l="montbuch0112.html#wp25100" t="1.4.4 Allgemeine Hinweise
+" />
+   <i l="montbuch0113.html#wp36206" t="1.4.5 Verhalten in Notfällen
+" />
+   <i l="montbuch0114.html#wp36228" t="1.4.6 Meldung von Unfällen
+" />
+  </i>
+  <i l="montbuch0115.html#wp25169" t="1.5 Spezifische Sicherheitshinweise und Anforderungen
+">
+   <i l="montbuch0116.html#wp36236" t="1.5.1 Anschlussbereich
+" />
+   <i l="montbuch0117.html#wp36259" t="1.5.2 Brennverhalten von HiPath-Systemkabel
+" />
+   <i l="montbuch0118.html#wp36585" t="1.5.3 Geschirmte Verkabelung für LAN-Anschlüsse
+" />
+   <i l="montbuch0119.html#wp36284" t="1.5.4 UL- und CSA- Standards, Vereinigte Staaten und Kanada
+">
+    <i l="montbuch0119.html#wp36308" t="1.5.4.1 Produktkennzeichnung -Safety-
+" />
+   </i>
+   <i l="montbuch0120.html#wp36311" t="1.5.5 FCC und IC-Konformität, Vereinigte Staaten und Kanada
+">
+    <i l="montbuch0120.html#wp36314" t="1.5.5.1 FCC-Registrierung und Anforderungen
+" />
+   </i>
+   <i l="montbuch0121.html#wp36551" t="1.5.6 Konformität mit Industry Canada
+">
+    <i l="montbuch0121.html#wp36554" t="1.5.6.1 Einschränkungen für den Geräteanschluss
+" />
+    <i l="montbuch0121.html#wp36557" t="1.5.6.2 Ringer Equivalence Nummer (REN)
+" />
+   </i>
+   <i l="montbuch0122.html#wp36560" t="1.5.7 Ergänzende Informationen, Vereinigte Staaten
+" />
+  </i>
+  <i l="montbuch0123.html#wp25216" t="1.6 Datenschutz und Datensicherheit
+" />
+  <i l="montbuch0124.html#wp26042" t="1.7 Feedback zur Dokumentation
+" />
+ </i>
+ <i l="montbuch02.html#wp15349" t="2 Übersicht
+">
+  <i l="montbuch022.html#wp7439" t="2.1 Systemkonfiguration
+">
+   <i l="montbuch023.html#wp11949" t="2.1.1 Nicht-redundante HiPath 4000-Wechselstromanlage
+">
+    <i l="montbuch023.html#wp17583" t="2.1.1.1 CSPCI-Box
+" />
+    <i l="montbuch023.html#wp11981" t="2.1.1.2 Duplex
+" />
+    <i l="montbuch023.html#wp12003" t="2.1.1.3 Mono
+" />
+    <i l="montbuch023.html#wp12031" t="2.1.1.4 LTUW-Baugruppenrahmen
+" />
+   </i>
+   <i l="montbuch024.html#wp11862" t="2.1.2 Redundante HiPath 4000-Wechselstromanlage
+" />
+   <i l="montbuch025.html#wp11885" t="2.1.3 Redundante HiPath 4000-Gleichstromanlage
+" />
+   <i l="montbuch026.html#wp19422" t="2.1.4 AP 3700-Boxen
+" />
+   <i l="montbuch027.html#wp19842" t="2.1.5 Survivability Server
+" />
+  </i>
+  <i l="montbuch028.html#wp15081" t="2.2 Durchschalteeinheiten
+">
+   <i l="montbuch029.html#wp12146" t="2.2.1 Zentrale Steuerung
+" />
+   <i l="montbuch0210.html#wp12166" t="2.2.2 Switching Networks
+" />
+   <i l="montbuch0211.html#wp12179" t="2.2.3 Serviceeinheiten
+" />
+  </i>
+  <i l="montbuch0212.html#wp12194" t="2.3 Telefonie-Baugruppenrahmen
+" />
+  <i l="montbuch0213.html#wp12216" t="2.4 Externe Server
+">
+   <i l="montbuch0214.html#wp15109" t="2.4.1 Betriebs- und Datenprozessor (ADP)
+">
+    <i l="montbuch0214.html#wp12413" t="2.4.1.1 Inbetriebnahme der Anlage
+" />
+    <i l="montbuch0214.html#wp12436" t="2.4.1.2 DAD-Zugang (Direct AMO Dialog)
+" />
+    <i l="montbuch0214.html#wp12440" t="2.4.1.3 Fernwartung und Administration
+" />
+    <i l="montbuch0214.html#wp12447" t="2.4.1.4 Lokale Wartungsterminal-Schnittstelle
+" />
+    <i l="montbuch0214.html#wp12451" t="2.4.1.5 Gebührenerfassung (CDR)
+" />
+    <i l="montbuch0214.html#wp12455" t="2.4.1.6 Verkehrsmessung und Statistikanwendung
+" />
+    <i l="montbuch0214.html#wp12459" t="2.4.1.7 Systemsicherheit
+" />
+    <i l="montbuch0214.html#wp12463" t="2.4.1.8 RDS
+" />
+    <i l="montbuch0214.html#wp12466" t="2.4.1.9 HSD
+" />
+   </i>
+  </i>
+  <i l="montbuch0215.html#wp12469" t="2.5 Interne Server
+">
+   <i l="montbuch0216.html#wp12473" t="2.5.1 Zentrale Steuerung des internen Servers
+" />
+  </i>
+ </i>
+ <i l="montbuch03.html#wp14696" t="3 Montagevorbereitungen
+">
+  <i l="montbuch032.html#wp8767" t="3.1 Montageprozesse im Überblick
+" />
+  <i l="montbuch033.html#wp7953" t="3.2 Montagematerial
+" />
+  <i l="montbuch034.html#wp8101" t="3.3 Durchführen der Standortüberprüfung
+" />
+  <i l="montbuch035.html#wp8106" t="3.4 Abnehmen der Anlage
+" />
+  <i l="montbuch036.html#wp8110" t="3.5 Überprüfen auf Transportschäden
+" />
+  <i l="montbuch037.html#wp8115" t="3.6 Auspacken der Anlage
+" />
+  <i l="montbuch038.html#wp8182" t="3.7 Abladen einer Anlage mit Rollensockel
+" />
+  <i l="montbuch039.html#wp8239" t="3.8 Aufstellen der Boxen
+" />
+  <i l="montbuch0310.html#wp8266" t="3.9 Nivellieren der Anlage
+">
+   <i l="montbuch0310.html#wp14878" t="3.9.1 Nivellieren eines Rollensockels
+" />
+   <i l="montbuch0311.html#wp14882" t="3.9.2 Nivellieren einer AP 3700-9 Standbox
+" />
+  </i>
+  <i l="montbuch0312.html#wp8705" t="3.10 Abnehmen der Abdeckungen
+">
+   <i l="montbuch0312.html#wp15021" t="3.10.1 Frontseitige Abdeckungen AP 3300
+" />
+   <i l="montbuch0313.html#wp15274" t="3.10.2 Frontseitige Abdeckungen AP 3700
+" />
+   <i l="montbuch0314.html#wp8326" t="3.10.3 Rückwärtige Abdeckungen AP 3300
+" />
+  </i>
+  <i l="montbuch0315.html#wp8395" t="3.11 Wichtige Aufkleber
+" />
+  <i l="montbuch0316.html#wp8434" t="3.12 Überprüfen des Lieferumfangs: Hardware
+" />
+  <i l="montbuch0317.html#wp8440" t="3.13 Überprüfen des Lieferumfangs: Software
+" />
+  <i l="montbuch0318.html#wp8450" t="3.14 Überprüfen des Lieferumfangs: Montagematerial
+" />
+  <i l="montbuch0319.html#wp8453" t="3.15 Vorbereiten der Amtsleitungen
+" />
+  <i l="montbuch0320.html#wp8471" t="3.16 Montieren der Erdbebenanker
+" />
+  <i l="montbuch0321.html#wp8475" t="3.17 Stapeln der HiPath 4000-Boxen
+" />
+  <i l="montbuch0322.html#wp8722" t="3.18 Anbringen der Kabelkanäle
+" />
+ </i>
+ <i l="montbuch04.html#wp3905" t="4 Besondere Montagehinweise
+">
+  <i l="montbuch042.html#wp9542" t="4.1 Ziehen der 24-Port-Baugruppen
+">
+   <i l="montbuch043.html#wp7776" t="4.1.1 SIVAPAC-SIPAC-Adapter
+" />
+   <i l="montbuch044.html#wp7840" t="4.1.2 Adapter 2 installieren
+" />
+  </i>
+  <i l="montbuch045.html#wp7888" t="4.2 Trennleisten (IM-Version)
+">
+   <i l="montbuch046.html#wp7897" t="4.2.1 16DA-Trennleisten auf einem neuen Hauptverteiler montieren (IM-Version)
+" />
+   <i l="montbuch047.html#wp7928" t="4.2.2 24DA-Trennleisten auf einem alten Hauptverteiler montieren
+" />
+  </i>
+  <i l="montbuch048.html#wp9307" t="4.3 Montieren von AP 3700-Boxen in 19&quot;-Schrank
+" />
+  <i l="montbuch049.html#wp9513" t="4.4 Schirmanschluss an LTU-Rahmen-Austrittsstelle
+" />
+ </i>
+ <i l="montbuch05.html#wp5305" t="5 Aufstellungsvarianten
+">
+  <i l="montbuch052.html#wp22280" t="5.1 Aufbau mit Standardboxen
+">
+   <i l="montbuch053.html#wp22289" t="5.1.1 Einzelboxanlage
+" />
+  </i>
+  <i l="montbuch054.html#wp22276" t="5.2 Mehrboxanlage
+" />
+  <i l="montbuch055.html#wp20355" t="5.3 AC/DC-Powerbox-Installation
+" />
+  <i l="montbuch056.html#wp10604" t="5.4 DC/DC-Powerbox-Installation
+" />
+  <i l="montbuch057.html#wp18030" t="5.5 Raumaufstellung
+">
+   <i l="montbuch058.html#wp23265" t="5.5.1 CSPCI-Box im UCS-Rahmen, Stack 1
+" />
+   <i l="montbuch059.html#wp23270" t="5.5.2 CSPCI-Box im externen 19&quot;-Schrank
+" />
+   <i l="montbuch0510.html#wp23607" t="5.5.3 Raumaufstellung HiPath 4000 (Maximalausbau)
+" />
+  </i>
+  <i l="montbuch0511.html#wp13589" t="5.6 Schematische Darstellung der Kabelführung (IM-Version)
+" />
+  <i l="montbuch0512.html#wp20607" t="5.7 BGR-Bestückung
+">
+   <i l="montbuch0513.html#wp20604" t="5.7.1 CSPCI-Box
+">
+    <i l="montbuch0513.html#wp20945" t="5.7.1.1 Duplexbox
+" />
+    <i l="montbuch0513.html#wp22515" t="5.7.1.2 Simplexbox (Mono)
+" />
+   </i>
+   <i l="montbuch0514.html#wp17439" t="5.7.2 UPR-Box
+" />
+   <i l="montbuch0515.html#wp17481" t="5.7.3 Nicht-redundante UP-Box
+" />
+   <i l="montbuch0516.html#wp24323" t="5.7.4 AP 3700-9
+" />
+   <i l="montbuch0517.html#wp24327" t="5.7.5 AP 3700-13 (Erweiterungsbox)
+" />
+   <i l="montbuch0518.html#wp4918" t="5.7.6 Redundante Powerbox-Stapel
+" />
+  </i>
+  <i l="montbuch0519.html#wp23701" t="5.8 Aufbau mit AP 3700-Boxen
+">
+   <i l="montbuch0520.html#wp24257" t="5.8.1 Anschaltung AP 3700-9 an L80XF/LTUW
+" />
+   <i l="montbuch0521.html#wp24295" t="5.8.2 Anschaltung AP 3700-13 an CSPCI
+" />
+   <i l="montbuch0522.html#wp24932" t="5.8.3 AP 3700-Aufbauregeln und Beispiele mit 19&quot;-Schränken
+">
+    <i l="montbuch0522.html#wp25010" t="5.8.3.1 Geeignete Schrankmodelle
+" />
+    <i l="montbuch0522.html#wp25030" t="5.8.3.2 Aufbaubeispiel AP 3700 oder AP3700 IP in Schrank mit 25 HE
+" />
+    <i l="montbuch0522.html#wp25281" t="5.8.3.3 Aufbaubeispiel CSPCI mit AP 3700 in Schrank mit 37 HE
+" />
+    <i l="montbuch0522.html#wp25372" t="5.8.3.4 Aufbaubeispiel CSPCI mit AP 3700 in Schrank mit 42 HE
+" />
+    <i l="montbuch0522.html#wp25438" t="5.8.3.5 Aufbaubeispiel CSPCI mit AP 3700 in Schrank mit 47 HE
+" />
+   </i>
+  </i>
+  <i l="montbuch0523.html#wp18944" t="5.9 Montageposition für MDFHX 6 (IM-Version)
+" />
+  <i l="montbuch0524.html#wp18942" t="5.10 Montageposition für MDFHX 8 (IM-Version)
+" />
+ </i>
+ <i l="montbuch06.html#wp3453" t="6 Erdung der HiPath 4000-Anlage
+">
+  <i l="montbuch062.html#wp6789" t="6.1 Erden des Hauptverteilers (IM-Version)
+" />
+  <i l="montbuch063.html#wp6773" t="6.2 Anschließen und Erden der Boxen
+">
+   <i l="montbuch064.html#wp8618" t="6.2.1 Grundboxen erden
+" />
+   <i l="montbuch065.html#wp8177" t="6.2.2 Erdlaschen zwischen den einzelnen Boxen anbringen
+" />
+  </i>
+  <i l="montbuch066.html#wp6320" t="6.3 Erden der Anlage (IM-Version)
+" />
+  <i l="montbuch067.html#wp8383" t="6.4 Erdung der Anlage (US-Version)
+" />
+  <i l="montbuch068.html#wp10319" t="6.5 Erden der Anlagenboxen AP 3700
+" />
+  <i l="montbuch069.html#wp6335" t="6.6 Gesamterdung
+" />
+ </i>
+ <i l="montbuch07.html#wp3522" t="7 Netzanschluss und Stromversorgung
+">
+  <i l="montbuch072.html#wp24399" t="7.1 Netzanschluss
+">
+   <i l="montbuch073.html#wp56364" t="7.1.1 Netzanschluss über Netzgeräte LUNA/LPC80
+" />
+   <i l="montbuch074.html#wp9747" t="7.1.2 Netzanschluss über die Powerbox
+" />
+  </i>
+  <i l="montbuch075.html#wp35506" t="7.2 Anschluss an ein Dreiphasennetz
+" />
+  <i l="montbuch076.html#wp35329" t="7.3 Anschluss an ein Einphasennetz
+" />
+  <i l="montbuch077.html#wp12559" t="7.4 Gesamtnetzanschaltungsübersicht 1
+" />
+  <i l="montbuch078.html#wp13024" t="7.5 Anschluss an Dreiphasen- oder Einphasennetz mit ausgeführten Mittelpunkt (IM-Version)
+" />
+  <i l="montbuch079.html#wp4906" t="7.6 Gesamtnetzanschaltungsübersicht 2 (IM-Version)
+" />
+  <i l="montbuch0710.html#wp41951" t="7.7 Stromversorgung
+" />
+  <i l="montbuch0711.html#wp35790" t="7.8 AC-Anschaltungen an Netzgeräte
+">
+   <i l="montbuch0712.html#wp65923" t="7.8.1 Verlegen der Netzkabel bei nicht-redundanten HiPath 4000-Wechselstromanlagen
+" />
+   <i l="montbuch0713.html#wp64826" t="7.8.2 Netzkabel an CSPCI-Box anschalten
+" />
+  </i>
+  <i l="montbuch0714.html#wp57333" t="7.9 Einstellmöglichkeiten für LPC80 (IM-Version)
+">
+   <i l="montbuch0715.html#wp57375" t="7.9.1 Umschalten der Betriebsmodi
+" />
+  </i>
+  <i l="montbuch0716.html#wp57451" t="7.10 DC-Anschaltung über Externe Stromversorgung (IM-Version)
+">
+   <i l="montbuch0717.html#wp65701" t="7.10.1 Verlegen der Netzkabel bei redundanten HiPath 4000-Wechselstromanlagen
+" />
+   <i l="montbuch0718.html#wp65978" t="7.10.2 Verlegen der Stromversorgungskabel von UACD/UDCD zu HiPath 4000
+" />
+   <i l="montbuch0719.html#wp65361" t="7.10.3 DC-Leitung an CSPCI-Box anschalten
+" />
+  </i>
+  <i l="montbuch0720.html#wp66043" t="7.11 DC-Anschaltung mit UP/L80XF-Box (IM-Version)
+" />
+  <i l="montbuch0721.html#wp40592" t="7.12 AC/DC-Anschaltung mit redundanter LTUW-Box
+" />
+  <i l="montbuch0722.html#wp39013" t="7.13 DC-Anschaltung mit redundanter UPR/LTUW-Box (IM-Version)
+">
+   <i l="montbuch0723.html#wp35758" t="7.13.1 Batterie an Powerbox anschließen (IM-Version)
+" />
+   <i l="montbuch0724.html#wp17957" t="7.13.2 HVT für nicht-redundante Anlage anschließen (IM-Version)
+" />
+  </i>
+  <i l="montbuch0725.html#wp65019" t="7.14 AC/DC-Anschaltung AP 3700
+">
+   <i l="montbuch0725.html#wp65023" t="7.14.1 AC-Anschaltung AP 3700-9/AP 3700-13
+" />
+   <i l="montbuch0726.html#wp65034" t="7.14.2 DC-Anschaltung AP 3700-9/AP 3700-13
+" />
+   <i l="montbuch0727.html#wp70364" t="7.14.3 AC-Anschaltung AP 3700 im 19&quot;-Schrank
+" />
+   <i l="montbuch0728.html#wp71264" t="7.14.4 DC-Anschaltung AP 3700 mit DCDR (Sicherungseinheit)
+" />
+   <i l="montbuch0729.html#wp76107" t="7.14.5 DC-Anschaltung AP 3700 mit DCDR (DC-Kit für 19&quot;-Schrank)
+" />
+   <i l="montbuch0730.html#wp77219" t="7.14.6 DCDR-Anschaltung von hinten
+" />
+   <i l="montbuch0731.html#wp75492" t="7.14.7 DC-Anschaltung von AP 3700 an Hauptverteiler MDF
+" />
+  </i>
+  <i l="montbuch0732.html#wp79061" t="7.15 UACD (PSR930/PSR930E) 19&quot;-Einbau
+">
+   <i l="montbuch0733.html#wp88684" t="7.15.1 Sachnummern der UACD-Powerbox (PSR930/PSR930E)
+" />
+   <i l="montbuch0734.html#wp79493" t="7.15.2 AC/DC-Anschaltung mt UACD (PSR930/PSR930E) im 19&quot;-Schrank mit AP3700
+" />
+   <i l="montbuch0735.html#wp84589" t="7.15.3 AC/DC-Anschaltung mt UACD (PSR930/PSR930E) im 19&quot;-Schrank mit UPR/LTUW
+" />
+   <i l="montbuch0736.html#wp87712" t="7.15.4 Netzanschlussvarianten für UACD (PSR930/PSR930E)
+">
+    <i l="montbuch0736.html#wp80510" t="7.15.4.1 Anschluß an ein Dreiphasennetz
+" />
+    <i l="montbuch0736.html#wp81747" t="7.15.4.2 Anschluß an ein Einphasennetz
+" />
+    <i l="montbuch0736.html#wp88116" t="7.15.4.3 Anschluß an ein Zweiphasennetz
+" />
+    <i l="montbuch0736.html#wp87951" t="7.15.4.4 Anschluß an eine Netzdreieckschaltung
+" />
+   </i>
+   <i l="montbuch0737.html#wp81091" t="7.15.5 Batterieanschluß an UACD (PSR930/PSR930E)
+" />
+  </i>
+  <i l="montbuch0738.html#wp74824" t="7.16 UACD
+">
+   <i l="montbuch0739.html#wp41071" t="7.16.1 Sachnummern der UACD-Geräte
+" />
+   <i l="montbuch0740.html#wp18247" t="7.16.2 UACD 1-Anschlüsse
+" />
+   <i l="montbuch0741.html#wp19063" t="7.16.3 UACD 2-Anschlüsse
+" />
+  </i>
+  <i l="montbuch0742.html#wp66786" t="7.17 Batterie-Manager-Box für L80XF-BGR
+">
+   <i l="montbuch0743.html#wp67467" t="7.17.1 Sachnummern für Batterie-Manager-Box
+" />
+   <i l="montbuch0744.html#wp68408" t="7.17.2 Batterie-Manager, Anschaltungs-Übersicht
+" />
+  </i>
+  <i l="montbuch0745.html#wp19834" t="7.18 UDCD, nur Nordamerika
+">
+   <i l="montbuch0746.html#wp40929" t="7.18.1 Sachnummern der UDCD-Geräte, nur Nordamerika
+" />
+   <i l="montbuch0747.html#wp19984" t="7.18.2 Anschaltungsübersicht UDCD-Stapel 1
+" />
+  </i>
+  <i l="montbuch0748.html#wp20866" t="7.19 Anschließen der Powerbox
+">
+   <i l="montbuch0749.html#wp21082" t="7.19.1 HVT für redundante Anlage anschließen (IM-Version)
+" />
+  </i>
+  <i l="montbuch0750.html#wp41400" t="7.20 PSDXE-Anschaltung
+" />
+  <i l="montbuch0751.html#wp21294" t="7.21 Berechnungsformel für Batterieleitung (IM-Version
+" />
+ </i>
+ <i l="montbuch08.html#wp5958" t="8 Interne Leitungsverkabelung
+">
+  <i l="montbuch082.html#wp19171" t="8.1 Anschließen der Signalkabel
+">
+   <i l="montbuch083.html#wp15988" t="8.1.1 Verkabelungsübersicht CSPCI (RTM-BG) an L80XF/LTUW/AP 3700 (LTUCA-BG)
+" />
+   <i l="montbuch084.html#wp15989" t="8.1.2 Verkabelungsübersicht CSPCI-Peripherie
+" />
+  </i>
+  <i l="montbuch085.html#wp21369" t="8.2 LAN-Anbindung
+" />
+  <i l="montbuch086.html#wp21154" t="8.3 Anschließen der Servicealarm-Kabel und der Amtsleitungsumgehung
+" />
+ </i>
+ <i l="montbuch09.html#wp720" t="9 Externe Kabelbaugruppen
+">
+  <i l="montbuch092.html#wp125754" t="9.1 Hauptverteileraufbau MDFHX6 (IM-Version)
+">
+   <i l="montbuch093.html#wp125842" t="9.1.1 Kabelführung zwischen LTU und HVT (IM-Version)
+" />
+   <i l="montbuch094.html#wp135928" t="9.1.2 Kabelführung zwischen Box AP 3700-13 und HVT (IM-Version)
+" />
+  </i>
+  <i l="montbuch095.html#wp135332" t="9.2 Hauptverteileraufbau MDFHX8 (IM-Version)
+">
+   <i l="montbuch096.html#wp135393" t="9.2.1 Kabelführung zwischen LTU und HVT (IM-Version)
+" />
+   <i l="montbuch097.html#wp136458" t="9.2.2 Kabelführung zwischen Box AP 3700-13 und HVT (IM-Version)
+" />
+  </i>
+  <i l="montbuch098.html#wp127296" t="9.3 Überspannungsschutz der Baugruppen (IM-Version)
+" />
+  <i l="montbuch099.html#wp4327" t="9.4 HVT-Kabelverbindungen (IM-Version)
+" />
+  <i l="montbuch0910.html#wp126032" t="9.5 Anschließen des Signal/Alarm-Kabels am HVT (IM-Version)
+" />
+  <i l="montbuch0911.html#wp111072" t="9.6 Anschaltung von Teilnehmer- /Leitungssatzbaugruppen
+">
+   <i l="montbuch0912.html#wp95313" t="9.6.1 Sachnummern der Teilnehmeranschlussbaugruppen
+">
+    <i l="montbuch0912.html#wp112581" t="9.6.1.1 Teilnehmeranschlussbaugruppen anschalten
+" />
+   </i>
+   <i l="montbuch0913.html#wp125779" t="9.6.2 Sachnummern der Amtsbaugruppen
+">
+    <i l="montbuch0913.html#wp131153" t="9.6.2.1 Amtsbaugruppen an HVT anschalten
+" />
+    <i l="montbuch0913.html#wp101598" t="9.6.2.2 Anschaltung an HVT mit Durchwahl
+" />
+    <i l="montbuch0913.html#wp102584" t="9.6.2.3 An HVT mit Gebührenerfassung und Durchwahl anschalten
+" />
+    <i l="montbuch0913.html#wp134201" t="9.6.2.4 An HVT mit Gebührenerfassung ohne Durchwahl anschalten
+" />
+   </i>
+  </i>
+  <i l="montbuch0914.html#wp133459" t="9.7 Anschaltung von CMI-Sicherungsbaugruppen (IM-Version)
+" />
+  <i l="montbuch0915.html#wp125818" t="9.8 Erstellen einer Rangierliste (IM-Version)
+">
+   <i l="montbuch0916.html#wp35326" t="9.8.1 Systembelegung 16/24 DA-Trennleiste
+" />
+   <i l="montbuch0917.html#wp48709" t="9.8.2 Netzbelegung 25/35 DA-Rangierleiste
+" />
+  </i>
+ </i>
+ <i l="montbuch10.html#wp22737" t="10 Installation von Peripheriegeräten
+">
+  <i l="montbuch102.html#wp48577" t="10.1 Installieren des Vermittlungsterminals AC4
+">
+   <i l="montbuch103.html#wp48625" t="10.1.1 Standortanforderungen überprüfen
+" />
+   <i l="montbuch104.html#wp48657" t="10.1.2 AC4-Handapparateschnur anschließen
+" />
+   <i l="montbuch105.html#wp48706" t="10.1.3 AC-Kabel an den Controller anschließen
+" />
+   <i l="montbuch106.html#wp48740" t="10.1.4 AC4-Tastaturschablone anlegen
+" />
+   <i l="montbuch107.html#wp32394" t="10.1.5 Vermittlungsterminal AC4 verkabeln
+" />
+   <i l="montbuch108.html#wp32803" t="10.1.6 AC4 an die UAE6-Anschlussdose anschalten
+" />
+   <i l="montbuch109.html#wp48850" t="10.1.7 AC4-Bestellpakete
+" />
+   <i l="montbuch1010.html#wp48895" t="10.1.8 AC4-Bestellnummern
+" />
+   <i l="montbuch1011.html#wp28957" t="10.1.9 AC4 an UCON anschalten (Welt)
+" />
+   <i l="montbuch1012.html#wp54791" t="10.1.10 AC4-Terminal einschalten
+" />
+  </i>
+  <i l="montbuch1013.html#wp55632" t="10.2 Anschalten der internen Clock-Box AICB
+" />
+  <i l="montbuch1014.html#wp46050" t="10.3 Anschalten des Betriebsterminals
+" />
+  <i l="montbuch1015.html#wp64801" t="10.4 Hicom Teleservice HTS
+" />
+  <i l="montbuch1016.html#wp10797" t="10.5 Leitungsanschaltung
+">
+   <i l="montbuch1017.html#wp56477" t="10.5.1 Externe Geräte für Teleworking anschließen
+" />
+   <i l="montbuch1018.html#wp56474" t="10.5.2 ISDN-Anschlüsse anschalten
+">
+    <i l="montbuch1018.html#wp49911" t="10.5.2.1 PNE / PBXXX Back to Back mit Modem und DIUN2
+" />
+    <i l="montbuch1018.html#wp50343" t="10.5.2.2 PNE / PBXXX Back to Back mit Modem und DIUN2
+" />
+    <i l="montbuch1018.html#wp50668" t="10.5.2.3 PNE / PBXXX Back to Back in Single Card BOX mit DIUN2
+" />
+    <i l="montbuch1018.html#wp51168" t="10.5.2.4 PNE / PBXXX Back to Back mit Modem in DIUS2-Emulation mit DIUN2
+" />
+    <i l="montbuch1018.html#wp51447" t="10.5.2.5 CDG / PBXXX als Gateway, vollständig integriert
+" />
+    <i l="montbuch1018.html#wp51613" t="10.5.2.6 CDG / PBXXX mit DIUN2 als Gateway, teilintegriert
+" />
+   </i>
+   <i l="montbuch1019.html#wp51850" t="10.5.3 Cordless Multicell Integration (CMI)
+">
+    <i l="montbuch1019.html#wp38189" t="10.5.3.1 CMI (V2.1/UP0/E) Netzanschaltung für lokale Speisung
+" />
+   </i>
+  </i>
+  <i l="montbuch1020.html#wp51875" t="10.6 Installieren der Breakout-Box
+" />
+  <i l="montbuch1021.html#wp52539" t="10.7 Installieren des Distanzadapters
+" />
+  <i l="montbuch1022.html#wp52578" t="10.8 Installieren und Konfigurieren des HiPath ProCenter Server Message Streams
+" />
+  <i l="montbuch1023.html#wp52581" t="10.9 Installieren der Wartemusik-Schnittstellenbox
+" />
+  <i l="montbuch1024.html#wp52587" t="10.10 Installieren der Optiset E-Adaptermodule
+" />
+ </i>
+ <i l="montbuch12.html#wp720" t="11 IPDA-Installation
+">
+  <i l="montbuch122.html#wp8259" t="11.1 Übersicht
+" />
+  <i l="montbuch123.html#wp8584" t="11.2 Anschaltungsvarianten IPDA
+">
+   <i l="montbuch123.html#wp13795" t="11.2.1 Anschaltung an AP 3700-9 IP
+" />
+   <i l="montbuch124.html#wp13799" t="11.2.2 Anschaltung an LTUW/L80XF
+" />
+  </i>
+ </i>
+ <i l="montbuch13.html#wp720" t="12 Systemstart
+">
+  <i l="montbuch132.html#wp15833" t="12.1 Abschließen der Installation
+" />
+  <i l="montbuch133.html#wp16250" t="12.2 Vorabtests (vor dem Einschalten)
+">
+   <i l="montbuch134.html#wp16259" t="12.2.1 Baugruppenposition überprüfen
+" />
+   <i l="montbuch135.html#wp19401" t="12.2.2 Signalkabel-Verbindungen überprüfen
+" />
+   <i l="montbuch136.html#wp15543" t="12.2.3 Stromverteiler-Verbindungen überprüfen
+" />
+  </i>
+  <i l="montbuch137.html#wp17732" t="12.3 Einschalten einer nicht-redundanten HiPath 4000-Wechselstromanlage
+" />
+  <i l="montbuch138.html#wp17729" t="12.4 Einschalten der Boxen 1 und 2 einer redundanten HiPath 4000-Wechselstromanlage
+" />
+  <i l="montbuch139.html#wp17583" t="12.5 Einschalten der Boxen 3 und 4 einer redundanten HiPath 4000-Wechselstromanlage
+" />
+  <i l="montbuch1310.html#wp17631" t="12.6 Einschalten von Box 1 einer HiPath 4000-Gleichstromanlage
+" />
+  <i l="montbuch1311.html#wp17651" t="12.7 Einschalten von Box 2 einer HiPath 4000-Gleichstromanlage
+" />
+  <i l="montbuch1312.html#wp17674" t="12.8 Einschalten von Box 3 einer HiPath 4000-Gleichstromanlage
+" />
+  <i l="montbuch1313.html#wp17684" t="12.9 Einschalten von Box 4 einer HiPath 4000-Gleichstromanlage
+" />
+  <i l="montbuch1314.html#wp15562" t="12.10 Installieren von PROCOMM PLUS
+" />
+  <i l="montbuch1315.html#wp15515" t="12.11 Aktivieren der Systemuhr-Batterie auf der DSCXL-Baugruppe
+" />
+  <i l="montbuch1316.html#wp15496" t="12.12 Datum und Uhrzeit einstellen
+" />
+  <i l="montbuch1317.html#wp15705" t="12.13 Kundendatenbasis installieren
+">
+   <i l="montbuch1318.html#wp12068" t="12.13.1 Werkseitig generierte Datenbasis
+" />
+   <i l="montbuch1319.html#wp12155" t="12.13.2 Vor Ort generierte Datenbasis
+" />
+  </i>
+  <i l="montbuch1320.html#wp11486" t="12.14 Systemstart
+" />
+  <i l="montbuch1321.html#wp11561" t="12.15 TAP-Anschaltung (IM-Version)
+">
+   <i l="montbuch1322.html#wp16226" t="12.15.1 Überprüfen des Rufgenerators
+" />
+  </i>
+  <i l="montbuch1323.html#wp15650" t="12.16 Anbringen der Abdeckungen
+" />
+ </i>
+ <i l="montbuch14.html#wp4547" t="13 Systemüberprüfung
+">
+  <i l="montbuch142.html#wp4550" t="13.1 Erforderliches Werkzeug
+" />
+  <i l="montbuch143.html#wp16438" t="13.2 Überprüfen der Baugruppen
+" />
+  <i l="montbuch144.html#wp16441" t="13.3 Leitungen überprüfen
+" />
+  <i l="montbuch145.html#wp16914" t="13.4 Überprüfen des AC4-Terminals
+" />
+  <i l="montbuch146.html#wp17042" t="13.5 Testen des Wartungsterminals für Blinde
+" />
+  <i l="montbuch147.html#wp16510" t="13.6 Leistungsmerkmale abfragen und prüfen
+" />
+  <i l="montbuch148.html#wp16514" t="13.7 Restart- und ALUM-Funktion testen
+" />
+  <i l="montbuch149.html#wp16526" t="13.8 Datensicherung der Kundendaten
+" />
+  <i l="montbuch1410.html#wp16534" t="13.9 HTS-Funktion einstellen und aktivieren
+" />
+  <i l="montbuch1411.html#wp16568" t="13.10 Überprüfen des Rufgenerators
+" />
+  <i l="montbuch1412.html#wp15288" t="13.11 Überprüfen der Verbindungen zwischen Teilnehmeranschluss und HVT
+" />
+  <i l="montbuch1413.html#wp1139" t="13.12 Überprüfen der Übertragungseinrichtungen
+">
+   <i l="montbuch1414.html#wp1143" t="13.12.1 Netzsymmetrie herstellen
+" />
+   <i l="montbuch1415.html#wp1157" t="13.12.2 Netzsymmetrie ermitteln
+" />
+   <i l="montbuch1416.html#wp1218" t="13.12.3 Netzsymmetrie wählen
+">
+    <i l="montbuch1416.html#wp1357" t="13.12.3.1 Vermittlungsamtsleitungen abgleichen
+" />
+    <i l="montbuch1416.html#wp1397" t="13.12.3.2 Durchwahlleitungen abgleichen
+" />
+    <i l="montbuch1416.html#wp1433" t="13.12.3.3 OPS-Leitungen und Amtsleitungen abgleichen
+" />
+   </i>
+   <i l="montbuch1417.html#wp1470" t="13.12.4 ISDN-Leitungsabschnitte überprüfen
+" />
+   <i l="montbuch1418.html#wp2713" t="13.12.5 T1-Leitungsabschnitte überprüfen
+" />
+   <i l="montbuch1419.html#wp1646" t="13.12.6 Satz-IDs aufzeichnen
+" />
+  </i>
+  <i l="montbuch1420.html#wp16798" t="13.13 Überprüfen des MO-Laufwerks
+" />
+  <i l="montbuch1421.html#wp1808" t="13.14 Überprüfen der Festplatte
+" />
+  <i l="montbuch1422.html#wp1825" t="13.15 Überprüfen der Systemmerkmale und Server
+">
+   <i l="montbuch1423.html#wp1950" t="13.15.1 CDR testen
+" />
+   <i l="montbuch1424.html#wp1997" t="13.15.2 LCR testen
+" />
+  </i>
+  <i l="montbuch1425.html#wp2128" t="13.16 Überprüfen der Systemumgehung
+" />
+  <i l="montbuch1426.html#wp17173" t="13.17 Kundenschulung (IM-Version)
+" />
+ </i>
+ <i l="montbuch15.html#wp9193" t="14 Systemerweiterung
+">
+  <i l="montbuch152.html#wp9433" t="14.1 Erweiterter Anlagenausbau
+" />
+  <i l="montbuch153.html#wp8749" t="14.2 Anschließen der Boxenstapel
+" />
+ </i>
+</WebWorksHelpTOC>

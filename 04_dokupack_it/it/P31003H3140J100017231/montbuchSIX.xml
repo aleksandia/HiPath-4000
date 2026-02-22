@@ -1,0 +1,557 @@
+<?xml version='1.0' encoding='ISO-8859-1' ?>
+
+<WebWorksHelpIX version="3.0">
+ <i t="Adattatore 2">
+  <j l="montbuch044.html#wp7840" />
+ </i>
+ <i t="Adattatore di distanza">
+  <i t="installare">
+   <j l="montbuch1021.html#wp52539" />
+  </i>
+ </i>
+ <i t="Adattatore SIPAC-SIVAPAC">
+  <j l="montbuch044.html#wp7841" />
+ </i>
+ <i t="Adattatore SIVAPAC-SIPAC">
+  <j l="montbuch043.html#wp7777" />
+ </i>
+ <i t="ADP">
+  <i t="messa in funzione del sistema">
+   <j l="montbuch0214.html#wp12415" />
+  </i>
+ </i>
+ <i t="ADS">
+  <i t="Applicazioni">
+   <i t="BELAU">
+    <j l="montbuch0214.html#wp12457" />
+   </i>
+  </i>
+  <i t="sicurezza del sistema">
+   <j l="montbuch0214.html#wp12461" />
+  </i>
+ </i>
+ <i t="Alimentazione a 60 Volt APPS">
+  <j l="montbuch0710.html#wp39779" />
+ </i>
+ <i t="Alimentazione del ripartitore">
+  <j l="montbuch0724.html#wp58170" />
+ </i>
+ <i t="Attacchi della DC dei cabinet AP 3700">
+  <j l="montbuch0726.html#wp65041" />
+ </i>
+ <i t="Attacco di rete">
+  <i t="cabinet AP 3700">
+   <j l="montbuch0725.html#wp65055" />
+  </i>
+  <i t="cabinet di alimentazione">
+   <j l="montbuch074.html#wp9747" />
+  </i>
+  <i t="con connessione di terra">
+   <j l="montbuch078.html#wp11336" />
+  </i>
+  <i t="LUNA/LPC80">
+   <j l="montbuch073.html#wp56365" />
+  </i>
+  <i t="rete monofase">
+   <j l="montbuch076.html#wp11857" />
+  </i>
+  <i t="rete trifase">
+   <j l="montbuch075.html#wp6767" />
+  </i>
+  <i t="varianti">
+   <j l="montbuch072.html#wp9695" />
+  </i>
+ </i>
+ <i t="Attacco di rete e alimentazione">
+  <j l="montbuch07.html#wp3522" />
+ </i>
+ <i t="Bypass dl sistema">
+  <i t="controllare">
+   <j l="montbuch1425.html#wp2130" />
+  </i>
+ </i>
+ <i t="Cabinet di alimentazione UACD">
+  <j l="montbuch0738.html#wp40809" />
+ </i>
+ <i t="Cabinet di alimentazione UDCD">
+  <j l="montbuch0745.html#wp40900" />
+ </i>
+ <i t="Cabinet gestione batteria">
+  <j l="montbuch0742.html#wp66803" />
+ </i>
+ <i t="Cabinet interfaccia della musica su attesa, installare">
+  <j l="montbuch1023.html#wp52583" />
+ </i>
+ <i t="Cablaggio interno">
+  <j l="montbuch08.html#wp19158" />
+ </i>
+ <i t="Cavi AC">
+  <j l="montbuch105.html#wp48706" />
+ </i>
+ <i t="Collegamento a terra">
+  <j l="montbuch019.html#wp31450" />
+ </i>
+ <i t="Collegare i cavi di segnalazione">
+  <j l="montbuch082.html#wp19172" />
+ </i>
+ <i t="Collegare il bypass della linea urbana">
+  <j l="montbuch086.html#wp21154" />
+ </i>
+ <i t="Collegare il cabinet di alimentazione al sistema">
+  <j l="montbuch0748.html#wp20867" />
+ </i>
+ <i t="Collegare il cavo allarme assistenza">
+  <j l="montbuch086.html#wp21154" />
+ </i>
+ <i t="Comportamento dei cavi del sistema HiPath in caso di incendio">
+  <j l="montbuch0117.html#wp31974" />
+ </i>
+ <i t="Conduttore di protezione">
+  <j l="montbuch019.html#wp31452" />
+ </i>
+ <i t="Configurazione del sistema">
+  <j l="montbuch022.html#wp15271" />
+ </i>
+ <i t="Connessione a terra">
+  <i t="cabinet AP 3700">
+   <j l="montbuch068.html#wp10334" />
+  </i>
+  <i t="cabinet di base (versione US)">
+   <j l="montbuch067.html#wp8384" />
+  </i>
+  <i t="cabinet LTU (interna)">
+   <j l="montbuch067.html#wp8457" />
+  </i>
+  <i t="permutatore">
+   <j l="montbuch062.html#wp6789" />
+  </i>
+  <i t="rack di base">
+   <j l="montbuch066.html#wp6327" />
+  </i>
+  <i t="sistema HiPath 4000">
+   <j l="montbuch06.html#wp6766" />
+  </i>
+ </i>
+ <i t="Connessione del PSDXE">
+  <j l="montbuch0750.html#wp21293" />
+ </i>
+ <i t="Connessione della AC/DC (ridondante)">
+  <j l="montbuch0721.html#wp40592" />
+ </i>
+ <i t="Connessione della AC/DC al cabinet LTUW">
+  <j l="montbuch0720.html#wp66043" />
+ </i>
+ <i t="Connessione della batteria al cabinet di alimentazione">
+  <j l="montbuch0723.html#wp17834" />
+ </i>
+ <i t="Connessione della DC al UP/L80XF">
+  <j l="montbuch0720.html#wp66043" />
+ </i>
+ <i t="Connessione della DC ridondante">
+  <j l="montbuch0722.html#wp39013" />
+ </i>
+ <i t="Connessione della DC tramite moduli di alimentazione esterni">
+  <j l="montbuch0716.html#wp57451" />
+ </i>
+ <i t="Connessione delle schede d'attacco d'utente">
+  <j l="montbuch0912.html#wp115099" />
+ </i>
+ <i t="Connessione delle schede di linea urbana">
+  <j l="montbuch0913.html#wp110776" />
+ </i>
+ <i t="Connessione dello schermo sul telaio dell'LTU">
+  <j l="montbuch049.html#wp10348" />
+ </i>
+ <i t="Connessioni della AC agli alimentatori">
+  <j l="montbuch0711.html#wp35790" />
+ </i>
+ <i t="Connessioni LAN (schermate)">
+  <j l="montbuch0118.html#wp35012" />
+ </i>
+ <i t="Controllare">
+  <i t="bypass del sistema">
+   <j l="montbuch1425.html#wp2130" />
+  </i>
+  <i t="fornitura hardware">
+   <j l="montbuch0316.html#wp8436" />
+  </i>
+  <i t="fornitura software">
+   <j l="montbuch0317.html#wp8441" />
+  </i>
+  <i t="le sezioni di linea ISDN">
+   <j l="montbuch1417.html#wp1472" />
+  </i>
+  <i t="materiale di montaggio">
+   <j l="montbuch0318.html#wp8451" />
+  </i>
+  <i t="unità MO">
+   <j l="montbuch1420.html#wp16798" />
+  </i>
+ </i>
+ <i t="Controllo del sistema">
+  <i t="strumenti necessari">
+   <j l="montbuch142.html#wp1095" />
+  </i>
+ </i>
+ <i t="Convenzioni tipografiche">
+  <j l="montbuch017.html#wp24951" />
+ </i>
+ <i t="Coprigiunti di messa a terra per la base dei cabinet">
+  <j l="montbuch064.html#wp8175" />
+ </i>
+ <i t="Coprigiunti di messa a terra tra i singoli cabinet">
+  <j l="montbuch065.html#wp5002" />
+ </i>
+ <i t="Danneggiamenti di trasporto">
+  <j l="montbuch036.html#wp8111" />
+ </i>
+ <i t="Diagnosi dell'hardware e dei sintomi">
+  <j l="montbuch0214.html#wp12467" />
+ </i>
+ <i t="Dima MDF MDFHX 6">
+  <j l="montbuch0523.html#wp18944" />
+ </i>
+ <i t="Dima MDF MDFHX 8">
+  <j l="montbuch0524.html#wp18942" />
+ </i>
+ <i t="Disposizione dei cabinet HiPath 4000">
+  <j l="montbuch039.html#wp14485" />
+ </i>
+ <i t="Disposizione dei cavi">
+  <i t="AP3700-13 verso l'MDF (MDFHX6)">
+   <j l="montbuch094.html#wp158802" />
+  </i>
+  <i t="AP3700-13 verso l'MDF (MDFHX8)">
+   <j l="montbuch097.html#wp158816" />
+  </i>
+  <i t="MDF LTU (MDFHX6)">
+   <j l="montbuch093.html#wp127289" />
+  </i>
+  <i t="MDF LTU (MDFHX8)">
+   <j l="montbuch096.html#wp136457" />
+  </i>
+ </i>
+ <i t="Disposizione dei cavi dell'MDF">
+  <j l="montbuch099.html#wp49394" />
+ </i>
+ <i t="Disposizione della connessione dei segnali / allarmi">
+  <j l="montbuch0910.html#wp127772" />
+ </i>
+ <i t="Documentazione degli addebiti Applicazioni">
+  <j l="montbuch0214.html#wp12453" />
+ </i>
+ <i t="Equipaggiamento dei portaschede">
+  <j l="montbuch0512.html#wp20608" />
+  <i t="AP 3700-13">
+   <j l="montbuch0517.html#wp24327" />
+  </i>
+  <i t="AP3700-9">
+   <j l="montbuch0516.html#wp27691" />
+  </i>
+  <i t="cabinet CSPCI">
+   <j l="montbuch0513.html#wp20604" />
+  </i>
+  <i t="cabinet UP">
+   <j l="montbuch0515.html#wp17481" />
+  </i>
+  <i t="cabinet UPR">
+   <j l="montbuch0514.html#wp17439" />
+  </i>
+  <i t="pila cabinet di alimentazione">
+   <j l="montbuch0518.html#wp4918" />
+  </i>
+ </i>
+ <i t="Equipaggiamento dei portaschede CSPCI">
+  <i t="configurazione duplex">
+   <j l="montbuch023.html#wp11981" />
+  </i>
+  <i t="simplex (mono)">
+   <j l="montbuch023.html#wp12003" />
+  </i>
+ </i>
+ <i t="Equipaggiamento dei telai portaschede">
+  <i t="cabinet LTUW">
+   <j l="montbuch023.html#wp12031" />
+  </i>
+ </i>
+ <i t="Eseguire un controllo del disco rigido Eseguire un controllo del disco rigido">
+  <j l="montbuch1421.html#wp1810" />
+ </i>
+ <i t="Estrarre le schede a 24 porte">
+  <j l="montbuch042.html#wp7725" />
+ </i>
+ <i t="Feedback, documentazione">
+  <j l="montbuch0124.html#wp26042" />
+ </i>
+ <i t="Indicazioni della DSCXL">
+  <j l="montbuch1320.html#wp11546" />
+ </i>
+ <i t="Installare">
+  <i t="cabinet di break out PSIO">
+   <j l="montbuch1020.html#wp51883" />
+  </i>
+ </i>
+ <i t="installare">
+  <i t="cabinet interfaccia della musica su attesa">
+   <j l="montbuch1023.html#wp52583" />
+  </i>
+ </i>
+ <i t="Installare il cabinet di alimentazione AC/DC">
+  <j l="montbuch055.html#wp20355" />
+ </i>
+ <i t="Installare il cabinet di alimentazione DC/DC">
+  <j l="montbuch056.html#wp10604" />
+ </i>
+ <i t="Installare il cabinet di break out PSIO">
+  <j l="montbuch1020.html#wp51883" />
+ </i>
+ <i t="Installazione con cabinet AP 3300">
+  <j l="montbuch052.html#wp27669" />
+ </i>
+ <i t="Installazione dell'AC4">
+  <j l="montbuch102.html#wp58436" />
+ </i>
+ <i t="Interfaccia">
+  <i t="terminale di manutenzione">
+   <j l="montbuch0214.html#wp12449" />
+  </i>
+ </i>
+ <i t="Istruzioni di montaggio">
+  <j l="montbuch04.html#wp7693" />
+ </i>
+ <i t="Istruzioni di sicurezza">
+  <j l="montbuch018.html#wp24994" />
+  <i t="Attenzione">
+   <j l="montbuch0110.html#wp25082" />
+  </i>
+  <i t="Come comportarsi in casi di emergenza">
+   <j l="montbuch0113.html#wp31510" />
+  </i>
+  <i t="Pericolo">
+   <j l="montbuch019.html#wp25059" />
+  </i>
+  <i t="Prudenza">
+   <j l="montbuch0111.html#wp25089" />
+  </i>
+  <i t="Segnalazione di incidenti">
+   <j l="montbuch0114.html#wp31531" />
+  </i>
+ </i>
+ <i t="Lavorare con il presente manuale">
+  <j l="montbuch014.html#wp24943" />
+ </i>
+ <i t="Leggi e disposizioni">
+  <i t="CSA">
+   <j l="montbuch0119.html#wp31584" />
+  </i>
+ </i>
+ <i t="Liste di smistamento">
+  <j l="montbuch0915.html#wp125819" />
+ </i>
+ <i t="Livellare il sistema">
+  <j l="montbuch0310.html#wp8266" />
+ </i>
+ <i t="Manuali di riferimento">
+  <j l="montbuch016.html#wp25400" />
+ </i>
+ <i t="Marchio -Safety-">
+  <j l="montbuch0119.html#wp31921" />
+ </i>
+ <i t="Materiale di montaggio">
+  <j l="montbuch033.html#wp7954" />
+ </i>
+ <i t="Modalità di funzionamento della LPC80">
+  <j l="montbuch0715.html#wp57438" />
+ </i>
+ <i t="Modulo adattatori Optiset E">
+  <i t="installare">
+   <j l="montbuch1024.html#wp52587" />
+  </i>
+ </i>
+ <i t="Montare le ancore antisismiche">
+  <i t="montare le ancore antisismiche">
+   <j l="montbuch0320.html#wp8471" />
+  </i>
+ </i>
+ <i t="Montare le strisce di separazione a 16DA">
+  <j l="montbuch046.html#wp7901" />
+ </i>
+ <i t="Montare le strisce di separazione a 24DA">
+  <j l="montbuch047.html#wp7929" />
+ </i>
+ <i t="Opzioni di impostazione dell'LPC80">
+  <j l="montbuch0714.html#wp57334" />
+ </i>
+ <i t="Portaschede di telefonia">
+  <j l="montbuch0212.html#wp12194" />
+ </i>
+ <i t="Preparazioni per il montaggio">
+  <j l="montbuch032.html#wp8777" />
+ </i>
+ <i t="Preparazioni per le linee urbane">
+  <j l="montbuch0319.html#wp8455" />
+ </i>
+ <i t="Presa in consegna del sistema">
+  <j l="montbuch035.html#wp8108" />
+ </i>
+ <i t="Processi di montaggio">
+  <j l="montbuch032.html#wp8767" />
+ </i>
+ <i t="Processore di gestione e dati">
+  <j l="montbuch0214.html#wp15109" />
+ </i>
+ <i t="Protezione da sovratensione delle schede">
+  <j l="montbuch098.html#wp127292" />
+ </i>
+ <i t="Protezione e sicurezza dei dati">
+  <j l="montbuch0123.html#wp25216" />
+ </i>
+ <i t="Rete simmetrica">
+  <i t="cenni generali">
+   <j l="montbuch1414.html#wp1145" />
+  </i>
+  <i t="selezionare">
+   <j l="montbuch1415.html#wp1159" />
+  </i>
+ </i>
+ <i t="Reti commutate">
+  <j l="montbuch0210.html#wp12166" />
+ </i>
+ <i t="Riepilogo delle tipologie di server e delle applicazioni">
+  <j l="montbuch0213.html#wp15178" />
+ </i>
+ <i t="Rimuovere le coperture">
+  <j l="montbuch0312.html#wp8705" />
+ </i>
+ <i t="Sballaggio del sistema">
+  <j l="montbuch037.html#wp8123" />
+ </i>
+ <i t="Scaricare un sistema dotato di base a rulli">
+  <j l="montbuch038.html#wp8192" />
+ </i>
+ <i t="Scheda di protezione CMI">
+  <j l="montbuch0914.html#wp61498" />
+ </i>
+ <i t="Schede cavi esterne">
+  <j l="montbuch09.html#wp126071" />
+ </i>
+ <i t="Schede di alimentazione">
+  <j l="montbuch0710.html#wp39751" />
+ </i>
+ <i t="Schema complessivo di connessione a terra 1">
+  <j l="montbuch069.html#wp9526" />
+ </i>
+ <i t="Schema complessivo di connessione a terra 2">
+  <j l="montbuch069.html#wp9551" />
+ </i>
+ <i t="Schema complessivo di connessione alla rete 1">
+  <j l="montbuch077.html#wp12559" />
+ </i>
+ <i t="Schema complessivo di connessione alla rete 2">
+  <j l="montbuch079.html#wp4906" />
+ </i>
+ <i t="Schema di connessione delle schede d'attacco utente/linea">
+  <j l="montbuch0911.html#wp112190" />
+ </i>
+ <i t="Server integrati">
+  <i t="secondari, descrizione">
+   <j l="montbuch0215.html#wp12471" />
+  </i>
+ </i>
+ <i t="Server secondari integrati">
+  <i t="descrizione">
+   <j l="montbuch0215.html#wp12471" />
+  </i>
+ </i>
+ <i t="Sezioni del cavo della batteria">
+  <j l="montbuch0751.html#wp21530" />
+ </i>
+ <i t="Sezioni di linea ISDN">
+  <i t="controllare">
+   <j l="montbuch1417.html#wp1472" />
+  </i>
+ </i>
+ <i t="Simboli del manuale">
+  <j l="montbuch017.html#wp24951" />
+ </i>
+ <i t="Sincronizzare le linee di selezione passante">
+  <j l="montbuch1416.html#wp1399" />
+ </i>
+ <i t="Sincronizzare le linee OPS e le linee urbane">
+  <j l="montbuch1416.html#wp1435" />
+ </i>
+ <i t="Sincronizzare le linee urbane di commutazione">
+  <j l="montbuch1416.html#wp1359" />
+ </i>
+ <i t="Sistema a più cabinet AP 3300">
+  <j l="montbuch054.html#wp27685" />
+ </i>
+ <i t="Sistema ad un cabinet AP 3300">
+  <j l="montbuch053.html#wp27679" />
+ </i>
+ <i t="Sistema di diagnosi in tempo reale">
+  <j l="montbuch0214.html#wp12464" />
+ </i>
+ <i t="Sistema HiPath 4000 a corrente alternata (non ridondante)">
+  <j l="montbuch023.html#wp11951" />
+ </i>
+ <i t="Standard UL e CSA">
+  <j l="montbuch0119.html#wp31584" />
+ </i>
+ <i t="Standard UL e CSA (tabella 1-1)">
+  <j l="montbuch0119.html#wp31889" />
+ </i>
+ <i t="Strisce di separazione dell'MDF (versione IM)">
+  <j l="montbuch045.html#wp7889" />
+ </i>
+ <i t="Strumenti necessari ed apparecchiature varie">
+  <j l="montbuch033.html#wp8092" />
+ </i>
+ <i t="Struttura dell'MDF MDFHX6">
+  <j l="montbuch092.html#wp125754" />
+ </i>
+ <i t="Struttura dell'MDF MDFHX8">
+  <j l="montbuch095.html#wp135332" />
+ </i>
+ <i t="Targhette adesive importanti">
+  <j l="montbuch0315.html#wp13205" />
+ </i>
+ <i t="Test">
+  <i t="CDR">
+   <j l="montbuch1423.html#wp1952" />
+  </i>
+  <i t="LCR">
+   <j l="montbuch1424.html#wp3362" />
+  </i>
+ </i>
+ <i t="Tipi di scrittura">
+  <j l="montbuch017.html#wp24951" />
+ </i>
+ <i t="Unione a coprigiunto di messa a terra tra i singoli cabinet">
+  <j l="montbuch063.html#wp8616" />
+ </i>
+ <i t="Unità di commutazione">
+  <i t="cenni generali">
+   <j l="montbuch028.html#wp12098" />
+  </i>
+ </i>
+ <i t="Unità di controllo centrale">
+  <i t="cenni generali">
+   <j l="montbuch029.html#wp12148" />
+  </i>
+ </i>
+ <i t="Unità di servizio">
+  <j l="montbuch0211.html#wp12179" />
+ </i>
+ <i t="Unità opto-magnetica">
+  <i t="controllare">
+   <j l="montbuch1420.html#wp16798" />
+  </i>
+ </i>
+ <i t="Varianti con cabinet AP 3700">
+  <j l="montbuch0519.html#wp27781" />
+ </i>
+ <i t="Varianti di installazione HiPath 4000">
+  <j l="montbuch05.html#wp23688" />
+ </i>
+</WebWorksHelpIX>

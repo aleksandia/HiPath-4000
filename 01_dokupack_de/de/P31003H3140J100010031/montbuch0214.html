@@ -1,0 +1,458 @@
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+ <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+  <meta http-equiv="Content-Style-Type" content="text/css" />
+  <meta name="GENERATOR" content="Quadralay WebWorks Publisher Professional Edition 7.0.6.1058" />
+  <meta name="TEMPLATEBASE" content="WWP7_WWHelp_V3_1_1" />
+  <meta name="LASTUPDATED" content="07/17/07 08:30:25" />
+  <meta name="HW_PLAIN" content="yes" />
+  <meta name="_DocTitle" content="HiPath 4000 V4.0, Installation, Installationsanleitung, Ausgabe 1" />
+  <title>2.4.1	 Betriebs- und Datenprozessor (ADP) </title>
+  <link rel="StyleSheet" href="document.css" type="text/css" />
+  <link rel="StyleSheet" href="catalog.css" type="text/css" />
+<script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/context.js"></script>
+  <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/towwhdir.js"></script>
+  <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/wwhpagef.js"></script>
+  <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/script.js"></script>
+  <script type="text/javascript" language="JavaScript1.2">
+   <!--
+    // Set reference to top level help frame
+    //
+    var  WWHFrame = WWHGetWWHFrame("");
+   // -->
+  </script>
+ </head>
+
+ <body onLoad="WWHUpdate();">
+<!--FDSNormalASP: manipulate content, e.g. cross references-->
+
+ 
+<a name="wp15109"></a>
+  
+<table><tr class="FDSHeading3">
+ <td class="FDSHeading3" width="60"><br />2.4.1	&#160;</td>
+ <td class="FDSHeading3"><br />Betriebs- und Datenprozessor (ADP)&#160;</td>
+  </tr><tr><td height="2">&#160;</td>
+</tr></table>
+
+<a name="wp15196"></a>
+  
+<table><tr>
+ <td> Der ADP fungiert als primärer interner Server und stellt somit eine obligatorische Komponente aller Anlagen dar. Hauptaufgabe des ADP ist die Systemverwaltung und -wartung.
+</td>
+</tr></table>
+
+<a name="wp15197"></a>
+  
+<table><tr>
+ <td> Standardfunktionen des ADP: 
+</td>
+</tr></table>
+
+<a name="wp15198"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#8226;&#160;</td>
+  
+  <td>Inbetriebnahme der Anlage  
+</td>
+</tr></table>
+
+<a name="wp15199"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#8226;&#160;</td>
+  
+  <td>Direktzugang zum AMO-Dialog (DAD) für die Konfigurationsverwaltung
+</td>
+</tr></table>
+
+<a name="wp15200"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#8226;&#160;</td>
+  
+  <td>Administration der Fernwartung (RMA)
+</td>
+</tr></table>
+
+<a name="wp15201"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#8226;&#160;</td>
+  
+  <td>Lokale Wartungsterminal-Schnittstelle
+</td>
+</tr></table>
+
+<a name="wp15202"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#8226;&#160;</td>
+  
+  <td>Gebührenerfassung (CDR)
+</td>
+</tr></table>
+
+<a name="wp15203"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#8226;&#160;</td>
+  
+  <td>Verkehrsmessung und Statistiken
+</td>
+</tr></table>
+
+<a name="wp12413"></a>
+  
+<table><tr class="FDSHeading4">
+ <td class="FDSHeading4" width="60"><br />2.4.1.1	&#160;</td>
+  <td class="FDSHeading4"><br />Inbetriebnahme der Anlage&#160;</td>
+</tr></table>
+
+<a name="wp12415"></a>
+  
+<table><tr>
+ <td> Der ADP ist für die Inbetriebnahme der Anlage zuständig.
+</td>
+</tr></table>
+
+<a name="wp12416"></a>
+  
+<table><tr>
+ <td> Die Inbetriebnahmesequenz wird unmittelbar nach dem Einschalten der Anlage sowie nach einem soft- oder hardwareseitig initiierten Anlagenneustart (Reload oder nur Hardrestart) durchlaufen.
+</td>
+</tr></table>
+
+<a name="wp12417"></a>
+  
+<table><tr>
+ <td> Der ADP lädt außerdem die Flash- und Loadware auf Subsystem-Ebene (ADP, SWU und sekundärer ACD-Server) sowie auf Baugruppenebene (nach Deaktivierung und anschließender BGR-Aktivierung).
+</td>
+</tr></table>
+
+<a name="wp12418"></a>
+  
+<table><tr>
+ <td> Die Inbetriebnahmesequenz umfasst folgende Schritte: 
+</td>
+</tr></table>
+
+<a name="wp12419"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#8226;&#160;</td>
+  
+  <td>Hochlauf des ADP: 
+</td>
+</tr></table>
+
+<a name="wp12420"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>Flashware für die zentrale ADP-Steuerung laden
+</td>
+</tr></table>
+
+<a name="wp12421"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>Software für die zentrale ADP-Steuerung laden
+</td>
+</tr></table>
+
+<a name="wp12422"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>Basisfunktionen der zentralen ADP-Steuerung starten
+</td>
+</tr></table>
+
+<a name="wp12423"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>ADP-Schnittstellenanschlüsse initialisieren
+</td>
+</tr></table>
+
+<a name="wp12424"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>ADP-Schnittstellenanschlüsse laden
+</td>
+</tr></table>
+
+<a name="wp12425"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>ADP-Schnittstellenanschlüsse starten
+</td>
+</tr></table>
+
+<a name="wp12426"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#8226;&#160;</td>
+  
+  <td>Hochlauf der Durchschalteeinheit (SWU): 
+</td>
+</tr></table>
+
+<a name="wp12427"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>SWU-Flashware laden
+</td>
+</tr></table>
+
+<a name="wp12428"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>SWU-Software laden
+</td>
+</tr></table>
+
+<a name="wp12429"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>Basisfunktionen der SWU starten
+</td>
+</tr></table>
+
+<a name="wp12430"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>Unixware-Kommandodatei für Datenbasis kopieren
+</td>
+</tr></table>
+
+<a name="wp12431"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>Datenbasis generieren
+</td>
+</tr></table>
+
+<a name="wp12432"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>Loadware an Telefoniebaugruppen übermitteln
+</td>
+</tr></table>
+
+<a name="wp12433"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>Telefoniebaugruppen starten
+</td>
+</tr></table>
+
+<a name="wp12434"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;-	&#160;</td>
+ <td>Anrufverarbeitungsbetrieb starten 
+</td>
+</tr></table>
+
+<a name="wp12436"></a>
+  
+<table><tr class="FDSHeading4">
+ <td class="FDSHeading4" width="60"><br />2.4.1.2	&#160;</td>
+  <td class="FDSHeading4"><br />DAD-Zugang (Direct AMO Dialog)&#160;</td>
+</tr></table>
+
+<a name="wp15219"></a>
+  
+<table><tr>
+ <td> Der HiPath 4000 Manager stellt einen direkten Kommandozeilenzugang für Administrations- und Fehlerbeseitigungsmaßnahmen bei konfigurations- oder systemspezifischen Problemen bereit.
+</td>
+</tr></table>
+
+<a name="wp12440"></a>
+  
+<table><tr class="FDSHeading4">
+ <td class="FDSHeading4" width="60"><br />2.4.1.3	&#160;</td>
+  <td class="FDSHeading4"><br />Fernwartung und Administration&#160;</td>
+</tr></table>
+
+<a name="wp12442"></a>
+  
+<table><tr>
+ <td> Die Unixware-basierte RMA-Anwendung liefert Informationen bzw. Statusmeldungen zu Haupt- und Nebenalarmen.
+</td>
+</tr></table>
+
+<a name="wp12443"></a>
+  
+<table><tr>
+ <td> In Verbindung mit einem (asynchronen) CCA II-Modem unterstützt RMA folgende Funktionen:
+</td>
+</tr></table>
+
+<a name="wp12444"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#8226;&#160;</td>
+  
+  <td>Nennenswerter Systemausfälle an die RMA-Erfassung melden und Systemzugriffe von einer Gegenstelle aus durchführen
+</td>
+</tr></table>
+
+<a name="wp12445"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#8226;&#160;</td>
+  
+  <td>Haupt- and Nebenalarme an die RMA-Erfassung melden
+</td>
+</tr></table>
+
+<a name="wp12447"></a>
+  
+<table><tr class="FDSHeading4">
+ <td class="FDSHeading4" width="60"><br />2.4.1.4	&#160;</td>
+  <td class="FDSHeading4"><br />Lokale Wartungsterminal-Schnittstelle&#160;</td>
+</tr></table>
+
+<a name="wp12449"></a>
+  
+<table><tr>
+ <td> Diese Schnittstelle stellt die Hardwareverbindung zwischen einem Wartungsterminal und dem ADP her und ermöglicht den Zugriff auf die Unixware-Anwendungen.
+</td>
+</tr></table>
+
+<a name="wp12451"></a>
+  
+<table><tr class="FDSHeading4">
+ <td class="FDSHeading4" width="60"><br />2.4.1.5	&#160;</td>
+  <td class="FDSHeading4"><br />Gebührenerfassung (CDR)&#160;</td>
+</tr></table>
+
+<a name="wp12453"></a>
+  
+<table><tr>
+ <td> Die Gebührenerfassung (Call Detail Recording, CDR) liefert Statistiken für die Überwachung der Systemaktivitäten sowie die Auswertung der Systemleistung. Diese CDR-Statistiken stehen ebenfalls für die Verkehrsmessung und die Statistikanwendung zur Verfügung.
+</td>
+</tr></table>
+
+<a name="wp12455"></a>
+  
+<table><tr class="FDSHeading4">
+ <td class="FDSHeading4" width="60"><br />2.4.1.6	&#160;</td>
+  <td class="FDSHeading4"><br />Verkehrsmessung und Statistikanwendung&#160;</td>
+</tr></table>
+
+<a name="wp12457"></a>
+  
+<table><tr>
+ <td> Bei diesem Programm handelt es sich um eine Unixware-basierte Anwendung, mit deren Hilfe sich die Systemleistung analysieren lässt und tabellarische Daten für die Auswertung und Optimierung der Systemressourcen generiert werden können.
+</td>
+</tr></table>
+
+<a name="wp12459"></a>
+  
+<table><tr class="FDSHeading4">
+ <td class="FDSHeading4" width="60"><br />2.4.1.7	&#160;</td>
+  <td class="FDSHeading4"><br />Systemsicherheit&#160;</td>
+</tr></table>
+
+<a name="wp12461"></a>
+  
+<table><tr>
+ <td> Aufgabe der Anwendungssoftware im ADP ist es, die Systemsicherheit zu gewährleisten. Der Systemadministrator kann mit Hilfe dieser Software die Benutzerpasswörter sowie die zugehörigen Zugriffsberechtigungen verwalten. Auf diese Weise können unbefugte Zugriffe auf das System sowie kritische Systemdateien, Datenbasen und Administrations- bzw. Wartungseinrichtungen verhindert werden.
+</td>
+</tr></table>
+
+<a name="wp12463"></a>
+  
+<table><tr class="FDSHeading4">
+ <td class="FDSHeading4" width="60"><br />2.4.1.8	&#160;</td>
+  <td class="FDSHeading4"><br />RDS&#160;</td>
+</tr></table>
+
+<a name="wp12464"></a>
+  
+<table><tr>
+ <td> Bei dem &quot;Echtzeit-Diagnosesystem&quot; (Realtime Diagnostics System, RDS) - ehemals TDS (Trunk Diagnostics System) - handelt es sich um ein Diagnosetool, das eine Eingrenzung von Telefoniefehlern auf Nebenanschluss- und Datenleitungen ermöglicht und eine eingeschränkte Störungsmeldungsfunktionalität für Amtsleitungen bereitstellt. Das RDS unterstützt eine Reihe von Tools und Leistungsmerkmalen, mit deren Hilfe sich Leitungs- bzw. Amtsleitungsprobleme effizient beheben lassen.
+</td>
+</tr></table>
+
+<a name="wp12466"></a>
+  
+<table><tr class="FDSHeading4">
+ <td class="FDSHeading4" width="60"><br />2.4.1.9	&#160;</td>
+  <td class="FDSHeading4"><br />HSD&#160;</td>
+</tr></table>
+
+<a name="wp12467"></a>
+  
+<table><tr>
+ <td> Bei der Hardware- und Symptomdiagnose (HSD) handelt es sich um eine browser-basierte Anwendung, die auf dem Primergy-Server installiert ist. Die HSD-Funktionalität umfasst eine Reihe von Menüoptionen, die über die HiPath 4000 Manager Client-Anwendung aufgerufen werden können. Das HSD-Tool kann wahlweise im Fernbetrieb (d. h. von einem abgesetzten Standort aus) oder lokal genutzt werden. Aufgabe dieses Tools ist es, eine bessere Nutzbarkeit des Systems, kürzere Servicezeiten, Kostensenkungen sowie eine bessere Serviceability zu ermöglichen.
+</td>
+</tr></table>
+
+<script type="text/javascript" language="JavaScript1.2">
+   <!--
+    document.write(WWHRelatedTopicsDivTag() + WWHPopupDivTag());
+   // -->
+  </script>
+
+<!--StartFooter-->
+
+
+
+
+
+
+
+<br />
+  <table width="100%" cellspacing="1" cellpadding="0">
+    <tr>
+      <td class="Footer" width="66%" nowrap="nowrap" colspan="2">HiPath 4000 V4.0, Installation, Installationsanleitung, Ausgabe 1&#160;</td>
+      <td class="Footer" align="right" width="33%" nowrap="nowrap">&#160;<a href="#top">up&#160;<img border="0" src="graphics/ocd_pageup.gif" alt="Top" /></a></td>
+    </tr><tr>
+      <td bgcolor="#AAAAAA" colspan="3" width="100%" height="1"><img src="graphics/ocd_blank.gif" /></td>	
+    </tr><tr>
+      <td class="Footer" width="33%" nowrap="nowrap">&#169;&#160;Siemens&#160;Enterprise&#160;Communications&#160;GmbH&#160;&amp;&#160;Co.&#160;KG&#160;2007&#160;&#45;&#160;<a href="copyright_de.htm" target="feedback">Disclaimer&#160;&amp;&#160;Copyright&#160;</a></td>
+      <td class="Footer" align="center" width="33%">&#160;ID&#58;&#160;P31003H3140J100010031&#160;</td>
+      <td class="Footer" align="right" width="33%" nowrap="nowrap">&#160;2007-07-17</td>
+    </tr>
+  </table>
+
+<!--EndFooter-->
+
+ </body>
+</html>

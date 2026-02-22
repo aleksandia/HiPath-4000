@@ -1,0 +1,711 @@
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+ <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+  <meta http-equiv="Content-Style-Type" content="text/css" />
+  <meta name="GENERATOR" content="Quadralay WebWorks Publisher Professional Edition 7.0.6.1058" />
+  <meta name="TEMPLATEBASE" content="WWP7_WWHelp_V3_1_1" />
+  <meta name="LASTUPDATED" content="07/17/07 13:27:14" />
+  <meta name="HW_PLAIN" content="yes" />
+  <meta name="_DocTitle" content="HiPath 4000 V4.0, Installation, Instruções de instalação, Edição 1" />
+  <title>13.12.4	 Verificar as secções de linha RDIS </title>
+  <link rel="StyleSheet" href="document.css" type="text/css" />
+  <link rel="StyleSheet" href="catalog.css" type="text/css" />
+<script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/context.js"></script>
+  <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/towwhdir.js"></script>
+  <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/wwhpagef.js"></script>
+  <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/script.js"></script>
+  <script type="text/javascript" language="JavaScript1.2">
+   <!--
+    // Set reference to top level help frame
+    //
+    var  WWHFrame = WWHGetWWHFrame("");
+   // -->
+  </script>
+ </head>
+
+ <body onLoad="WWHUpdate();">
+<!--FDSNormalASP: manipulate content, e.g. cross references-->
+
+ 
+<a name="wp1470"></a>
+  
+<table><tr class="FDSHeading3">
+ <td class="FDSHeading3" width="60"><br />13.12.4	&#160;</td>
+ <td class="FDSHeading3"><br />Verificar as secções de linha RDIS&#160;</td>
+  </tr><tr><td height="2">&#160;</td>
+</tr></table>
+
+<a name="wp1472"></a>
+  
+<table><tr>
+ <td> Procedimento para verificar a função do canal D na secção de linha RDIS: 
+</td>
+</tr></table>
+
+<a name="wp1473"></a>
+  
+<table><tr>
+  <td width="30">    &#160;1.	&#160;</td>
+  
+  <td>Certificar-se de que já tenham sido executados o teste de continuidade local e o teste de ligação End-to-End.
+</td>
+</tr></table>
+
+<a name="wp19575"></a>
+  
+<table><tr>
+  <td width="30">    &#160;2.	&#160;</td>
+  
+  <td>Assegurar-se também de que o operador no sistema oposto da secção de linha RDIS tenha sido instruído para executar esta verificação.
+</td>
+</tr></table>
+
+<a name="wp19583"></a>
+  
+<table><tr>
+  <td width="30">    &#160;3.	&#160;</td>
+  
+  <td>Para activar o módulo DIU2U: 
+</td>
+</tr></table>
+
+<a name="wp19584"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;a)	&#160;</td>
+ <td>Introduzir o comando <span style="color: #000000; font-family: Courier New, Courier, mono; font-style: normal; font-variant: normal; font-weight: bold">ACT-BSSU</span> e premir <span style="color: #000000; font-style: normal; font-variant: normal; font-weight: bold; vertical-align: baseline">Enter</span>
+</td>
+</tr></table>
+
+<a name="wp19585"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;b)	&#160;</td>
+ <td>Introduzir os seguintes valores de campo e confirmá-los individualmente com a tecla <span style="color: #000000; font-style: normal; font-variant: normal; font-weight: bold; vertical-align: baseline">Enter</span>:
+</td>
+</tr></table>
+
+
+<table><tr>
+ <td width="30">&#160;</td>
+  <td width="30">&#160;</td>
+  <td><pre><span style="color: #000000; font-style: normal; font-variant: normal; font-weight: bold; vertical-align: baseline">Campo&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;Valor
+</span>ONTYPE&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;AUL
+LTG&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;lin.&gt;
+LTU&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;LTU&gt;
+SLOT&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;posição de montagem&gt; 
+</pre></td>
+</tr></table>
+<a name="wp19586"> </a>
+
+<a name="wp19548"></a>
+  
+<table><tr>
+  <td width="30">    &#160;4.	&#160;</td>
+  
+  <td>Para activar o canal D da secção de linha RDIS: 
+</td>
+</tr></table>
+
+<a name="wp1480"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;a)	&#160;</td>
+ <td>Introduzir o comando <span style="color: #000000; font-family: Courier New, Courier, mono; font-style: normal; font-variant: normal; font-weight: bold">ACT-DSSU</span><span style="color: #000000; font-family: Courier New, Courier, mono; font-style: normal; font-variant: normal; font-weight: normal"> </span>e premir <span style="color: #000000; font-style: normal; font-variant: normal; font-weight: bold; vertical-align: baseline">Enter</span>
+</td>
+</tr></table>
+
+<a name="wp1481"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;b)	&#160;</td>
+ <td>Introduzir os seguintes valores de campo e confirmá-los individualmente com a tecla <span style="color: #000000; font-style: normal; font-variant: normal; font-weight: bold; vertical-align: baseline">Enter</span>:
+</td>
+</tr></table>
+
+
+<table><tr>
+ <td width="30">&#160;</td>
+  <td width="30">&#160;</td>
+  <td><pre><span style="color: #000000; font-style: normal; font-variant: normal; font-weight: bold; vertical-align: baseline">Campo&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;Valor
+</span>ONTYPE&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;AUL
+PEN&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;Pos.&#160;do&#160;&#160;canal&#160;D&gt; 
+</pre></td>
+</tr></table>
+<a name="wp1482"> </a>
+
+<a name="wp1483"></a>
+  
+<table><tr>
+  <td width="30">    &#160;5.	&#160;</td>
+  
+  <td>Para activar todos os canais de transmissão (bearer) da secção de linha RDIS: 
+</td>
+</tr></table>
+
+<a name="wp1484"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;a)	&#160;</td>
+ <td>Introduzir o comando <span style="color: #000000; font-family: Courier New, Courier, mono; font-style: normal; font-variant: normal; font-weight: bold">ACT-DSSU</span> e premir <span style="color: #000000; font-style: normal; font-variant: normal; font-weight: bold; vertical-align: baseline">Enter</span>
+</td>
+</tr></table>
+
+<a name="wp1485"></a>
+  
+<table><tr>
+ <td width="30">&#160;</td>
+ <td width="30">   &#160;b)	&#160;</td>
+ <td>Introduzir os seguintes valores de campo e confirmá-los individualmente com a tecla <span style="color: #000000; font-style: normal; font-variant: normal; font-weight: bold; vertical-align: baseline">Enter</span>:
+</td>
+</tr></table>
+
+
+<table><tr>
+ <td width="30">&#160;</td>
+  <td width="30">&#160;</td>
+  <td><pre><span style="color: #000000; font-style: normal; font-variant: normal; font-weight: bold; vertical-align: baseline">Campo&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;Valor
+</span>ONTYPE&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;AUL
+PEN&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;Pos. 1&gt;&lt;Pos. 2&gt; 
+</pre></td>
+</tr></table>
+<a name="wp1486"> </a>
+
+<a name="wp1490"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#160;</td>
+  
+  <td>O canal D estará em disponibilidade funcional dentro de 15 segundos.
+</td>
+</tr></table>
+
+<a name="wp1491"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#160;</td>
+  
+  <td>Se o canal D não estiver em disponibilidade funcional dentro de 15 segundos, verificar a configuração dos diferentes tipos de aplicação (ver <a href="JavaScript:ShowContentWin('montbuch1417.html#wp1502')">Tabela 13-5</a> até <a href="JavaScript:ShowContentWin('montbuch1417.html#wp1602')">Tabela 13-8</a>).
+</td>
+</tr></table>
+
+                                                        <a name="wp17592"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#160;</td>
+  
+  <td><table width="100%" cellspacing="1" cellpadding="0"><tr>
+  <td bgcolor="#AAAAAA" height="1"><img src="graphics/ocd_blank.gif" /></td>	
+</tr></table>
+<div>
+<table border="0" cellpadding="0" cellspacing="0">
+
+  <tr align="left" valign="top">    <td>
+<a name="wp16164"></a>
+<table><tr>
+ <td><img src="graphics/isymb.gif" /> 
+</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp16166"></a>
+<table width="100%"><tr>
+ <td>Anotar as seguintes informações: Tipo de equipamento e substituição &quot;Bipolar 8&quot;
+&#160;</td>
+</tr></table>
+</td>
+</tr>
+</table>
+</div>
+
+<table width="100%" cellspacing="1" cellpadding="0"><tr>
+  <td bgcolor="#AAAAAA" height="1"><img src="graphics/ocd_blank.gif" /></td>	
+</tr></table>
+
+</td>
+</tr></table>
+
+<a name="wp1543"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#160;</td>
+  
+  <td><br />
+<div align="left">
+<table border="1" cellpadding="0" cellspacing="0">
+<caption>
+<a name="wp1502"></a>
+<table><tr>
+  <td width="90">    &#160;Tabela 13-5	&#160;</td>
+  
+  <td>Verificação da configuração BCSU para linhas CorNet
+</td>
+</tr></table>
+</caption>
+  <tr bgcolor="#CCCCCC" align="left" valign="top">    <th>
+<a name="wp1508"></a>
+<table width="100%"><tr>
+ <td style="text-align:center;font-weight:bold">&#160;Parâmetro BCSU 
+&#160;</td>
+</tr></table>
+</th>
+    <th>
+<a name="wp1510"></a>
+<table width="100%"><tr>
+ <td style="text-align:center;font-weight:bold">&#160;Valor real, terminal local 
+&#160;</td>
+</tr></table>
+</th>
+    <th>
+<a name="wp1512"></a>
+<table width="100%"><tr>
+ <td style="text-align:center;font-weight:bold">&#160;Valor de referência, sistema oposto 
+&#160;</td>
+</tr></table>
+</th>
+</tr>
+  <tr align="left" valign="top">    <td>
+<a name="wp1514"></a>
+<table width="100%"><tr>
+ <td>Tipo de temporização (TIMTYP) 
+&#160;</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp1516"></a>
+<table width="100%"><tr>
+ <td>SYST 
+&#160;</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp1518"></a>
+<table width="100%"><tr>
+ <td>LOOP 
+&#160;</td>
+</tr></table>
+</td>
+</tr>
+  <tr align="left" valign="top">    <td>
+<a name="wp1520"></a>
+<table width="100%"><tr>
+ <td>Tipo de trama (FRAME) 
+&#160;</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp1522"></a>
+<table width="100%"><tr>
+ <td>STD 
+&#160;</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp1524"></a>
+<table width="100%"><tr>
+ <td>STD 
+&#160;</td>
+</tr></table>
+</td>
+</tr>
+  <tr align="left" valign="top">    <td>
+<a name="wp1526"></a>
+<table width="100%"><tr>
+ <td>Substituição &quot;Bipolar 8&quot; (BI8SUB) 
+&#160;</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp1528"></a>
+<table width="100%"><tr>
+ <td>YES 
+&#160;</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp1530"></a>
+<table width="100%"><tr>
+ <td>YES 
+&#160;</td>
+</tr></table>
+</td>
+</tr>
+  <tr align="left" valign="top">    <td>
+<a name="wp1532"></a>
+<table width="100%"><tr>
+ <td>Identificação de erro de bit 
+&#160;</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp1534"></a>
+<table width="100%"><tr>
+ <td>YES 
+&#160;</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp1536"></a>
+<table width="100%"><tr>
+ <td>YES 
+&#160;</td>
+</tr></table>
+</td>
+</tr>
+  <tr align="left" valign="top">    <td>
+<a name="wp1538"></a>
+<table width="100%"><tr>
+ <td>Emulação de rede ou de utilizador (NETUSR) 
+&#160;</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp1540"></a>
+<table width="100%"><tr>
+ <td>NETWK 
+&#160;</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp1542"></a>
+<table width="100%"><tr>
+ <td>USER NETWK 
+&#160;</td>
+</tr></table>
+</td>
+</tr>
+</table>
+</div>
+ 
+</td>
+</tr></table>
+
+<a name="wp1566"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#160;</td>
+  
+  <td><br />
+<div align="left">
+<table border="1" cellpadding="0" cellspacing="0">
+<caption>
+<a name="wp1547"></a>
+<table><tr>
+  <td width="90">    &#160;Tabela 13-6	&#160;</td>
+  
+  <td>Verificação da configuração TCSU para linhas CorNet
+</td>
+</tr></table>
+</caption>
+  <tr bgcolor="#CCCCCC" align="left" valign="top">    <th>
+<a name="wp1553"></a>
+<table width="100%"><tr>
+ <td style="text-align:center;font-weight:bold">&#160;Parâmetro TCSU 
+&#160;</td>
+</tr></table>
+</th>
+    <th>
+<a name="wp1555"></a>
+<table width="100%"><tr>
+ <td style="text-align:center;font-weight:bold">&#160;Valor real, terminal local 
+&#160;</td>
+</tr></table>
+</th>
+    <th>
+<a name="wp1557"></a>
+<table width="100%"><tr>
+ <td style="text-align:center;font-weight:bold">&#160;Valor de referência, sistema oposto 
+&#160;</td>
+</tr></table>
+</th>
+</tr>
+  <tr align="left" valign="top">    <td>
+<a name="wp1559"></a>
+<table width="100%"><tr>
+ <td>Tipo de equipamento (GER) 
+&#160;</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp1561"></a>
+<table width="100%"><tr>
+ <td>S1D 
+&#160;</td>
+</tr></table>
+
+<a name="wp1562"></a>
+<table width="100%"><tr>
+ <td>S1B
+&#160;</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp1564"></a>
+<table width="100%"><tr>
+ <td>S1D
+&#160;</td>
+</tr></table>
+
+<a name="wp1565"></a>
+<table width="100%"><tr>
+ <td>S1B 
+&#160;</td>
+</tr></table>
+</td>
+</tr>
+</table>
+</div>
+
+</td>
+</tr></table>
+
+<a name="wp1598"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#160;</td>
+  
+  <td><br />
+<div align="left">
+<table border="1" cellpadding="0" cellspacing="0">
+<caption>
+<a name="wp1570"></a>
+<table><tr>
+  <td width="90">    &#160;Tabela 13-7	&#160;</td>
+  
+  <td>Verificação da configuração BCSU para linhas RDIS (AT&amp;T, MCI e SPRINT)
+</td>
+</tr></table>
+</caption>
+  <tr bgcolor="#CCCCCC" align="left" valign="top">    <th>
+<a name="wp1574"></a>
+<table width="100%"><tr>
+ <td style="text-align:center;font-weight:bold">&#160;Parâmetro BCSU 
+&#160;</td>
+</tr></table>
+</th>
+    <th>
+<a name="wp1576"></a>
+<table width="100%"><tr>
+ <td style="text-align:center;font-weight:bold">&#160;Terminal local 
+&#160;</td>
+</tr></table>
+</th>
+</tr>
+  <tr align="left" valign="top">    <td>
+<a name="wp1578"></a>
+<table width="100%"><tr>
+ <td>Tipo de temporização (TIMTYP) 
+&#160;</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp1580"></a>
+<table width="100%"><tr>
+ <td>LOOP 
+&#160;</td>
+</tr></table>
+</td>
+</tr>
+  <tr align="left" valign="top">    <td>
+<a name="wp1582"></a>
+<table width="100%"><tr>
+ <td>Tipo de trama (FRAME) 
+&#160;</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp1584"></a>
+<table width="100%"><tr>
+ <td>&lt;STD ou ESF&gt; (deve ser idêntico à configuração do sistema oposto)
+&#160;</td>
+</tr></table>
+
+<a name="wp1585"></a>
+<table width="100%"><tr>
+ <td>Para o tipo de trama &quot;ESF&quot;, verificar o valor BI8SUB. 
+&#160;</td>
+</tr></table>
+</td>
+</tr>
+  <tr align="left" valign="top">    <td>
+<a name="wp1587"></a>
+<table width="100%"><tr>
+ <td>BI8SUB 
+&#160;</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp1589"></a>
+<table width="100%"><tr>
+ <td>&lt;NO ou YES&gt; (deve ser idêntico à configuração do sistema oposto) 
+&#160;</td>
+</tr></table>
+</td>
+</tr>
+  <tr align="left" valign="top">    <td>
+<a name="wp1591"></a>
+<table width="100%"><tr>
+ <td>Identificação de erro de bit 
+&#160;</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp1593"></a>
+<table width="100%"><tr>
+ <td>&lt;NO ou YES&gt; (deve ser idêntico à configuração do sistema oposto) 
+&#160;</td>
+</tr></table>
+</td>
+</tr>
+  <tr align="left" valign="top">    <td>
+<a name="wp1595"></a>
+<table width="100%"><tr>
+ <td>Emulação de rede ou de utilizador (NETUSR) 
+&#160;</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp1597"></a>
+<table width="100%"><tr>
+ <td>USER 
+&#160;</td>
+</tr></table>
+</td>
+</tr>
+</table>
+</div>
+ 
+</td>
+</tr></table>
+
+<a name="wp1613"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#160;</td>
+  
+  <td>    <br />
+<div align="left">
+<table border="1" cellpadding="0" cellspacing="0">
+<caption>
+<a name="wp1602"></a>
+<table><tr>
+  <td width="90">    &#160;Tabela 13-8	&#160;</td>
+  
+  <td>Verificação da configuração TCSU para linhas RDIS (AT&amp;T, MCI e SPRINT)
+</td>
+</tr></table>
+</caption>
+  <tr bgcolor="#CCCCCC" align="left" valign="top">    <th>
+<a name="wp1606"></a>
+<table width="100%"><tr>
+ <td style="text-align:center;font-weight:bold">&#160;Parâmetro TCSU 
+&#160;</td>
+</tr></table>
+</th>
+    <th>
+<a name="wp1608"></a>
+<table width="100%"><tr>
+ <td style="text-align:center;font-weight:bold">&#160;Sistema oposto 
+&#160;</td>
+</tr></table>
+</th>
+</tr>
+  <tr align="left" valign="top">    <td>
+<a name="wp1610"></a>
+<table width="100%"><tr>
+ <td>Protocolo (PROTOCOL) 
+&#160;</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp1612"></a>
+<table width="100%"><tr>
+ <td>&lt;ATT49, ATT59 ou MCI para SPRINT e MCI2 para MCI&gt; (deve ser idêntico à configuração do sistema oposto).
+&#160;</td>
+</tr></table>
+</td>
+</tr>
+</table>
+</div>
+   
+</td>
+</tr></table>
+
+                                                        <a name="wp16188"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#160;</td>
+  
+  <td><table width="100%" cellspacing="1" cellpadding="0"><tr>
+  <td bgcolor="#AAAAAA" height="1"><img src="graphics/ocd_blank.gif" /></td>	
+</tr></table>
+<div>
+<table border="0" cellpadding="0" cellspacing="0">
+
+  <tr align="left" valign="top">    <td>
+<a name="wp16191"></a>
+<table><tr>
+ <td><img src="graphics/isymb.gif" /> 
+</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp16198"></a>
+<table><tr>
+ <td> Se todas as configurações estiverem correctas e o canal D ainda não estiver em disponibilidade funcional, consultar o próximo nível de suporte. 
+</td>
+</tr></table>
+</td>
+</tr>
+</table>
+</div>
+
+<table width="100%" cellspacing="1" cellpadding="0"><tr>
+  <td bgcolor="#AAAAAA" height="1"><img src="graphics/ocd_blank.gif" /></td>	
+</tr></table>
+
+</td>
+</tr></table>
+
+<script type="text/javascript" language="JavaScript1.2">
+   <!--
+    document.write(WWHRelatedTopicsDivTag() + WWHPopupDivTag());
+   // -->
+  </script>
+
+<!--StartFooter-->
+
+
+
+
+
+
+
+<br />
+  <table width="100%" cellspacing="1" cellpadding="0">
+    <tr>
+      <td class="Footer" width="66%" nowrap="nowrap" colspan="2">HiPath 4000 V4.0, Installation, Instruções de instalação, Edição 1&#160;</td>
+      <td class="Footer" align="right" width="33%" nowrap="nowrap">&#160;<a href="#top">up&#160;<img border="0" src="graphics/ocd_pageup.gif" alt="Top" /></a></td>
+    </tr><tr>
+      <td bgcolor="#AAAAAA" colspan="3" width="100%" height="1"><img src="graphics/ocd_blank.gif" /></td>	
+    </tr><tr>
+      <td class="Footer" width="33%" nowrap="nowrap">&#169;&#160;Siemens&#160;Enterprise&#160;Communications&#160;GmbH&#160;&amp;&#160;Co.&#160;KG&#160;2007&#160;&#45;&#160;<a href="copyright_en.htm" target="feedback">Disclaimer&#160;&amp;&#160;Copyright&#160;</a></td>
+      <td class="Footer" align="center" width="33%">&#160;ID&#58;&#160;P31003H3140J100017931&#160;</td>
+      <td class="Footer" align="right" width="33%" nowrap="nowrap">&#160;2007-07-17</td>
+    </tr>
+  </table>
+
+<!--EndFooter-->
+
+ </body>
+</html>

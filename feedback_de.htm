@@ -1,0 +1,196 @@
+<html>
+<head>
+<title>Feedback</title>
+
+<script>
+<!--
+var myinterval;
+
+function chkForm()
+	{
+		if(document.feedback.DocTitle.value == "")
+			{
+				alert("Bitte Titel und Sachnummer eingeben!");
+				document.feedback.DocTitle.focus();
+				return false;
+			}
+		if(document.feedback.ReaderEmail.value == "")
+			{
+				alert("Bitte E-Mail-Adresse für evtl. Rückfragen angeben!");
+				document.feedback.ReaderEmail.focus();
+				return false;
+			}
+		myinterval = window.setInterval("thanks()",1000);
+		return true;
+	}
+
+function thanks()
+	{
+				document.writeln('<p style="font-family: Arial; font-size: 10pt; font-weight: bold">Danke für Ihr Feedback.</p>');
+				window.clearInterval(myinterval);
+	}
+//-->
+</script>
+
+<style type="text/css">
+<!--
+	.heading1		{ font-family: Arial; font-size: 12pt; font-weight: bold }
+	.heading2		{ font-family: Arial; font-size: 10pt; font-weight: bold }
+	.small			{ font-family: Arial; font-size: 9pt }
+	body			{ font-family: Arial; font-size: 10pt }
+	table			{ font-family: Arial; font-size: 10pt }
+	form			{ font-family: Arial; font-size: 9pt }
+	select			{ font-family: Arial; font-size: 9pt }
+	input			{ font-family: Arial; font-size: 9pt }
+	button			{ font-family: Arial; font-size: 9pt }
+//-->
+</style>
+</head>
+
+<body>
+<form name="feedback" action="mailto:e-doku@icn.siemens.de" method="post" onsubmit="return chkForm()" enctype="text/plain">
+	<input type="hidden" name="Form" value="Feedback (de), E-Doku V3.0" />
+	<table cellspacing="0" cellpadding="1">
+		<tr>
+			<td colspan="2">&#160;</td>
+		</tr>
+		<tr>
+			<td class="heading1" bgcolor="#6699CC">&#160;Feedback</td>
+			<td class="heading1" bgcolor="#6699CC" align="right"><a href="feedback_en.htm" class="heading2">English Form</a>&#160;</td>
+		</tr>
+		<tr>
+			<td colspan="2" class="heading2">&#160;</td>
+		</tr>
+		<tr>
+			<td colspan="2" class="heading2">Ihre Meinung ist uns wichtig!</td>
+		</tr>
+		<tr>
+			<td colspan="2">Wir sind ständig bemüht, unsere Elektronische Dokumentation zu verbessern und bitten Sie deshalb um Ihre Mithilfe.</td>
+		</tr>
+		<tr>
+			<td colspan="2">Insbesondere interessiert uns Ihre Meinung zu unten aufgeführten Punkten.</td>
+		</tr>
+		<tr>
+			<td colspan="2">(Bitte Titel und Sachnummer der Dokumentation nicht vergessen)</td>
+		</tr>
+		<tr>
+			<td colspan="2">&#160;</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap">Titel und Sachnummer:</td>
+			<td><input type="text" size="60" name="DocTitle" /></td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap">Mein Name (Anschrift):</td>
+			<td><input type="text" size="60" name="ReaderName" /></td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap">Meine E-Mail-Adresse:</td>
+			<td><input type="text" size="60" name="ReaderEmail" /></td>
+		</tr>
+		<tr>
+			<td colspan="2" class="heading2">&#160;</td>
+		</tr>
+		<tr>
+			<td colspan="2" class="heading2" bgcolor="#6699CC">&#160;Verwendung der Dokumentation (Mehrfachauswahl möglich)</td>
+		</tr>
+		<tr>
+			<td valign="top" align="left" colspan="2">&#160;</td>
+		</tr>
+		<tr>
+			<td valign="top" align="left" nowrap="nowrap">Ich benutze die Dokumentation als:</td>
+			<td valign="top" align="left">
+				<select name="UsedAs" multiple="multiple" size="4">
+					<option>Allgemeine Einführung</option>
+					<option>Bedienunterlage</option>
+					<option>Serviceunterlage</option>
+					<option>Montage-/Inbetriebnahmeunterlage</option>
+					<option>Nachschlagewerk/Lehrbuch</option>
+					<option>anderer Verwendungszweck</option>
+				</select>
+			</td>
+		</tr>
+		<tr>
+			<td valign="top" align="left" nowrap="nowrap">Meine Tätigkeit:</td>
+			<td valign="top" align="left">
+				<select name="WorksAs" multiple="multiple" size="4">
+					<option>Anwender</option>
+					<option>Wartung/Inbetriebnahme</option>
+					<option>Training</option>
+					<option>Vertrieb</option>
+					<option>andere Tätigkeit</option>
+				</select>
+			</td>
+		</tr>
+		<tr>
+			<td colspan="2" class="heading2">&#160;</td>
+		</tr>
+		<tr>
+			<td colspan="2" class="heading2" bgcolor="#6699CC">&#160;Beurteilung der Dokumentation</td>
+		</tr>
+		<tr>
+			<td colspan="2">&#160;</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap">Inhalt:</td>
+			<td valign="top" align="left">
+				<span class="small">(sehr gut)</span>
+				<input type="radio" name="Content" value="1" />
+				<input type="radio" name="Content" value="2" />
+				<input type="radio" name="Content" value="3" />
+				<input type="radio" name="Content" value="4" />
+				<input type="radio" name="Content" value="5" />
+				<span class="small">(mangelhaft)</span>
+			</td>
+		</tr>
+		<tr>
+			<td valign="top" align="left" nowrap="nowrap">Handhabung:</td>
+			<td valign="top" align="left">
+				<span class="small">(sehr gut)</span>
+				<input type="radio" name="Handling" value="1" />
+				<input type="radio" name="Handling" value="2" />
+				<input type="radio" name="Handling" value="3" />
+				<input type="radio" name="Handling" value="4" />
+				<input type="radio" name="Handling" value="5" />
+				<span class="small">(mangelhaft)</span>
+			</td>
+		</tr>
+		<tr>
+			<td colspan="2">&#160;</td>
+		</tr>
+		<tr>
+			<td colspan="2">Begründung:<br />
+				<textarea cols="66" rows="6" wrap="virtual" name="Reasons" ></textarea>
+			</td>
+		</tr>
+		<tr>
+			<td colspan="2" class="heading2">&#160;</td>
+		</tr>
+		<tr>
+			<td colspan="2" class="heading2" bgcolor="#6699CC">&#160;Wünsche, Anregungen, Vorschläge, Korrekturen</td>
+		</tr>
+		<tr>
+			<td colspan="2">&#160;</td>
+		</tr>
+		<tr>
+			<td colspan="2" nowrap="nowrap">
+				<ul>
+					<li>Wo werden zu viele oder zu wenige Details geboten?</li>
+					<li>Wo sollen mehr erläuternde Grafiken eingesetzt werden?</li>
+					<li>An welchen Stellen ist die Dokumentation schwer verständlich?</li>
+					<li>Was lässt sich am grundsätzlichen Aufbau der Dokumentation verbessern?</li>
+				</ul>
+			</td>
+		</tr>
+		<tr>
+			<td colspan="2">Verbesserungsvorschläge (Bitte Kapitel- bzw. Dateinamen mit angeben):<br />
+				<textarea cols="66" rows="6" wrap="virtual" name="Changes" ></textarea>
+			</td>
+		</tr>
+	</table>
+	<p>
+		<input type="submit" value="Senden" />
+		<input type="reset" value="Zurücksetzen" />
+	</p>
+</form>
+</body>

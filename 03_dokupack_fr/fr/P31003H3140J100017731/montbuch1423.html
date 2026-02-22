@@ -1,0 +1,329 @@
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+ <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+  <meta http-equiv="Content-Style-Type" content="text/css" />
+  <meta name="GENERATOR" content="Quadralay WebWorks Publisher Professional Edition 7.0.6.1058" />
+  <meta name="TEMPLATEBASE" content="WWP7_WWHelp_V3_1_1" />
+  <meta name="LASTUPDATED" content="07/17/07 12:15:52" />
+  <meta name="HW_PLAIN" content="yes" />
+  <meta name="_DocTitle" content="HiPath 4000 V4.0, Installation, Guide d'installation, Edition 1" />
+  <title>13.15.1	 Tester CDR </title>
+  <link rel="StyleSheet" href="document.css" type="text/css" />
+  <link rel="StyleSheet" href="catalog.css" type="text/css" />
+<script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/context.js"></script>
+  <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/towwhdir.js"></script>
+  <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/wwhpagef.js"></script>
+  <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/script.js"></script>
+  <script type="text/javascript" language="JavaScript1.2">
+   <!--
+    // Set reference to top level help frame
+    //
+    var  WWHFrame = WWHGetWWHFrame("");
+   // -->
+  </script>
+ </head>
+
+ <body onLoad="WWHUpdate();">
+<!--FDSNormalASP: manipulate content, e.g. cross references-->
+
+ 
+<a name="wp1950"></a>
+  
+<table><tr class="FDSHeading3">
+ <td class="FDSHeading3" width="60"><br />13.15.1	&#160;</td>
+ <td class="FDSHeading3"><br />Tester CDR&#160;</td>
+  </tr><tr><td height="2">&#160;</td>
+</tr></table>
+
+<a name="wp1952"></a>
+  
+<table><tr>
+ <td> Pour tester l'édition des listes CDR du système, procédez comme indiqué ci-après. 
+</td>
+</tr></table>
+
+<a name="wp1956"></a>
+  
+<table><tr>
+  <td width="30">    &#160;1.	&#160;</td>
+  
+  <td>Imprimez les informations suivantes ; pour cela, entrez individuellement les instructions indiquées dans le <a href="JavaScript:ShowContentWin('montbuch1423.html#wp1960')">Tableau 13-9</a>.
+</td>
+</tr></table>
+
+<a name="wp1979"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#160;</td>
+  
+  <td> <br />
+<div align="left">
+<table border="1" cellpadding="0" cellspacing="0">
+<caption>
+<a name="wp1960"></a>
+<table><tr>
+  <td width="90">    &#160;Tableau 13-9	&#160;</td>
+  
+  <td>Listes CDR à sélectionner
+</td>
+</tr></table>
+</caption>
+  <tr bgcolor="#CCCCCC" align="left" valign="top">    <th>
+<a name="wp1964"></a>
+<table width="100%"><tr>
+ <td style="text-align:center;font-weight:bold">&#160;Instruction 
+&#160;</td>
+</tr></table>
+</th>
+    <th>
+<a name="wp1966"></a>
+<table width="100%"><tr>
+ <td style="text-align:center;font-weight:bold">&#160;Informations à consulter 
+&#160;</td>
+</tr></table>
+</th>
+</tr>
+  <tr align="left" valign="top">    <td>
+<a name="wp1968"></a>
+<table width="100%"><tr>
+ <td>DIS-MSEL 
+&#160;</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp1970"></a>
+<table width="100%"><tr>
+ <td>Etat d'exploitation, appareil de base (BASDEB), STNTBL1 et DNOTBL1 
+&#160;</td>
+</tr></table>
+</td>
+</tr>
+  <tr align="left" valign="top">    <td>
+<a name="wp1972"></a>
+<table width="100%"><tr>
+ <td>DIS-MLIST 
+&#160;</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp1974"></a>
+<table width="100%"><tr>
+ <td>Numéro 
+&#160;</td>
+</tr></table>
+</td>
+</tr>
+  <tr align="left" valign="top">    <td>
+<a name="wp1976"></a>
+<table width="100%"><tr>
+ <td>DIS-MFREQ 
+&#160;</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp1978"></a>
+<table width="100%"><tr>
+ <td>DIALOGFIELD 
+&#160;</td>
+</tr></table>
+</td>
+</tr>
+</table>
+</div>
+ 
+</td>
+</tr></table>
+
+<a name="wp1980"></a>
+  
+<table><tr>
+  <td width="30">    &#160;2.	&#160;</td>
+  
+  <td>Dans la liste DIS-MSEL imprimée, choisissez un groupe de sélection actif (OPERATION CONDITION = ON).
+</td>
+</tr></table>
+
+<a name="wp1981"></a>
+  
+<table><tr>
+  <td width="30">    &#160;3.	&#160;</td>
+  
+  <td>Si l'on a STNTBL1=N et DNOTBL1=N cela signifie que tous les raccordements d'abonné sont conformes CDR. Si STNTBL1=Y et DNOTBL1=Y, vous devez tout d'abord rechercher dans la liste imprimée d'instructions DIS-MLIST des raccordements adaptés pour CDR.
+</td>
+</tr></table>
+
+<a name="wp1982"></a>
+  
+<table><tr>
+  <td width="30">    &#160;4.	&#160;</td>
+  
+  <td>Si le réglage est BASDEV=DEV&#35;, la liste CDR doit être envoyée à une imprimante ou un terminal (selon la configuration d'appareil sur le port ADP 1).
+</td>
+</tr></table>
+
+<a name="wp1983"></a>
+  
+<table><tr>
+  <td width="30">    &#160;5.	&#160;</td>
+  
+  <td>Etablissez une liaison externe via un raccordement d'abonné quelconque. A l'issue de la communication, la liste CDR doit être transmise à une imprimante ou à un terminal.
+</td>
+</tr></table>
+
+<a name="wp1984"></a>
+  
+<table><tr>
+  <td width="30">    &#160;6.	&#160;</td>
+  
+  <td>Si le réglage est BASDEV=CDRC1 (ou CDRC2), la liste CDR doit être éditée dans un fichier. Lorsque la liste FCP <span style="color: #000000; font-family: Courier New, Courier, mono; font-style: normal; font-variant: normal; font-weight: normal">DISMFREQ</span> comprend au moins un numéro de champ de dialogue, établissez une liaison externe à partir d'un raccordement d'abonné valide.
+</td>
+</tr></table>
+
+<a name="wp1985"></a>
+  
+<table><tr>
+  <td width="30">    &#160;7.	&#160;</td>
+  
+  <td>Entrez l'instruction <span style="color: #000000; font-family: Courier New, Courier, mono; font-style: normal; font-variant: normal; font-weight: normal">DIS-MFREQ</span> et validez avec <span style="color: #000000; font-style: normal; font-variant: normal; font-weight: bold; vertical-align: baseline">Entrée</span>.
+</td>
+</tr></table>
+
+<a name="wp1986"></a>
+  
+<table><tr>
+  <td width="30">    &#160;8.	&#160;</td>
+  
+  <td>Entrez la valeur de champ <span style="color: #000000; font-family: Courier New, Courier, mono; font-style: normal; font-variant: normal; font-weight: normal">DIAFNO=&lt;n° de champ de dialogue&gt;</span> et validez avec <span style="color: #000000; font-style: normal; font-variant: normal; font-weight: bold; vertical-align: baseline">Entrée.</span>
+</td>
+</tr></table>
+
+<a name="wp1987"></a>
+  
+<table><tr>
+  <td width="30">    &#160;9.	&#160;</td>
+  
+  <td>La liste CDR doit être éditée dans un fichier.
+</td>
+</tr></table>
+
+<a name="wp1988"></a>
+  
+<table><tr>
+  <td width="30">    &#160;10.	&#160;</td>
+  
+  <td>Si les champs de dialogue de la liste d'instructions <span style="color: #000000; font-family: Courier New, Courier, mono; font-style: normal; font-variant: normal; font-weight: normal">DIS-MFREQ</span> sont vides : Entrez l'instruction <span style="color: #000000; font-family: Courier New, Courier, mono; font-style: normal; font-variant: normal; font-weight: normal">ADD-MFREQ</span> et validez avec Entrée<span style="color: #000000; font-style: normal; font-variant: normal; font-weight: bold; vertical-align: baseline">.</span>
+</td>
+</tr></table>
+
+<a name="wp2885"></a>
+  
+<table><tr>
+  <td width="30">    &#160;11.	&#160;</td>
+  
+  <td>Entrez les valeurs de champ suivantes et validez chaque valeur avec Entrée.
+</td>
+</tr></table>
+
+
+<table><tr>
+ <td width="30">&#160;</td>
+  <td width="30">&#160;</td>
+  <td><pre><span style="color: #000000; font-style: normal; font-variant: normal; font-weight: bold; vertical-align: baseline">Champ&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;Valeur
+</span>TYPE &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;L
+DIAFNO&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;1
+FILE&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;CDRC1
+FILESTA&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;AAMMJJhhmm&gt;
+FILEND&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;AAMMJJhhmm&gt;
+FORMFORM0&#160;&#160;&#160;&#160;&#160;&#160;2
+BLKSIZE&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;127
+FOUT&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;Y
+STAT&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;AAMMJJhhmm&gt;
+MULTOUT&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;N
+PERIOD&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;0
+SELSTOP&#160;&#160;&#160;&#160;&#160;&#160;&#160;Y
+</pre></td>
+</tr></table>
+<a name="wp2886"> </a>
+
+<a name="wp1991"></a>
+  
+<table><tr>
+  <td width="30">    &#160;12.	&#160;</td>
+  
+  <td>Etablissez une liaison externe via un raccordement d'abonné quelconque.
+</td>
+</tr></table>
+
+<a name="wp1992"></a>
+  
+<table><tr>
+  <td width="30">    &#160;13.	&#160;</td>
+  
+  <td>Entrez l'instruction <span style="color: #000000; font-family: Courier New, Courier, mono; font-style: normal; font-variant: normal; font-weight: normal">OUT-MFREQ</span> et validez avec <span style="color: #000000; font-style: normal; font-variant: normal; font-weight: bold; vertical-align: baseline">Entrée</span>.
+</td>
+</tr></table>
+
+<a name="wp1993"></a>
+  
+<table><tr>
+  <td width="30">    &#160;14.	&#160;</td>
+  
+  <td>Entrez la valeur de champ <span style="color: #000000; font-family: Courier New, Courier, mono; font-style: normal; font-variant: normal; font-weight: normal">DIAFNO=&lt;l&gt;</span> et validez avec <span style="color: #000000; font-style: normal; font-variant: normal; font-weight: bold; vertical-align: baseline">Entrée</span>.
+</td>
+</tr></table>
+
+<a name="wp1994"></a>
+  
+<table><tr>
+  <td width="30">    &#160;15.	&#160;</td>
+  
+  <td>Une fois le test CDR terminé : Entrez l'instruction <span style="color: #000000; font-family: Courier New, Courier, mono; font-style: normal; font-variant: normal; font-weight: normal">DEL-MFREQ</span> et validez avec <span style="color: #000000; font-style: normal; font-variant: normal; font-weight: bold; vertical-align: baseline">Entrée</span>.
+</td>
+</tr></table>
+
+<a name="wp1995"></a>
+  
+<table><tr>
+  <td width="30">    &#160;16.	&#160;</td>
+  
+  <td>Entrez la valeur de champ <span style="color: #000000; font-style: normal; font-variant: normal; font-weight: bold; vertical-align: baseline">DIAFNO=&lt;l&gt;</span> et validez avec Entrée. 
+</td>
+</tr></table>
+
+<script type="text/javascript" language="JavaScript1.2">
+   <!--
+    document.write(WWHRelatedTopicsDivTag() + WWHPopupDivTag());
+   // -->
+  </script>
+
+<!--StartFooter-->
+
+
+
+
+
+
+
+<br />
+  <table width="100%" cellspacing="1" cellpadding="0">
+    <tr>
+      <td class="Footer" width="66%" nowrap="nowrap" colspan="2">HiPath 4000 V4.0, Installation, Guide d'installation, Edition 1&#160;</td>
+      <td class="Footer" align="right" width="33%" nowrap="nowrap">&#160;<a href="#top">up&#160;<img border="0" src="graphics/ocd_pageup.gif" alt="Top" /></a></td>
+    </tr><tr>
+      <td bgcolor="#AAAAAA" colspan="3" width="100%" height="1"><img src="graphics/ocd_blank.gif" /></td>	
+    </tr><tr>
+      <td class="Footer" width="33%" nowrap="nowrap">&#169;&#160;Siemens&#160;Enterprise&#160;Communications&#160;GmbH&#160;&amp;&#160;Co.&#160;KG&#160;2007&#160;&#45;&#160;<a href="copyright_en.htm" target="feedback">Disclaimer&#160;&amp;&#160;Copyright&#160;</a></td>
+      <td class="Footer" align="center" width="33%">&#160;ID&#58;&#160;P31003H3140J100017731&#160;</td>
+      <td class="Footer" align="right" width="33%" nowrap="nowrap">&#160;2007-07-17</td>
+    </tr>
+  </table>
+
+<!--EndFooter-->
+
+ </body>
+</html>

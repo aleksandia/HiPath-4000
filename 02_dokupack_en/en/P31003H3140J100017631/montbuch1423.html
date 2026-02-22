@@ -1,0 +1,329 @@
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+ <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+  <meta http-equiv="Content-Style-Type" content="text/css" />
+  <meta name="GENERATOR" content="Quadralay WebWorks Publisher Professional Edition 7.0.6.1058" />
+  <meta name="TEMPLATEBASE" content="WWP7_WWHelp_V3_1_1" />
+  <meta name="LASTUPDATED" content="07/17/07 11:51:41" />
+  <meta name="HW_PLAIN" content="yes" />
+  <meta name="_DocTitle" content="HiPath 4000 V4.0, Installation, Installation Guide, Issue 1" />
+  <title>13.15.1	 Testing CDR </title>
+  <link rel="StyleSheet" href="document.css" type="text/css" />
+  <link rel="StyleSheet" href="catalog.css" type="text/css" />
+<script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/context.js"></script>
+  <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/towwhdir.js"></script>
+  <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/wwhpagef.js"></script>
+  <script type="text/javascript" language="JavaScript1.2" src="wwhdata/common/script.js"></script>
+  <script type="text/javascript" language="JavaScript1.2">
+   <!--
+    // Set reference to top level help frame
+    //
+    var  WWHFrame = WWHGetWWHFrame("");
+   // -->
+  </script>
+ </head>
+
+ <body onLoad="WWHUpdate();">
+<!--FDSNormalASP: manipulate content, e.g. cross references-->
+
+ 
+<a name="wp1950"></a>
+  
+<table><tr class="FDSHeading3">
+ <td class="FDSHeading3" width="60"><br />13.15.1	&#160;</td>
+ <td class="FDSHeading3"><br />Testing CDR&#160;</td>
+  </tr><tr><td height="2">&#160;</td>
+</tr></table>
+
+<a name="wp1952"></a>
+  
+<table><tr>
+ <td> Test the call detail recording (CDR) list output of the system as follows: 
+</td>
+</tr></table>
+
+<a name="wp1956"></a>
+  
+<table><tr>
+  <td width="30">    &#160;1.	&#160;</td>
+  
+  <td>Print the following information by typing the commands shown in <a href="JavaScript:ShowContentWin('montbuch1423.html#wp1960')">Table 13-9</a>, one at a time.
+</td>
+</tr></table>
+
+<a name="wp1979"></a>
+  
+<table><tr>
+  <td width="30">    &#160;&#160;</td>
+  
+  <td> <br />
+<div align="left">
+<table border="1" cellpadding="0" cellspacing="0">
+<caption>
+<a name="wp1960"></a>
+<table><tr>
+  <td width="90">    &#160;Table 13-9	&#160;</td>
+  
+  <td>CDR Reports to Retrieve
+</td>
+</tr></table>
+</caption>
+  <tr bgcolor="#CCCCCC" align="left" valign="top">    <th>
+<a name="wp1964"></a>
+<table width="100%"><tr>
+ <td style="text-align:center;font-weight:bold">&#160;command Command 
+&#160;</td>
+</tr></table>
+</th>
+    <th>
+<a name="wp1966"></a>
+<table width="100%"><tr>
+ <td style="text-align:center;font-weight:bold">&#160;Information to Retrieve 
+&#160;</td>
+</tr></table>
+</th>
+</tr>
+  <tr align="left" valign="top">    <td>
+<a name="wp1968"></a>
+<table width="100%"><tr>
+ <td>DIS-MSEL 
+&#160;</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp1970"></a>
+<table width="100%"><tr>
+ <td>Operating condition, basic device (BASDEB), STNTBL1, and DNOTBL1 
+&#160;</td>
+</tr></table>
+</td>
+</tr>
+  <tr align="left" valign="top">    <td>
+<a name="wp1972"></a>
+<table width="100%"><tr>
+ <td>DIS-MLIST 
+&#160;</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp1974"></a>
+<table width="100%"><tr>
+ <td>Station number 
+&#160;</td>
+</tr></table>
+</td>
+</tr>
+  <tr align="left" valign="top">    <td>
+<a name="wp1976"></a>
+<table width="100%"><tr>
+ <td>DIS-MFREQ 
+&#160;</td>
+</tr></table>
+</td>
+    <td>
+<a name="wp1978"></a>
+<table width="100%"><tr>
+ <td>DIALOGFIELD 
+&#160;</td>
+</tr></table>
+</td>
+</tr>
+</table>
+</div>
+ 
+</td>
+</tr></table>
+
+<a name="wp1980"></a>
+  
+<table><tr>
+  <td width="30">    &#160;2.	&#160;</td>
+  
+  <td>From the DIS-MSEL printout, select a selection group that has OPERATION CONDITION = ON.
+</td>
+</tr></table>
+
+<a name="wp1981"></a>
+  
+<table><tr>
+  <td width="30">    &#160;3.	&#160;</td>
+  
+  <td>If STNTBL1=N, and DNOTBL1=N, then all stations are valid for CDR. If STNTBL1=Y, and DNOTBL1=Y, find valid stations for CDR from the command DIS-MLIST printout.
+</td>
+</tr></table>
+
+<a name="wp1982"></a>
+  
+<table><tr>
+  <td width="30">    &#160;4.	&#160;</td>
+  
+  <td>If BASDEV=DEV&#35;, then the CDR must be sent to a printer or a terminal (depending on the configured device on port 1 of the ADP).
+</td>
+</tr></table>
+
+<a name="wp1983"></a>
+  
+<table><tr>
+  <td width="30">    &#160;5.	&#160;</td>
+  
+  <td>Make an external call from any valid station. The CDR must be sent either to a printer or to a terminal when the call is completed.
+</td>
+</tr></table>
+
+<a name="wp1984"></a>
+  
+<table><tr>
+  <td width="30">    &#160;6.	&#160;</td>
+  
+  <td>If BASDEV=CDRC1 or (CDRC2), then the CDR must be sent to a file. From the FCP <span style="color: #000000; font-family: Courier New, Courier, mono; font-style: normal; font-variant: normal; font-weight: normal">DISMFREQ</span> printout, if at least one dialog field number exists, establish an external call from any valid station.
+</td>
+</tr></table>
+
+<a name="wp1985"></a>
+  
+<table><tr>
+  <td width="30">    &#160;7.	&#160;</td>
+  
+  <td>Type the command <span style="color: #000000; font-family: Courier New, Courier, mono; font-style: normal; font-variant: normal; font-weight: normal">DIS-MFREQ </span>and then press  <span style="color: #000000; font-style: normal; font-variant: normal; font-weight: bold; vertical-align: baseline">Enter</span>.
+</td>
+</tr></table>
+
+<a name="wp1986"></a>
+  
+<table><tr>
+  <td width="30">    &#160;8.	&#160;</td>
+  
+  <td>Type the field value <span style="color: #000000; font-family: Courier New, Courier, mono; font-style: normal; font-variant: normal; font-weight: normal">DIAFNO=&lt;dialog field &#35;&gt;</span>, and then press  <span style="color: #000000; font-style: normal; font-variant: normal; font-weight: bold; vertical-align: baseline">Enter.</span>
+</td>
+</tr></table>
+
+<a name="wp1987"></a>
+  
+<table><tr>
+  <td width="30">    &#160;9.	&#160;</td>
+  
+  <td>The CDR must be sent to a file.
+</td>
+</tr></table>
+
+<a name="wp1988"></a>
+  
+<table><tr>
+  <td width="30">    &#160;10.	&#160;</td>
+  
+  <td>If the dialog fields are free in the <span style="color: #000000; font-family: Courier New, Courier, mono; font-style: normal; font-variant: normal; font-weight: normal">DIS-MFREQ</span> command printout: type the command <span style="color: #000000; font-family: Courier New, Courier, mono; font-style: normal; font-variant: normal; font-weight: normal">ADD-MFREQ</span>  and press Enter<span style="color: #000000; font-style: normal; font-variant: normal; font-weight: bold; vertical-align: baseline">.</span>
+</td>
+</tr></table>
+
+<a name="wp2885"></a>
+  
+<table><tr>
+  <td width="30">    &#160;11.	&#160;</td>
+  
+  <td>Type the following field values and confirm every input with Enter:
+</td>
+</tr></table>
+
+
+<table><tr>
+ <td width="30">&#160;</td>
+  <td width="30">&#160;</td>
+  <td><pre><span style="color: #000000; font-style: normal; font-variant: normal; font-weight: bold; vertical-align: baseline">Field&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;Value
+</span>TYPE &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;L
+DIAFNO&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;1
+FILE&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;CDRC1
+FILESTA&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;YYMMDDHHmm&gt;
+FILEND&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;YYMMDDHHmm&gt;
+FORMFORM0&#160;&#160;&#160;&#160;&#160;&#160;2
+BLKSIZE&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;127
+FOUT&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;Y
+STAT&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;YYMMDDHHmm&gt;
+MULTOUT&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;N
+PERIOD&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;0
+SELSTOP&#160;&#160;&#160;&#160;&#160;&#160;&#160;Y
+</pre></td>
+</tr></table>
+<a name="wp2886"> </a>
+
+<a name="wp1991"></a>
+  
+<table><tr>
+  <td width="30">    &#160;12.	&#160;</td>
+  
+  <td>Make an external call from any valid station.
+</td>
+</tr></table>
+
+<a name="wp1992"></a>
+  
+<table><tr>
+  <td width="30">    &#160;13.	&#160;</td>
+  
+  <td>Type the command <span style="color: #000000; font-family: Courier New, Courier, mono; font-style: normal; font-variant: normal; font-weight: normal">OUT-MFREQ</span> and press  <span style="color: #000000; font-style: normal; font-variant: normal; font-weight: bold; vertical-align: baseline">Enter</span>.
+</td>
+</tr></table>
+
+<a name="wp1993"></a>
+  
+<table><tr>
+  <td width="30">    &#160;14.	&#160;</td>
+  
+  <td>Type the field value <span style="color: #000000; font-family: Courier New, Courier, mono; font-style: normal; font-variant: normal; font-weight: normal">DIAFNO=&lt;l&gt;</span> and then press  <span style="color: #000000; font-style: normal; font-variant: normal; font-weight: bold; vertical-align: baseline">Enter</span>.
+</td>
+</tr></table>
+
+<a name="wp1994"></a>
+  
+<table><tr>
+  <td width="30">    &#160;15.	&#160;</td>
+  
+  <td>When the CDR test is finished, type the command <span style="color: #000000; font-family: Courier New, Courier, mono; font-style: normal; font-variant: normal; font-weight: normal">DEL-MFREQ</span> and press <span style="color: #000000; font-style: normal; font-variant: normal; font-weight: bold; vertical-align: baseline">Enter</span>.
+</td>
+</tr></table>
+
+<a name="wp1995"></a>
+  
+<table><tr>
+  <td width="30">    &#160;16.	&#160;</td>
+  
+  <td>Type the field value DIAFNO=&lt;l&gt; and then press  <span style="color: #000000; font-style: normal; font-variant: normal; font-weight: bold; vertical-align: baseline">Enter</span>. 
+</td>
+</tr></table>
+
+<script type="text/javascript" language="JavaScript1.2">
+   <!--
+    document.write(WWHRelatedTopicsDivTag() + WWHPopupDivTag());
+   // -->
+  </script>
+
+<!--StartFooter-->
+
+
+
+
+
+
+
+<br />
+  <table width="100%" cellspacing="1" cellpadding="0">
+    <tr>
+      <td class="Footer" width="66%" nowrap="nowrap" colspan="2">HiPath 4000 V4.0, Installation, Installation Guide, Issue 1&#160;</td>
+      <td class="Footer" align="right" width="33%" nowrap="nowrap">&#160;<a href="#top">up&#160;<img border="0" src="graphics/ocd_pageup.gif" alt="Top" /></a></td>
+    </tr><tr>
+      <td bgcolor="#AAAAAA" colspan="3" width="100%" height="1"><img src="graphics/ocd_blank.gif" /></td>	
+    </tr><tr>
+      <td class="Footer" width="33%" nowrap="nowrap">&#169;&#160;Siemens&#160;Enterprise&#160;Communications&#160;GmbH&#160;&amp;&#160;Co.&#160;KG&#160;2007&#160;&#45;&#160;<a href="copyright_en.htm" target="feedback">Disclaimer&#160;&amp;&#160;Copyright&#160;</a></td>
+      <td class="Footer" align="center" width="33%">&#160;ID&#58;&#160;P31003H3140J100017631&#160;</td>
+      <td class="Footer" align="right" width="33%" nowrap="nowrap">&#160;2007-07-17</td>
+    </tr>
+  </table>
+
+<!--EndFooter-->
+
+ </body>
+</html>
